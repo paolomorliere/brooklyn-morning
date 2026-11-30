@@ -98,6 +98,7 @@ export const STAKE = 1000;
 export type CardFollow =
   | { kind: 'exact' }
   | { kind: 'late'; publishedAt: string }
+  | { kind: 'moved'; soldOn: string }
   | { kind: 'differs' }
   | { kind: 'no-dates' };
 
@@ -128,6 +129,12 @@ export function cardFollow(row: StockRecapRow): CardFollow {
   const boughtAsSaid = row.entryDate === row.cardBuy;
   const soldAsSaid = row.status !== 'complete' || row.valueDate === row.cardSell;
   if (boughtAsSaid && soldAsSaid) return { kind: 'exact' };
+  // Bought as the card said, but the 21st trading day came later than the card's sell day. Cards
+  // published before 2026-11-30 projected future sessions as plain weekdays, so a market holiday inside
+  // the hold (Thanksgiving, 26 Nov 2026) pushed the real 21st session one day past the printed one.
+  if (boughtAsSaid && row.status === 'complete' && row.valueDate && row.valueDate > row.cardSell) {
+    return { kind: 'moved', soldOn: row.valueDate };
+  }
   if (row.publishedAt) {
     const at = nyClock(row.publishedAt);
     // Published on or after the card's own buy day, once 09:30 New York had passed: that open was gone.

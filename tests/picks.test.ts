@@ -193,7 +193,10 @@ describe('if you had done what the card said', () => {
     expect(cardFollow(row({ strategyVersion: 1, cardBuy: null, cardSell: null }))).toEqual({ kind: 'no-dates' });
   });
 
-  it('on the published record, every finished card was followed exactly except ATEX', async () => {
+  // Reads the live published file, so it states a rule that has to hold for any future data, never a
+  // list of today's exceptions: on 2026-11-30 a list ("only ATEX") broke the morning deploy the day the
+  // first pick held over Thanksgiving finished.
+  it('on the published record, every finished card was followed exactly, or the screen says why', async () => {
     const { cardFollow } = await import('@/lib/picks');
     const log = JSON.parse(readFileSync('state/stocks-v2.json', 'utf8')) as { picks: { date: string; ticker: string; publishedAt: string; cardBuy: string; cardSell: string }[] };
     const byKey = new Map(log.picks.map((p) => [p.date + p.ticker, p]));
@@ -203,7 +206,18 @@ describe('if you had done what the card said', () => {
         const p = byKey.get(r.date + r.ticker)!;
         return [r.ticker, cardFollow({ ...r, publishedAt: p.publishedAt, cardBuy: p.cardBuy, cardSell: p.cardSell }).kind] as const;
       });
-    expect(kinds.filter(([, k]) => k !== 'exact')).toEqual([['ATEX', 'late']]);
+    // Never an unexplained mismatch; ATEX (published after its buy-day open) stays flagged as late.
+    expect(kinds.filter(([, k]) => k === 'differs' || k === 'no-dates')).toEqual([]);
+    expect(kinds.find(([t]) => t === 'ATEX')?.[1]).toBe('late');
+  });
+
+  it('a card whose sell day fell on a market holiday is explained, not called a mismatch', async () => {
+    const { cardFollow } = await import('@/lib/picks');
+    // ASH: card printed "sell at the close Thu, Nov 26" (Thanksgiving); the 21st session was Fri, Nov 27.
+    const ash = { date: '2026-10-29', ticker: 'ASH', publishedAt: '2026-10-29T10:57:36.216Z', cardBuy: '2026-10-29', cardSell: '2026-11-26', status: 'complete', entryDate: '2026-10-29', valueDate: '2026-11-27' } as StockRecapRow;
+    expect(cardFollow(ash)).toEqual({ kind: 'moved', soldOn: '2026-11-27' });
+    // Sold earlier than the card said is not a holiday and stays a plain mismatch.
+    expect(cardFollow({ ...ash, valueDate: '2026-11-25' }).kind).toBe('differs');
   });
 
   it('writes dollars with a real minus and thousands separators', async () => {
