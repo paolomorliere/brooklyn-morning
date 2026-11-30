@@ -646,6 +646,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-11-27",
    "cardSell": "2026-12-25"
+  },
+  {
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T10:41:15.232Z",
+   "ticker": "ASH",
+   "name": "Ashland Inc.",
+   "cik": "1674862",
+   "sic": "5160",
+   "division": "Wholesale Trade",
+   "decisionSession": "2026-11-27",
+   "plannedEntry": "2026-11-30",
+   "referenceClose": 71.19,
+   "rankScore": 100,
+   "composite": 0.5402428395595864,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-11-30",
+   "cardSell": "2026-12-28"
   }
  ]
 }
