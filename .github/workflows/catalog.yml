@@ -50,6 +50,8 @@ jobs:
     needs: build-catalog
     if: needs.build-catalog.outputs.changed == 'true'
     uses: ./.github/workflows/deploy.yml
+    with:
+      data_run: true
     permissions:
       contents: read
       pages: write

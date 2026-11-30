@@ -49,6 +49,7 @@ export interface Summary {
 export function nyParts(iso: string): { date: string; minutes: number } | null;
 export function calendarFrom(bars: Bar[] | null | undefined): string[];
 export function projectSessions(calendar: string[], n: number): string[];
+export function nyseHolidays(year: number): Set<string>;
 export function sessionIndexAtOrAfter(calendar: string[], date: string): number;
 export function sessionIndexAtOrBefore(calendar: string[], date: string): number;
 export function entrySession(calendar: string[], publishedAt: string): string | null;

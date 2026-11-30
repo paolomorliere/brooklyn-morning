@@ -181,6 +181,8 @@ export interface StockRecapRow {
   /** The buy day and sell day exactly as the card printed them. Null on version 1, whose cards gave no sell day. */
   cardBuy?: string | null;
   cardSell?: string | null;
+  /** The real 21st session of the hold (projected with NYSE holidays where it has not traded yet). */
+  sellDay?: string | null;
 }
 
 export interface StockRecap {

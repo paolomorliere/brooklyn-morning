@@ -124,17 +124,19 @@ function nyClock(iso: string): { date: string; minutes: number } | null {
 
 export function cardFollow(row: StockRecapRow): CardFollow {
   if (!row.cardBuy || !row.cardSell) return { kind: 'no-dates' };
-  // Not traded yet: nothing has been measured, so nothing can disagree with the card.
-  if (row.status === 'not-entered' && !row.entryDate) return { kind: 'exact' };
+  const complete = row.status === 'complete';
+  // The hold's real last day: measured for a finished pick, otherwise the published plan.
+  const realSell = complete ? row.valueDate : row.sellDay;
+  // Cards printed before 2026-11-30 projected future sessions as plain weekdays, so a market holiday
+  // inside the hold (Thanksgiving 26 Nov, Christmas 25 Dec 2026) put the real 21st session one or more
+  // days after the printed sell day. Said on screen, with the real day, for finished and open picks.
+  const movedLater = !!realSell && realSell > row.cardSell;
+  // Not traded yet: nothing has been measured, so only the sell day can already be known to differ.
+  if (row.status === 'not-entered' && !row.entryDate) return movedLater ? { kind: 'moved', soldOn: realSell! } : { kind: 'exact' };
   const boughtAsSaid = row.entryDate === row.cardBuy;
-  const soldAsSaid = row.status !== 'complete' || row.valueDate === row.cardSell;
+  if (boughtAsSaid && movedLater) return { kind: 'moved', soldOn: realSell! };
+  const soldAsSaid = !complete || row.valueDate === row.cardSell;
   if (boughtAsSaid && soldAsSaid) return { kind: 'exact' };
-  // Bought as the card said, but the 21st trading day came later than the card's sell day. Cards
-  // published before 2026-11-30 projected future sessions as plain weekdays, so a market holiday inside
-  // the hold (Thanksgiving, 26 Nov 2026) pushed the real 21st session one day past the printed one.
-  if (boughtAsSaid && row.status === 'complete' && row.valueDate && row.valueDate > row.cardSell) {
-    return { kind: 'moved', soldOn: row.valueDate };
-  }
   if (row.publishedAt) {
     const at = nyClock(row.publishedAt);
     // Published on or after the card's own buy day, once 09:30 New York had passed: that open was gone.

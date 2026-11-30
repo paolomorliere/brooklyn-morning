@@ -37,4 +37,38 @@ try {
 }
 
 console.log(`${action}: ${why}`);
-if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `action=${action}\n`);
+
+// Is the site actually serving what is committed? Added 2026-11-30: that morning's edition was built and
+// committed at 05:42, then the deploy's test step failed, and every later run saw today's edition in the
+// repo and skipped — so a finished edition sat unpublished until someone noticed. Now any run that finds
+// the live copy of a morning file different from the committed one asks for a redeploy, which also
+// retries after a transient Pages failure. Vite copies `public/data` byte for byte, so equal files mean
+// equal text. A commit younger than GRACE_MIN is left alone: its own deploy is probably still running,
+// and Pages caches for ten minutes. Any network failure answers "no", never blocks the run.
+const GRACE_MIN = Number(process.env.REDEPLOY_GRACE_MIN ?? 20);
+const LIVE_FILES = ['data/edition.json', 'data/stock.json'];
+let redeploy = false;
+try {
+  const repo = process.env.GITHUB_REPOSITORY ?? '';
+  const [owner, name] = repo.split('/');
+  const site = process.env.SITE_URL ?? (owner && name ? (name.endsWith('.github.io') ? `https://${name}/` : `https://${owner}.github.io/${name}/`) : '');
+  const headAgeMin = Number(process.env.HEAD_AGE_MIN ?? 'NaN');
+  if (site && !(headAgeMin < GRACE_MIN)) {
+    for (const f of LIVE_FILES) {
+      const local = await readFile(`public/${f}`, 'utf8').catch(() => null);
+      if (local == null) continue;
+      const res = await fetch(site + f, { signal: AbortSignal.timeout(15_000) });
+      if (!res.ok) continue;
+      const live = await res.text();
+      if (live !== local) {
+        redeploy = true;
+        console.log(`redeploy: the live ${f} is not the committed one`);
+        break;
+      }
+    }
+  }
+} catch (e) {
+  console.log(`live check skipped: ${e?.message ?? e}`);
+}
+
+if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `action=${action}\nredeploy=${redeploy}\n`);

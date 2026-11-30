@@ -949,6 +949,49 @@ topics without a top-up age). 566 Vitest pass; `replay-rules` unchanged (7 of 41
 still come up short. It then shows fewer stories; it does not reach further back or repeat old ones.
 
 
+## 2026-11-30 — Morning edition built but not published; holiday-blind sell days
+
+**What happened.** The 05:40 edition run built and committed the 30 November edition (`a3c0621`),
+then the nested deploy's `npm test` failed, so nothing was published. Every later run saw today's
+edition in the repo and skipped, so the site stayed on 29 November until fixed by hand (~13:00 NY).
+The stocks run at 05:39 failed the same way.
+
+**Why the test failed.** `tests/picks.test.ts` asserted, on the live published stock file, that ATEX was
+the *only* pick measured on different days from its card (written 23 Nov). On 30 Nov ASH's hold
+finished: its card said "sell at the close Thu, Nov 26", Thanksgiving, and the record (correctly) sold
+it on the 21st real session, Fri Nov 27. A test listing today's exceptions over live data was bound to
+break as data arrived; that was my mistake on 23 Nov.
+
+**Root cause in the product.** `projectSessions` projected future sessions as plain weekdays (by design:
+"no holiday table"), so every card whose hold spanned a market holiday printed a sell day one session
+early. The 23 Nov short card also dropped the old "to about" wording, so the date read as exact. 21 open
+picks printed a wrong sell day (BJRI through today's ASH; EAT's card says Fri Dec 25, Christmas).
+
+**Fixes.**
+* Unblock: the live-data test now states a rule (no unexplained mismatch; ATEX stays "late") instead
+  of a list. New `cardFollow` kind `moved` explains a holiday-shifted sell day on screen.
+* `nyseHolidays(y)`: the NYSE's published rules (New Year with no Saturday shift, MLK, Washington's
+  Birthday, Good Friday, Memorial Day, Juneteenth, Independence Day, Labor Day, Thanksgiving,
+  Christmas). Rules, not a list, so it does not go stale. Checked against every trading day in
+  `state/bars` (Oct 2024 to Nov 2026): the only disagreement is 9 Jan 2025 (Carter national day of
+  mourning, unscheduled). `projectSessions` skips them, so new cards print the real 21st session, and
+  the earnings-inside-window check uses the right window too. Measurement still uses only the real
+  calendar.
+* Recap rows publish `sellDay`, the real 21st session (projected with holidays where not yet traded).
+  The track record shows, for each affected pick, "the real sell day is X: sell at that close". The
+  cards' printed `cardSell` is kept as printed.
+* Today's card (ASH, 30 Nov) corrected by hand from Mon Dec 28 to Tue Dec 29 in `stock.json`,
+  `edition.json` and the 30 Nov archive. The log keeps `cardSell: 2026-12-28`, what was printed first.
+* **Never again, part 1 (`deploy.yml`):** on a data run (`data_run: true`, passed by edition, stocks,
+  water polo, poll and catalog), failing unit tests no longer stop publication. The code was tested when
+  pushed and only data changed; every builder validates its own output. A `report` job then fails the
+  run and names it, so the failure is still seen. Pushes of code stay fully gated.
+* **Never again, part 2 (`edition-needed.mjs`):** every edition pre-check compares the live
+  `data/edition.json` and `data/stock.json` with the committed files and redeploys when they differ
+  (20-minute grace after a commit; network errors never block). A finished edition that fails to
+  publish for any reason is retried on the next scheduled run.
+
+
 ## Backtest
 
 <!-- backtest -->

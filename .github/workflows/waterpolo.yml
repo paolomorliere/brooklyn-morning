@@ -163,6 +163,8 @@ jobs:
     needs: collect
     if: needs.collect.outputs.changed == 'true'
     uses: ./.github/workflows/deploy.yml
+    with:
+      data_run: true
     permissions:
       contents: read
       pages: write

@@ -8,6 +8,12 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_call:
+    inputs:
+      # True when a data workflow (edition, stocks, water polo, poll, catalog) calls this after
+      # committing new data. See the test step below.
+      data_run:
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -24,6 +30,8 @@ jobs:
     # image change arriving on its own schedule would break the daily builds at a moment nobody chose.
     # Both runners are free for public repositories, so this costs nothing.
     runs-on: ubuntu-24.04
+    outputs:
+      tests: ${{ steps.tests.outcome }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +41,16 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm test
+      # On a push, failing tests stop the deploy: that is new code, and it is not published broken.
+      # On a data run they do not. The code was tested when it was pushed; only the data changed, and
+      # every data builder validates its own output before committing. On 2026-11-30 a test that read
+      # the live stock file failed the day new data arrived, and the morning edition, already built
+      # and committed, was never published. So a data run publishes, then `report` below turns the
+      # run red and names the failure, so the problem is still seen and fixed.
+      - name: Run npm test
+        id: tests
+        continue-on-error: ${{ inputs.data_run == true }}
+        run: npm test
       - name: Build
         env:
           # Project sites live at https://<user>.github.io/<repo>/ ; a repo named <user>.github.io lives at the root.
@@ -58,3 +75,13 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # A data run that published despite failing tests still ends red, so the failure is not lost.
+  report:
+    needs: [build, deploy]
+    if: always() && needs.build.outputs.tests == 'failure'
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          echo "::error::Unit tests failed on this data run. The new data was published anyway (deploy: ${{ needs.deploy.result }}); the failing test needs fixing."
+          exit 1

@@ -319,6 +319,8 @@ jobs:
     needs: pick
     if: needs.pick.outputs.changed == 'true' || needs.pick.outputs.patched == 'true'
     uses: ./.github/workflows/deploy.yml
+    with:
+      data_run: true
     permissions:
       contents: read
       pages: write

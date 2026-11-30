@@ -103,6 +103,7 @@ jobs:
       SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      redeploy: ${{ steps.check.outputs.redeploy }}
     steps:
       - uses: actions/checkout@v4
 
@@ -124,7 +125,7 @@ jobs:
           # `inputs` is empty on a schedule or a workflow_run, so these only fire on a real dispatch.
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "force" ]; then echo "action=force" >> "$GITHUB_OUTPUT"; echo "force: manual run"; exit 0; fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "refresh" ]; then echo "action=refresh" >> "$GITHUB_OUTPUT"; echo "refresh: manual run"; exit 0; fi
-          node scripts/edition-needed.mjs
+          HEAD_AGE_MIN=$(( ( $(date +%s) - $(git log -1 --format=%ct) ) / 60 )) node scripts/edition-needed.mjs
 
       - uses: actions/setup-node@v4
         if: steps.check.outputs.action != 'skip'
@@ -231,10 +232,14 @@ jobs:
           fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
+  # Also runs when nothing new was built but the live site is behind what is committed (see
+  # scripts/edition-needed.mjs): a finished edition that failed to publish is retried on the next run.
   deploy:
     needs: build-edition
-    if: needs.build-edition.outputs.changed == 'true'
+    if: needs.build-edition.outputs.changed == 'true' || needs.build-edition.outputs.redeploy == 'true'
     uses: ./.github/workflows/deploy.yml
+    with:
+      data_run: true
     permissions:
       contents: read
       pages: write

@@ -85,7 +85,9 @@ import {
   HORIZON_SESSIONS,
   calendarFrom,
   entrySession,
+  exitSession,
   measurePick,
+  projectSessions,
   plannedWindow,
   sessionIndexAtOrBefore,
   summarise,
@@ -598,6 +600,9 @@ function risksFor(row, { digestHorizon }) {
 /* ------------------------------------------------------------------ the recap */
 
 function recapFor(picks, { strategyVersion, calendar, series, dividendsFor, benchmarks, asOf, horizon, note }) {
+  // The real calendar, continued past its last bar by the holiday-aware projection: where a hold ends,
+  // for picks that have not reached it yet.
+  const extended = [...calendar, ...projectSessions(calendar, horizon + 2)];
   const rows = picks.map((p) => {
     const bars = series.get(tapeSymbol(p.ticker)) ?? [];
     const measured = measurePick(
@@ -613,6 +618,13 @@ function recapFor(picks, { strategyVersion, calendar, series, dividendsFor, benc
       // What the card told Paolo to do. Version 1 cards gave no sell day, so theirs are null.
       cardBuy: p.cardBuy ?? null,
       cardSell: p.cardSell ?? null,
+      // The real sell day: the 21st session of the hold, read off the trading calendar (projected with
+      // NYSE holidays where it has not traded yet). Differs from `cardSell` when a card's own projection
+      // missed a holiday, which every card printed before 2026-11-30 did across Thanksgiving.
+      sellDay: (() => {
+        const entry = measured.entryDate ?? entrySession(extended, p.publishedAt ?? `${p.date}T10:00:00.000Z`);
+        return entry ? exitSession(extended, entry, measured.horizon ?? horizon) : null;
+      })(),
       status: measured.status,
       reason: measured.reason ?? null,
       entryDate: measured.entryDate ?? null,
