@@ -663,6 +663,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-11-30",
    "cardSell": "2026-12-28"
+  },
+  {
+   "date": "2026-12-01",
+   "publishedAt": "2026-12-01T10:59:05.759Z",
+   "ticker": "GAP",
+   "name": "Gap, Inc. (The)",
+   "cik": "39911",
+   "sic": "5651",
+   "division": "Retail Trade",
+   "decisionSession": "2026-11-30",
+   "plannedEntry": "2026-12-01",
+   "referenceClose": 23.22,
+   "rankScore": 95,
+   "composite": 0.7561705190743663,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-01",
+   "cardSell": "2026-12-30"
   }
  ]
 }
