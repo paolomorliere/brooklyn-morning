@@ -680,6 +680,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-01",
    "cardSell": "2026-12-30"
+  },
+  {
+   "date": "2026-12-02",
+   "publishedAt": "2026-12-02T06:06:08.605Z",
+   "ticker": "UNFI",
+   "name": "United Natural Foods, Inc.",
+   "cik": "1020859",
+   "sic": "5141",
+   "division": "Wholesale Trade",
+   "decisionSession": "2026-12-01",
+   "plannedEntry": "2026-12-02",
+   "referenceClose": 46.89,
+   "rankScore": 100,
+   "composite": 0.33514103731443895,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-02",
+   "cardSell": "2026-12-31"
   }
  ]
 }
