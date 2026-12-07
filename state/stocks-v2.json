@@ -714,6 +714,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-03",
    "cardSell": "2027-01-04"
+  },
+  {
+   "date": "2026-12-07",
+   "publishedAt": "2026-12-07T10:40:48.570Z",
+   "ticker": "J",
+   "name": "Jacobs Solutions Inc.",
+   "cik": "52988",
+   "sic": "1600",
+   "division": "Construction",
+   "decisionSession": "2026-12-04",
+   "plannedEntry": "2026-12-07",
+   "referenceClose": 155.44,
+   "rankScore": 83,
+   "composite": 0.2843424960358478,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-07",
+   "cardSell": "2027-01-06"
   }
  ]
 }

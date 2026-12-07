@@ -1,21 +1,279 @@
 {
- "builtAt": "2026-12-04T05:05:15.290Z",
- "decidedFor": "2026-12-04",
- "outcome": "none-qualified",
+ "builtAt": "2026-12-07T10:40:48.874Z",
+ "decidedFor": "2026-12-07",
+ "outcome": "pick",
  "strategyVersion": 2,
  "strategyHash": "46527bc8ea38a026",
  "block": {
-  "kind": "unavailable",
-  "reason": "No candidate qualified today. The test that removed the most was book-full: all 21 position slots are already open — 3,179 of 3,179 screened.",
-  "rule": "Universe: every US-listed common stock on NYSE, Nasdaq or NYSE American — about 4,700 names from Nasdaq Trader's own file. Eligible means: priced at $5 or more, median daily turnover of $20M or more over 60 sessions, at least 253 sessions of history, a 10-Q or 10-K whose period ended within 200 days, close above the 200-session average, volatility inside the day's 85th percentile, debt no more than 6× operating cash flow, no results announced in the last 2 sessions, and no position already open in the stock or a fourth in the same SIC division. Eligible candidates are then ranked on equally weighted z-scores within their sector group, over the signals that are defined for that group. One position per session, held 21 sessions, a twenty-first of capital each, 10 basis points of cost each way. Fundamentals are read as they stood on the decision date, never as they read today. The score is a ranking position among that day's eligible candidates. It is not a probability, a price target, or a forecast of any return.",
+  "kind": "pick",
   "strategyVersion": 2,
-  "lastPublishedFor": "2026-12-03"
+  "strategyHash": "46527bc8ea38a026",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T10:40:48.570Z",
+  "decisionSession": "2026-12-04",
+  "ticker": "J",
+  "name": "Jacobs Solutions Inc.",
+  "cik": "52988",
+  "sic": "1600",
+  "sector": "Construction",
+  "industry": "16",
+  "referenceClose": 155.44,
+  "referenceCloseDate": "2026-12-04",
+  "horizonSessions": 21,
+  "plannedEntry": "2026-12-07",
+  "plannedExit": "2027-01-06",
+  "thesis": "Ranked first among today's eligible candidates on six-month return against its sector, revenue growth, trailing year, six-month return against spy — revenue +31.1% over the trailing year, growth accelerating against the previous quarter, earnings fully backed by cash.",
+  "rankScore": 83,
+  "composite": 0.2843424960358478,
+  "scoredAgainst": "25 operating candidates",
+  "scanned": 4993,
+  "eligible": 42,
+  "signals": [
+   {
+    "key": "revenueGrowth",
+    "label": "Revenue growth, trailing year",
+    "value": 0.31148259282814994,
+    "z": 2.312726843893254,
+    "cohort": 25
+   },
+   {
+    "key": "growthAcceleration",
+    "label": "Growth acceleration",
+    "value": 0.14919407585829925,
+    "z": 1.4790277305882287,
+    "cohort": 25
+   },
+   {
+    "key": "grossMarginTrend",
+    "label": "Gross margin trend",
+    "value": -0.03970959054018408,
+    "z": -1.1383453665368395,
+    "cohort": 3
+   },
+   {
+    "key": "operatingMarginTrend",
+    "label": "Operating margin trend",
+    "value": -0.023002833015101636,
+    "z": -0.4714045130116674,
+    "cohort": 20
+   },
+   {
+    "key": "cashConversion",
+    "label": "Cash conversion",
+    "value": 1.6313858859409636,
+    "z": -0.17497913559800374,
+    "cohort": 23
+   },
+   {
+    "key": "grossProfitability",
+    "label": "Gross profit over assets",
+    "value": 0.2734757472890272,
+    "z": 1.1289301148552373,
+    "cohort": 3
+   },
+   {
+    "key": "leverage",
+    "label": "Debt over operating cash flow",
+    "value": 5.750505108907584,
+    "z": -1.8353936454210364,
+    "cohort": 21
+   },
+   {
+    "key": "fcfYield",
+    "label": "Free cash flow yield",
+    "value": 0.02927233063818169,
+    "z": -0.7677437451455195,
+    "cohort": 21
+   },
+   {
+    "key": "earningsYield",
+    "label": "Earnings yield",
+    "value": 0.021139290665542168,
+    "z": -0.6867588935082212,
+    "cohort": 25
+   },
+   {
+    "key": "peerPercentile",
+    "label": "Valuation against its own industry",
+    "value": 0.21428571428571427,
+    "z": -0.9854050125257708,
+    "cohort": 21
+   },
+   {
+    "key": "relativeStrengthSpy",
+    "label": "Six-month return against SPY",
+    "value": 0.2812200604286562,
+    "z": 1.6212188978641768,
+    "cohort": 25
+   },
+   {
+    "key": "relativeStrengthSector",
+    "label": "Six-month return against its sector",
+    "value": 0.5859166552370756,
+    "z": 2.9302366769763353,
+    "cohort": 25
+   }
+  ],
+  "signalsDropped": [],
+  "evidence": [
+   {
+    "label": "Revenue, trailing year",
+    "value": "$15.8bn, +31.1%",
+    "period": "4 qtrs to 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   {
+    "label": "Quarterly revenue, year on year",
+    "value": "+49.4%, against +34.5% the quarter before",
+    "period": "quarter to 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   {
+    "label": "Gross margin, trailing year",
+    "value": "20.8%, from 24.8%",
+    "period": "4 qtrs to 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "GrossProfit"
+   },
+   {
+    "label": "Operating margin, trailing year",
+    "value": "4.9%, from 7.2%",
+    "period": "4 qtrs to 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "OperatingIncomeLoss"
+   },
+   {
+    "label": "Cash conversion (cash flow ÷ earnings)",
+    "value": "1.63×",
+    "period": "4 qtrs to 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "NetCashProvidedByUsedInOperatingActivities"
+   },
+   {
+    "label": "Free cash flow, trailing year",
+    "value": "$529M (3.3% of revenue)",
+    "period": "4 qtrs to 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "NetCashProvidedByUsedInOperatingActivities − PaymentsToAcquirePropertyPlantAndEquipment"
+   },
+   {
+    "label": "Debt ÷ trailing operating cash flow",
+    "value": "5.75× (net 3.73×)",
+    "period": "at 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "LongTermDebtNoncurrent"
+   },
+   {
+    "label": "Return on equity, trailing year",
+    "value": "11.4%",
+    "period": "4 qtrs to 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "StockholdersEquity"
+   },
+   {
+    "label": "Equity ÷ assets",
+    "value": "27.8%",
+    "period": "at 2026-10-02",
+    "filed": "2026-11-23",
+    "tag": "StockholdersEquity"
+   },
+   {
+    "label": "Earnings yield / free cash flow yield",
+    "value": "2.1% / 2.9%",
+    "period": "trailing year against the reference close",
+    "filed": null,
+    "interpretation": true
+   },
+   {
+    "label": "Share count",
+    "value": "116,151,741 (market cap $18.1bn)",
+    "period": "at 2026-11-16",
+    "filed": "2026-11-23",
+    "tag": "EntityCommonStockSharesOutstanding"
+   }
+  ],
+  "peers": [
+   {
+    "ticker": "J",
+    "name": "Jacobs Solutions Inc.",
+    "revenueTtm": 15776851000,
+    "revenueGrowth": 0.31148259282814994,
+    "quarterYoY": 0.4937593592177121,
+    "grossMargin": 0.20841915791687454,
+    "operatingMargin": 0.048788570038469654,
+    "cashConversion": 1.6313858859409636,
+    "freeCashFlowTtm": 528501000
+   },
+   {
+    "ticker": "GVA",
+    "name": "Granite Construction Incorporated",
+    "revenueTtm": 5300038000,
+    "revenueGrowth": 0.25109718075533616,
+    "quarterYoY": 0.23218239578987898,
+    "grossMargin": 0.16078299815963584,
+    "operatingMargin": 0.07452663546940606,
+    "cashConversion": null,
+    "freeCashFlowTtm": 443155000
+   }
+  ],
+  "peerBasis": "28 candidates in all operating candidates, compared on free cash flow yield, all from the same source and the same periods.",
+  "runnersUp": [
+   {
+    "ticker": "MATX",
+    "name": "Matson, Inc.",
+    "rankScore": 81,
+    "why": "its weakest signal was six-month return against its sector (-0.92)"
+   },
+   {
+    "ticker": "WCN",
+    "name": "Waste Connections, Inc.",
+    "rankScore": 74,
+    "why": "its weakest signal was earnings yield (-1.05)"
+   },
+   {
+    "ticker": "DAL",
+    "name": "Delta Air Lines, Inc.",
+    "rankScore": 71,
+    "why": "its weakest signal was six-month return against spy (-0.51)"
+   }
+  ],
+  "counterargument": "It is an expensive stock: 47.3× trailing earnings and a 2.9% free cash flow yield, so the growth is already in the price and one weak quarter would cost a lot. debt is 5.75× trailing operating cash flow, which leaves less room if conditions turn.",
+  "invalidation": [
+   "Quarterly revenue growth falling below +34.5%, the rate it was running at the quarter before.",
+   "Gross margin falling back below 18.8%.",
+   "Cash conversion dropping below 1.0×, meaning earnings stop being backed by cash.",
+   "A close below the 200-session average, which stood at $135.59 on the decision date."
+  ],
+  "risks": [
+   "The most recent filing covers a period ending 2026-11-16, 18 days before the decision date.",
+   "One of the four quarters in the trailing year is the fourth quarter, which companies report only as part of the full year; it is derived as the annual figure less the first three quarters.",
+   "Point-in-time fundamentals are built from filings accepted up to 2026-12-04."
+  ],
+  "earnings": {
+   "estimate": "2027-02-02",
+   "basis": "the same fiscal quarter's announcement a year earlier (2026-02-03) plus 364 days",
+   "spreadDays": 18,
+   "confirmed": false,
+   "inWindow": false,
+   "nearWindow": false
+  },
+  "rule": "Universe: every US-listed common stock on NYSE, Nasdaq or NYSE American — about 4,700 names from Nasdaq Trader's own file. Eligible means: priced at $5 or more, median daily turnover of $20M or more over 60 sessions, at least 253 sessions of history, a 10-Q or 10-K whose period ended within 200 days, close above the 200-session average, volatility inside the day's 85th percentile, debt no more than 6× operating cash flow, no results announced in the last 2 sessions, and no position already open in the stock or a fourth in the same SIC division. Eligible candidates are then ranked on equally weighted z-scores within their sector group, over the signals that are defined for that group. One position per session, held 21 sessions, a twenty-first of capital each, 10 basis points of cost each way. Fundamentals are read as they stood on the decision date, never as they read today. The score is a ranking position among that day's eligible candidates. It is not a probability, a price target, or a forecast of any return.",
+  "validation": "The held-out window has not been opened. No claim of an edge is made or implied.",
+  "sources": {
+   "universe": "Nasdaq Trader nasdaqtraded.txt",
+   "identity": "SEC company_tickers.json",
+   "fundamentals": "SEC Financial Statement Data Sets (twelve quarters), point-in-time by accepted timestamp, topped up from companyfacts for companies that have filed since the newest data set",
+   "earnings": "EDGAR 8-K item 2.02",
+   "prices": "Massive (Polygon.io) grouped daily bars, splits and dividends"
+  }
  },
  "recaps": [
   {
    "kind": "recap",
    "strategyVersion": 2,
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "rows": [
     {
      "strategyVersion": 2,
@@ -509,19 +767,19 @@
      "cardBuy": "2026-11-05",
      "cardSell": "2026-12-03",
      "sellDay": "2026-12-04",
-     "status": "open",
+     "status": "complete",
      "reason": null,
      "entryDate": "2026-11-05",
      "entryPrice": 56.99,
-     "valueDate": "2026-12-03",
-     "valuePrice": 51.32,
-     "sessionsHeld": 20,
+     "valueDate": "2026-12-04",
+     "valuePrice": 52.38,
+     "sessionsHeld": 21,
      "horizon": 21,
-     "netPct": -10.129035730018343,
-     "grossPct": -9.949113879628001,
-     "excessSpyPct": -6.65592602259355,
-     "spyPct": -3.473109707424793,
-     "excessRspPct": -8.240038961685647
+     "netPct": -8.272776530365567,
+     "grossPct": -8.089138445341282,
+     "excessSpyPct": -3.35015725524741,
+     "spyPct": -4.922619275118157,
+     "excessRspPct": -6.31240683979467
     },
     {
      "strategyVersion": 2,
@@ -536,15 +794,15 @@
      "reason": null,
      "entryDate": "2026-11-06",
      "entryPrice": 25.74,
-     "valueDate": "2026-12-03",
-     "valuePrice": 24.7,
-     "sessionsHeld": 19,
+     "valueDate": "2026-12-04",
+     "valuePrice": 24.52,
+     "sessionsHeld": 20,
      "horizon": 21,
-     "netPct": -4.232131504858749,
-     "grossPct": -4.040404040404033,
-     "excessSpyPct": -4.785244800982347,
-     "spyPct": 0.5531132961235974,
-     "excessRspPct": -6.372502520065448
+     "netPct": -4.9300349999650495,
+     "grossPct": -4.739704739704731,
+     "excessSpyPct": -3.973178386747256,
+     "spyPct": -0.9568566132177936,
+     "excessRspPct": -6.9961018442049605
     },
     {
      "strategyVersion": 2,
@@ -559,15 +817,15 @@
      "reason": null,
      "entryDate": "2026-11-09",
      "entryPrice": 15.8,
-     "valueDate": "2026-12-03",
-     "valuePrice": 14.69,
-     "sessionsHeld": 18,
+     "valueDate": "2026-12-04",
+     "valuePrice": 15.54,
+     "sessionsHeld": 19,
      "horizon": 21,
-     "netPct": -7.2110800591813184,
-     "grossPct": -7.025316455696206,
-     "excessSpyPct": -6.797896842330509,
-     "spyPct": -0.41318321685080983,
-     "excessRspPct": -7.866716718682154
+     "netPct": -1.8420819686642442,
+     "grossPct": -1.6455696202531733,
+     "excessSpyPct": 0.0665606306007871,
+     "spyPct": -1.9086425992650313,
+     "excessRspPct": -2.4244945585755406
     },
     {
      "strategyVersion": 2,
@@ -582,15 +840,15 @@
      "reason": null,
      "entryDate": "2026-11-10",
      "entryPrice": 378.13,
-     "valueDate": "2026-12-03",
-     "valuePrice": 375.78,
-     "sessionsHeld": 17,
+     "valueDate": "2026-12-04",
+     "valuePrice": 376.21,
+     "sessionsHeld": 18,
      "horizon": 21,
-     "netPct": -0.8200378681430087,
-     "grossPct": -0.6214793853965617,
-     "excessSpyPct": 0.3907026828937843,
-     "spyPct": -1.210740551036793,
-     "excessRspPct": -0.9393700743826838
+     "netPct": -0.7065475713824099,
+     "grossPct": -0.507761880834634,
+     "excessSpyPct": 1.9876757306534487,
+     "spyPct": -2.6942233020358586,
+     "excessRspPct": -0.7530458540383589
     },
     {
      "strategyVersion": 2,
@@ -605,15 +863,15 @@
      "reason": null,
      "entryDate": "2026-11-11",
      "entryPrice": 44.12,
-     "valueDate": "2026-12-03",
-     "valuePrice": 42.21,
-     "sessionsHeld": 16,
+     "valueDate": "2026-12-04",
+     "valuePrice": 43.32,
+     "sessionsHeld": 17,
      "horizon": 21,
-     "netPct": -4.520253092329218,
-     "grossPct": -4.329102447869437,
-     "excessSpyPct": -2.1529680926695383,
-     "spyPct": -2.36728499965968,
-     "excessRspPct": -3.809873321156887
+     "netPct": -2.009413976775698,
+     "grossPct": -1.8132366273798661,
+     "excessSpyPct": 1.8239863621839825,
+     "spyPct": -3.8334003389596805,
+     "excessRspPct": -1.2268038735281928
     },
     {
      "strategyVersion": 2,
@@ -628,15 +886,15 @@
      "reason": null,
      "entryDate": "2026-11-12",
      "entryPrice": 38.38,
-     "valueDate": "2026-12-03",
-     "valuePrice": 37.6,
-     "sessionsHeld": 15,
+     "valueDate": "2026-12-04",
+     "valuePrice": 36.5,
+     "sessionsHeld": 16,
      "horizon": 21,
-     "netPct": -2.2280481373759042,
-     "grossPct": -2.0323084940072955,
-     "excessSpyPct": -0.2259243572458547,
-     "spyPct": -2.0021237801300495,
-     "excessRspPct": -0.9492163419927424
+     "netPct": -5.088397792931398,
+     "grossPct": -4.898384575299641,
+     "excessSpyPct": -1.6146751789035796,
+     "spyPct": -3.473722614027819,
+     "excessRspPct": -3.737749197908602
     },
     {
      "strategyVersion": 2,
@@ -651,15 +909,15 @@
      "reason": null,
      "entryDate": "2026-11-13",
      "entryPrice": 191.45,
-     "valueDate": "2026-12-03",
-     "valuePrice": 185.41,
-     "sessionsHeld": 14,
+     "valueDate": "2026-12-04",
+     "valuePrice": 184.67,
+     "sessionsHeld": 15,
      "horizon": 21,
-     "netPct": -3.348367485217818,
-     "grossPct": -3.154870723426473,
-     "excessSpyPct": -0.561043570654085,
-     "spyPct": -2.787323914563733,
-     "excessRspPct": -2.501410191068043
+     "netPct": -3.7341191062789325,
+     "grossPct": -3.5413946200052226,
+     "excessSpyPct": 0.5130125743882386,
+     "spyPct": -4.247131680667171,
+     "excessRspPct": -2.8150308362587473
     },
     {
      "strategyVersion": 2,
@@ -674,15 +932,15 @@
      "reason": null,
      "entryDate": "2026-11-16",
      "entryPrice": 47.88,
-     "valueDate": "2026-12-03",
-     "valuePrice": 46.2,
-     "sessionsHeld": 13,
+     "valueDate": "2026-12-04",
+     "valuePrice": 46.42,
+     "sessionsHeld": 14,
      "horizon": 21,
-     "netPct": -3.7015615962984194,
-     "grossPct": -3.508771929824561,
-     "excessSpyPct": -2.264161591306213,
-     "spyPct": -1.4374000049922064,
-     "excessRspPct": -3.0876841005620936
+     "netPct": -3.2429976038998443,
+     "grossPct": -3.049289891395157,
+     "excessSpyPct": -0.3255185113449577,
+     "spyPct": -2.9174790925548866,
+     "excessRspPct": -2.556819573469127
     },
     {
      "strategyVersion": 2,
@@ -697,15 +955,15 @@
      "reason": null,
      "entryDate": "2026-11-17",
      "entryPrice": 103.84,
-     "valueDate": "2026-12-03",
-     "valuePrice": 103.88,
-     "sessionsHeld": 12,
+     "valueDate": "2026-12-04",
+     "valuePrice": 105.8,
+     "sessionsHeld": 13,
      "horizon": 21,
-     "netPct": -0.16135636320536717,
-     "grossPct": 0.038520801232655444,
-     "excessSpyPct": -0.22831110562814283,
-     "spyPct": 0.06695474242277566,
-     "excessRspPct": -0.9924156145728502
+     "netPct": 1.6839477933468627,
+     "grossPct": 1.8875192604006052,
+     "excessSpyPct": 3.119662492252162,
+     "spyPct": -1.4357146989052993,
+     "excessRspPct": 0.9262402264397673
     },
     {
      "strategyVersion": 2,
@@ -720,15 +978,15 @@
      "reason": null,
      "entryDate": "2026-11-18",
      "entryPrice": 64,
-     "valueDate": "2026-12-03",
-     "valuePrice": 56.03,
-     "sessionsHeld": 11,
+     "valueDate": "2026-12-04",
+     "valuePrice": 56.38,
+     "sessionsHeld": 12,
      "horizon": 21,
-     "netPct": -12.628043831168823,
-     "grossPct": -12.453124999999998,
-     "excessSpyPct": -13.379968115305818,
-     "spyPct": 0.7519242841369955,
-     "excessRspPct": -14.780279493134096
+     "netPct": -12.08226148851147,
+     "grossPct": -11.906249999999996,
+     "excessSpyPct": -11.321230390259984,
+     "spyPct": -0.7610310982514856,
+     "excessRspPct": -14.160184348321991
     },
     {
      "strategyVersion": 2,
@@ -743,15 +1001,15 @@
      "reason": null,
      "entryDate": "2026-11-19",
      "entryPrice": 14.28,
-     "valueDate": "2026-12-03",
-     "valuePrice": 15.38,
-     "sessionsHeld": 10,
+     "valueDate": "2026-12-04",
+     "valuePrice": 15.76,
+     "sessionsHeld": 11,
      "horizon": 21,
-     "netPct": 7.487890260999519,
-     "grossPct": 7.703081232493014,
-     "excessSpyPct": 7.294742548231992,
-     "spyPct": 0.1931477127675274,
-     "excessRspPct": 5.66211026392589
+     "netPct": 10.143637874730338,
+     "grossPct": 10.364145658263313,
+     "excessSpyPct": 11.455054597704727,
+     "spyPct": -1.31141672297439,
+     "excessRspPct": 8.39193319274052
     },
     {
      "strategyVersion": 2,
@@ -766,15 +1024,15 @@
      "reason": null,
      "entryDate": "2026-11-20",
      "entryPrice": 107.05,
-     "valueDate": "2026-12-03",
-     "valuePrice": 117.14,
-     "sessionsHeld": 9,
+     "valueDate": "2026-12-04",
+     "valuePrice": 118.72,
+     "sessionsHeld": 10,
      "horizon": 21,
-     "netPct": 9.206869729989787,
-     "grossPct": 9.425502101821582,
-     "excessSpyPct": 5.657849728507713,
-     "spyPct": 3.5490200014820728,
-     "excessRspPct": 5.498184607256795
+     "netPct": 10.679866607003486,
+     "grossPct": 10.901447921532004,
+     "excessSpyPct": 8.685804967512322,
+     "spyPct": 1.9940616394911626,
+     "excessRspPct": 7.046626558470903
     },
     {
      "strategyVersion": 2,
@@ -789,15 +1047,15 @@
      "reason": null,
      "entryDate": "2026-11-23",
      "entryPrice": 107.87,
-     "valueDate": "2026-12-03",
-     "valuePrice": 125.23,
-     "sessionsHeld": 8,
+     "valueDate": "2026-12-04",
+     "valuePrice": 123.65,
+     "sessionsHeld": 9,
      "horizon": 21,
-     "netPct": 15.861490877714113,
-     "grossPct": 16.093445814406238,
-     "excessSpyPct": 13.852132281138596,
-     "spyPct": 2.0093585965755167,
-     "excessRspPct": 12.318872504577172
+     "netPct": 14.399691344161546,
+     "grossPct": 14.628719755260967,
+     "excessSpyPct": 13.922170568444248,
+     "spyPct": 0.47752077571729945,
+     "excessRspPct": 10.932397236459291
     },
     {
      "strategyVersion": 2,
@@ -812,15 +1070,15 @@
      "reason": null,
      "entryDate": "2026-11-24",
      "entryPrice": 158.89,
-     "valueDate": "2026-12-03",
-     "valuePrice": 178.06,
-     "sessionsHeld": 7,
+     "valueDate": "2026-12-04",
+     "valuePrice": 184.17,
+     "sessionsHeld": 8,
      "horizon": 21,
-     "netPct": 11.841044599556817,
-     "grossPct": 12.0649505947511,
-     "excessSpyPct": 8.521957204699326,
-     "spyPct": 3.3190873948574895,
-     "excessRspPct": 8.03442408315771
+     "netPct": 15.678789081772294,
+     "grossPct": 15.910378249103152,
+     "excessSpyPct": 13.91120723371384,
+     "spyPct": 1.7675818480584526,
+     "excessRspPct": 11.947684884744936
     },
     {
      "strategyVersion": 2,
@@ -835,15 +1093,15 @@
      "reason": null,
      "entryDate": "2026-11-25",
      "entryPrice": 20.85,
-     "valueDate": "2026-12-03",
-     "valuePrice": 21.84,
-     "sessionsHeld": 6,
+     "valueDate": "2026-12-04",
+     "valuePrice": 21.66,
+     "sessionsHeld": 7,
      "horizon": 21,
-     "netPct": 4.538914323086973,
-     "grossPct": 4.748201438848909,
-     "excessSpyPct": -0.5356572244920255,
-     "spyPct": 5.074571547578999,
-     "excessRspPct": 0.7420956687828051
+     "netPct": 3.6773298643802077,
+     "grossPct": 3.8848920863309377,
+     "excessSpyPct": 0.18062533725378138,
+     "spyPct": 3.4967045271264263,
+     "excessRspPct": -0.043979601123878
     },
     {
      "strategyVersion": 2,
@@ -858,15 +1116,15 @@
      "reason": null,
      "entryDate": "2026-11-27",
      "entryPrice": 150.4,
-     "valueDate": "2026-12-03",
-     "valuePrice": 149.75,
-     "sessionsHeld": 5,
+     "valueDate": "2026-12-04",
+     "valuePrice": 149.91,
+     "sessionsHeld": 6,
      "horizon": 21,
-     "netPct": -0.6311175526601098,
-     "grossPct": -0.43218085106383475,
-     "excessSpyPct": -2.4254562850018035,
-     "spyPct": 1.7943387323416937,
-     "excessRspPct": -1.7566857740357489
+     "netPct": -0.5249471273407469,
+     "grossPct": -0.32579787234042756,
+     "excessSpyPct": -0.790676914731292,
+     "spyPct": 0.2657297873905451,
+     "excessRspPct": -1.5769494174832088
     },
     {
      "strategyVersion": 2,
@@ -881,15 +1139,15 @@
      "reason": null,
      "entryDate": "2026-11-27",
      "entryPrice": 202.6,
-     "valueDate": "2026-12-03",
-     "valuePrice": 213.7,
-     "sessionsHeld": 5,
+     "valueDate": "2026-12-04",
+     "valuePrice": 222.21,
+     "sessionsHeld": 6,
      "horizon": 21,
-     "netPct": 5.2680291081080854,
-     "grossPct": 5.478775913129308,
-     "excessSpyPct": 3.4736903757663917,
-     "spyPct": 1.7943387323416937,
-     "excessRspPct": 4.142460886732446
+     "netPct": 9.460031577504457,
+     "grossPct": 9.679170779861801,
+     "excessSpyPct": 9.194301790113911,
+     "spyPct": 0.2657297873905451,
+     "excessRspPct": 8.408029287361995
     },
     {
      "strategyVersion": 2,
@@ -904,15 +1162,15 @@
      "reason": null,
      "entryDate": "2026-11-30",
      "entryPrice": 71.24,
-     "valueDate": "2026-12-03",
-     "valuePrice": 72.16,
-     "sessionsHeld": 4,
+     "valueDate": "2026-12-04",
+     "valuePrice": 72.31,
+     "sessionsHeld": 5,
      "horizon": 21,
-     "netPct": 1.089028882403409,
-     "grossPct": 1.291409320606407,
-     "excessSpyPct": 0.1250909292482394,
-     "spyPct": 0.9639379531551695,
-     "excessRspPct": 0.5668572433920938
+     "netPct": 1.2991640588496445,
+     "grossPct": 1.5019651880965768,
+     "excessSpyPct": 1.8513652210385256,
+     "spyPct": -0.5522011621888812,
+     "excessRspPct": 0.850119397478788
     },
     {
      "strategyVersion": 2,
@@ -927,15 +1185,15 @@
      "reason": null,
      "entryDate": "2026-12-01",
      "entryPrice": 23.21,
-     "valueDate": "2026-12-03",
-     "valuePrice": 21.76,
-     "sessionsHeld": 3,
+     "valueDate": "2026-12-04",
+     "valuePrice": 21.49,
+     "sessionsHeld": 4,
      "horizon": 21,
-     "netPct": -6.434625262716597,
-     "grossPct": -6.247307195174489,
-     "excessSpyPct": -6.892041393151594,
-     "spyPct": 0.4574161304349955,
-     "excessRspPct": -7.164049615177726
+     "netPct": -7.595592688225183,
+     "grossPct": -7.4105988797932065,
+     "excessSpyPct": -6.544475959210761,
+     "spyPct": -1.051116729014423,
+     "excessRspPct": -8.251739292680526
     },
     {
      "strategyVersion": 2,
@@ -950,15 +1208,15 @@
      "reason": null,
      "entryDate": "2026-12-02",
      "entryPrice": 46.83,
-     "valueDate": "2026-12-03",
-     "valuePrice": 48.99,
-     "sessionsHeld": 2,
+     "valueDate": "2026-12-04",
+     "valuePrice": 50.78,
+     "sessionsHeld": 3,
      "horizon": 21,
-     "netPct": 4.403412090792003,
-     "grossPct": 4.6124279308135785,
-     "excessSpyPct": 4.27679279103248,
-     "spyPct": 0.1266192997595228,
-     "excessRspPct": 4.03955753751466
+     "netPct": 8.218111164940133,
+     "grossPct": 8.434764040145204,
+     "excessSpyPct": 9.595057267690589,
+     "spyPct": -1.3769461027504537,
+     "excessRspPct": 7.927268418194244
     },
     {
      "strategyVersion": 2,
@@ -973,26 +1231,48 @@
      "reason": null,
      "entryDate": "2026-12-03",
      "entryPrice": 213.4,
-     "valueDate": "2026-12-03",
-     "valuePrice": 216.41,
-     "sessionsHeld": 1,
+     "valueDate": "2026-12-04",
+     "valuePrice": 216.61,
+     "sessionsHeld": 2,
      "horizon": 21,
-     "netPct": 1.207878344710589,
-     "grossPct": 1.4104967197750673,
-     "excessSpyPct": 0.41884722718563694,
-     "spyPct": 0.789031117524952,
-     "excessRspPct": 0.3560048651896519
+     "netPct": 1.3014118028176203,
+     "grossPct": 1.5042174320524904,
+     "excessSpyPct": 2.0258932876419222,
+     "spyPct": -0.724481484824302,
+     "excessRspPct": 0.5229051495071246
+    },
+    {
+     "strategyVersion": 2,
+     "date": "2026-12-07",
+     "ticker": "J",
+     "name": "Jacobs Solutions Inc.",
+     "publishedAt": "2026-12-07T10:40:48.570Z",
+     "cardBuy": "2026-12-07",
+     "cardSell": "2027-01-06",
+     "sellDay": "2027-01-06",
+     "status": "not-entered",
+     "reason": "the market has not opened since publication",
+     "entryDate": null,
+     "entryPrice": null,
+     "valueDate": null,
+     "valuePrice": null,
+     "sessionsHeld": 0,
+     "horizon": 21,
+     "netPct": null,
+     "grossPct": null,
+     "excessSpyPct": null,
+     "spyPct": null,
+     "excessRspPct": null
     }
    ],
-   "completed": 20,
-   "open": 21,
-   "meanNetPct": -2.59502621536503,
-   "meanExcessSpyPct": 1.5595256275038472,
-   "meanExcessRspPct": -3.7691289006636897,
-   "winRate": 0.4,
-   "mixedHorizonMeanPct": -1.1473566969051947,
+   "completed": 21,
+   "open": 20,
+   "meanNetPct": -2.865395277984103,
+   "meanExcessSpyPct": 1.325731204515692,
+   "meanExcessRspPct": -3.8902373739556415,
+   "winRate": 0.38095238095238093,
+   "mixedHorizonMeanPct": -0.6192125363935257,
    "horizonsSpanned": [
-    1,
     2,
     3,
     4,
@@ -1019,7 +1299,7 @@
   {
    "kind": "recap",
    "strategyVersion": 1,
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "rows": [
     {
      "strategyVersion": 1,
