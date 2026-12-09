@@ -748,6 +748,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-08",
    "cardSell": "2027-01-07"
+  },
+  {
+   "date": "2026-12-09",
+   "publishedAt": "2026-12-09T06:50:48.731Z",
+   "ticker": "RNG",
+   "name": "RingCentral, Inc.",
+   "cik": "1384905",
+   "sic": "7374",
+   "division": "Services",
+   "decisionSession": "2026-12-08",
+   "plannedEntry": "2026-12-09",
+   "referenceClose": 77.93,
+   "rankScore": 99,
+   "composite": 0.8908076738291634,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-09",
+   "cardSell": "2027-01-08"
   }
  ]
 }
