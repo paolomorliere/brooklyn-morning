@@ -1,8 +1,8 @@
 {
   "liu": {
     "etag": null,
-    "lastModified": "Mon, 14 Dec 2026 04:19:20 GMT",
-    "at": "2026-12-14T04:19:20.592Z"
+    "lastModified": "Mon, 14 Dec 2026 17:11:55 GMT",
+    "at": "2026-12-14T17:11:54.687Z"
   },
   "harvard": {
     "etag": null,
@@ -10,58 +10,58 @@
     "at": "2026-12-13T05:08:52.175Z"
   },
   "princeton": {
-    "etag": "W/\"5yMw75m6iW\"",
-    "lastModified": "Mon, 14 Dec 2026 04:19:21 GMT",
-    "at": "2026-12-14T04:19:20.621Z"
+    "etag": "W/\"a1s5qwVsdH\"",
+    "lastModified": "Mon, 14 Dec 2026 17:11:55 GMT",
+    "at": "2026-12-14T17:11:54.797Z"
   },
   "mit": {
     "etag": null,
-    "lastModified": "Mon, 14 Dec 2026 04:19:20 GMT",
-    "at": "2026-12-14T04:19:20.622Z"
+    "lastModified": "Mon, 14 Dec 2026 17:11:55 GMT",
+    "at": "2026-12-14T17:11:54.797Z"
   },
   "brown": {
-    "etag": "W/\"tteckkPANr\"",
-    "lastModified": "Mon, 14 Dec 2026 04:19:21 GMT",
-    "at": "2026-12-14T04:19:20.677Z"
+    "etag": "W/\"0GGff7N3lE\"",
+    "lastModified": "Mon, 14 Dec 2026 17:11:55 GMT",
+    "at": "2026-12-14T17:11:54.936Z"
   },
   "iona": {
     "etag": null,
-    "lastModified": "Mon, 14 Dec 2026 04:13:43 GMT",
-    "at": "2026-12-14T04:19:21.453Z"
+    "lastModified": "Mon, 14 Dec 2026 17:11:56 GMT",
+    "at": "2026-12-14T17:11:55.953Z"
   },
   "wagner": {
     "etag": null,
-    "lastModified": "Mon, 14 Dec 2026 04:19:21 GMT",
-    "at": "2026-12-14T04:19:21.550Z"
+    "lastModified": "Mon, 14 Dec 2026 17:11:56 GMT",
+    "at": "2026-12-14T17:11:56.114Z"
   },
   "fordham": {
     "etag": null,
-    "lastModified": "Mon, 14 Dec 2026 04:19:21 GMT",
-    "at": "2026-12-14T04:19:21.666Z"
+    "lastModified": "Mon, 14 Dec 2026 17:11:56 GMT",
+    "at": "2026-12-14T17:11:56.181Z"
   },
   "bucknell": {
-    "etag": "W/\"EZW04ENZmO\"",
-    "lastModified": "Mon, 14 Dec 2026 04:19:22 GMT",
-    "at": "2026-12-14T04:19:21.852Z"
+    "etag": "W/\"DchAzEym7Y\"",
+    "lastModified": "Mon, 14 Dec 2026 17:11:57 GMT",
+    "at": "2026-12-14T17:11:56.592Z"
   },
   "air-force": {
-    "etag": "W/\"qPRTGtZQc5\"",
-    "lastModified": "Mon, 14 Dec 2026 04:19:22 GMT",
-    "at": "2026-12-14T04:19:21.889Z"
+    "etag": "W/\"pYF36dxeUc\"",
+    "lastModified": "Mon, 14 Dec 2026 17:11:57 GMT",
+    "at": "2026-12-14T17:11:56.700Z"
   },
   "navy": {
     "etag": null,
-    "lastModified": "Mon, 14 Dec 2026 04:19:22 GMT",
-    "at": "2026-12-14T04:19:21.933Z"
+    "lastModified": "Mon, 14 Dec 2026 17:11:56 GMT",
+    "at": "2026-12-14T17:11:56.732Z"
   },
   "mount-st-marys": {
     "etag": null,
-    "lastModified": "Mon, 14 Dec 2026 04:19:22 GMT",
-    "at": "2026-12-14T04:19:22.468Z"
+    "lastModified": "Mon, 14 Dec 2026 17:11:57 GMT",
+    "at": "2026-12-14T17:11:57.431Z"
   },
   "george-washington": {
-    "etag": "W/\"s6JwloQYDB\"",
-    "lastModified": "Mon, 14 Dec 2026 04:19:23 GMT",
-    "at": "2026-12-14T04:19:22.702Z"
+    "etag": "W/\"9mY5VCCEix\"",
+    "lastModified": "Mon, 14 Dec 2026 17:11:57 GMT",
+    "at": "2026-12-14T17:11:57.463Z"
   }
 }
