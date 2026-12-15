@@ -816,6 +816,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-14",
    "cardSell": "2027-01-13"
+  },
+  {
+   "date": "2026-12-15",
+   "publishedAt": "2026-12-15T05:42:41.915Z",
+   "ticker": "VCTR",
+   "name": "Victory Capital Holdings, Inc.",
+   "cik": "1570827",
+   "sic": "6282",
+   "division": "Finance, Insurance and Real Estate",
+   "decisionSession": "2026-12-14",
+   "plannedEntry": "2026-12-15",
+   "referenceClose": 112.46,
+   "rankScore": 99,
+   "composite": 0.8798045064166518,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-15",
+   "cardSell": "2027-01-14"
   }
  ]
 }
