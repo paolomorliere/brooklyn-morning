@@ -884,6 +884,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-18",
    "cardSell": "2027-01-20"
+  },
+  {
+   "date": "2026-12-21",
+   "publishedAt": "2026-12-21T07:57:53.118Z",
+   "ticker": "DXC",
+   "name": "DXC Technology Company",
+   "cik": "1688568",
+   "sic": "7374",
+   "division": "Services",
+   "decisionSession": "2026-12-18",
+   "plannedEntry": "2026-12-21",
+   "referenceClose": 14.84,
+   "rankScore": 99,
+   "composite": 0.858765749491487,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-21",
+   "cardSell": "2027-01-21"
   }
  ]
 }
