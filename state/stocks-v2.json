@@ -952,6 +952,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-24",
    "cardSell": "2027-01-26"
+  },
+  {
+   "date": "2026-12-25",
+   "publishedAt": "2026-12-25T08:11:30.123Z",
+   "ticker": "BBY",
+   "name": "Best Buy Co., Inc.",
+   "cik": "764478",
+   "sic": "5731",
+   "division": "Retail Trade",
+   "decisionSession": "2026-12-24",
+   "plannedEntry": "2026-12-28",
+   "referenceClose": 92.65,
+   "rankScore": 100,
+   "composite": 0.8336273091106658,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-28",
+   "cardSell": "2027-01-27"
   }
  ]
 }
