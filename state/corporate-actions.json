@@ -1,205 +1,7 @@
 {
- "fetchedAt": "2026-12-22T08:06:11.442Z",
- "since": "2025-10-13",
+ "fetchedAt": "2026-12-29T08:57:45.855Z",
+ "since": "2025-10-17",
  "splits": [
-  {
-   "ticker": "CDT",
-   "execution_date": "2025-10-13",
-   "split_from": 8,
-   "split_to": 1
-  },
-  {
-   "ticker": "DPLS",
-   "execution_date": "2025-10-13",
-   "split_from": 200,
-   "split_to": 1
-  },
-  {
-   "ticker": "JYD",
-   "execution_date": "2025-10-13",
-   "split_from": 50,
-   "split_to": 1
-  },
-  {
-   "ticker": "LGCL",
-   "execution_date": "2025-10-13",
-   "split_from": 40,
-   "split_to": 1
-  },
-  {
-   "ticker": "LPSN",
-   "execution_date": "2025-10-13",
-   "split_from": 15,
-   "split_to": 1
-  },
-  {
-   "ticker": "NBFAX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9845
-  },
-  {
-   "ticker": "NBFCX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9927
-  },
-  {
-   "ticker": "NBGTX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9914
-  },
-  {
-   "ticker": "NBGUX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9657
-  },
-  {
-   "ticker": "NBMBX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9834
-  },
-  {
-   "ticker": "NBMLX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 1.0073
-  },
-  {
-   "ticker": "NBMTX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9951
-  },
-  {
-   "ticker": "NFAAX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.991
-  },
-  {
-   "ticker": "NFACX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9374
-  },
-  {
-   "ticker": "NFALX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 1.0045
-  },
-  {
-   "ticker": "NGDAX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9888
-  },
-  {
-   "ticker": "NGDCX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9301
-  },
-  {
-   "ticker": "NGDLX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 1.0037
-  },
-  {
-   "ticker": "NGDRX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9682
-  },
-  {
-   "ticker": "NGRDX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 1.0048
-  },
-  {
-   "ticker": "NMGAX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9899
-  },
-  {
-   "ticker": "NMGCX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9551
-  },
-  {
-   "ticker": "NMGRX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 0.9777
-  },
-  {
-   "ticker": "NRMGX",
-   "execution_date": "2025-10-13",
-   "split_from": 1,
-   "split_to": 1.012
-  },
-  {
-   "ticker": "PABAF",
-   "execution_date": "2025-10-13",
-   "split_from": 15,
-   "split_to": 1
-  },
-  {
-   "ticker": "PSIG",
-   "execution_date": "2025-10-13",
-   "split_from": 8,
-   "split_to": 1
-  },
-  {
-   "ticker": "GLIOF",
-   "execution_date": "2025-10-14",
-   "split_from": 40,
-   "split_to": 1
-  },
-  {
-   "ticker": "HCIIX",
-   "execution_date": "2025-10-14",
-   "split_from": 5,
-   "split_to": 1
-  },
-  {
-   "ticker": "PRMMF",
-   "execution_date": "2025-10-14",
-   "split_from": 10,
-   "split_to": 1
-  },
-  {
-   "ticker": "ESPGY",
-   "execution_date": "2025-10-15",
-   "split_from": 10,
-   "split_to": 1
-  },
-  {
-   "ticker": "RFLXF",
-   "execution_date": "2025-10-15",
-   "split_from": 10,
-   "split_to": 1
-  },
-  {
-   "ticker": "CBTTF",
-   "execution_date": "2025-10-16",
-   "split_from": 30,
-   "split_to": 1
-  },
-  {
-   "ticker": "KYSYF",
-   "execution_date": "2025-10-16",
-   "split_from": 558958,
-   "split_to": 1
-  },
   {
    "ticker": "ABCSX",
    "execution_date": "2025-10-17",
@@ -915,6 +717,12 @@
    "split_to": 1
   },
   {
+   "ticker": "CANG",
+   "execution_date": "2025-11-17",
+   "split_from": 1,
+   "split_to": 2
+  },
+  {
    "ticker": "EPWK",
    "execution_date": "2025-11-17",
    "split_from": 40,
@@ -943,12 +751,6 @@
    "execution_date": "2025-11-18",
    "split_from": 1000,
    "split_to": 1
-  },
-  {
-   "ticker": "OPEN",
-   "execution_date": "2025-11-18",
-   "split_from": 30,
-   "split_to": 31
   },
   {
    "ticker": "REDLF",
@@ -3042,13 +2844,13 @@
    "ticker": "AFOVF",
    "execution_date": "2026-02-03",
    "split_from": 1,
-   "split_to": 1.0173913043478262
+   "split_to": 1.0036231884057971
   },
   {
    "ticker": "AFOVF",
    "execution_date": "2026-02-03",
    "split_from": 1,
-   "split_to": 1.0036231884057971
+   "split_to": 1.0173913043478262
   },
   {
    "ticker": "AQIMF",
@@ -6906,13 +6708,13 @@
    "ticker": "CTRGF",
    "execution_date": "2026-06-10",
    "split_from": 1,
-   "split_to": 1.0878427787934186
+   "split_to": 1.009725776965265
   },
   {
    "ticker": "CTRGF",
    "execution_date": "2026-06-10",
    "split_from": 1,
-   "split_to": 1.009725776965265
+   "split_to": 1.0878427787934186
   },
   {
    "ticker": "ZAIRF",
@@ -10848,13 +10650,13 @@
    "ticker": "AFOVF",
    "execution_date": "2026-10-16",
    "split_from": 1,
-   "split_to": 1.0037481259370316
+   "split_to": 1.010119940029985
   },
   {
    "ticker": "AFOVF",
    "execution_date": "2026-10-16",
    "split_from": 1,
-   "split_to": 1.010119940029985
+   "split_to": 1.0037481259370316
   },
   {
    "ticker": "AMSLF",
@@ -10951,6 +10753,12 @@
    "execution_date": "2026-10-21",
    "split_from": 5,
    "split_to": 1
+  },
+  {
+   "ticker": "POM",
+   "execution_date": "2026-10-21",
+   "split_from": 10,
+   "split_to": 3
   },
   {
    "ticker": "SCNLF",
@@ -11785,12 +11593,6 @@
    "execution_date": "2026-11-13",
    "split_from": 20,
    "split_to": 1
-  },
-  {
-   "ticker": "ENVX",
-   "execution_date": "2026-11-13",
-   "split_from": 4,
-   "split_to": 5
   },
   {
    "ticker": "HUBC",
@@ -13305,6 +13107,12 @@
    "split_to": 5
   },
   {
+   "ticker": "NXTC",
+   "execution_date": "2026-12-14",
+   "split_from": 3,
+   "split_to": 1
+  },
+  {
    "ticker": "OPTT",
    "execution_date": "2026-12-14",
    "split_from": 6.6,
@@ -13503,12 +13311,6 @@
    "split_to": 1
   },
   {
-   "ticker": "BFLR",
-   "execution_date": "2026-12-18",
-   "split_from": 100,
-   "split_to": 1
-  },
-  {
    "ticker": "COOT",
    "execution_date": "2026-12-18",
    "split_from": 80,
@@ -13677,12 +13479,6 @@
    "split_to": 1
   },
   {
-   "ticker": "IRE",
-   "execution_date": "2026-12-22",
-   "split_from": 30,
-   "split_to": 1
-  },
-  {
    "ticker": "MALDF",
    "execution_date": "2026-12-22",
    "split_from": 10,
@@ -13713,21 +13509,123 @@
    "split_to": 1
   },
   {
+   "ticker": "IRE",
+   "execution_date": "2026-12-23",
+   "split_from": 30,
+   "split_to": 1
+  },
+  {
    "ticker": "XXII",
    "execution_date": "2026-12-23",
    "split_from": 10,
    "split_to": 1
   },
   {
-   "ticker": "JZ",
-   "execution_date": "2026-12-24",
+   "ticker": "ADBT",
+   "execution_date": "2026-12-28",
+   "split_from": 100,
+   "split_to": 1
+  },
+  {
+   "ticker": "BRQLD",
+   "execution_date": "2026-12-28",
+   "split_from": 125,
+   "split_to": 1
+  },
+  {
+   "ticker": "ENLV",
+   "execution_date": "2026-12-28",
+   "split_from": 5,
+   "split_to": 1
+  },
+  {
+   "ticker": "MTXL",
+   "execution_date": "2026-12-28",
+   "split_from": 8,
+   "split_to": 1
+  },
+  {
+   "ticker": "NIVF",
+   "execution_date": "2026-12-28",
+   "split_from": 200,
+   "split_to": 1
+  },
+  {
+   "ticker": "SMX",
+   "execution_date": "2026-12-28",
+   "split_from": 3.7373668727,
+   "split_to": 1
+  },
+  {
+   "ticker": "SRTM",
+   "execution_date": "2026-12-28",
+   "split_from": 20,
+   "split_to": 1
+  },
+  {
+   "ticker": "TCRX",
+   "execution_date": "2026-12-28",
+   "split_from": 50,
+   "split_to": 1
+  },
+  {
+   "ticker": "TDTH",
+   "execution_date": "2026-12-28",
+   "split_from": 100,
+   "split_to": 1
+  },
+  {
+   "ticker": "TRAW",
+   "execution_date": "2026-12-28",
    "split_from": 15,
+   "split_to": 1
+  },
+  {
+   "ticker": "VTGN",
+   "execution_date": "2026-12-28",
+   "split_from": 30,
    "split_to": 1
   },
   {
    "ticker": "YOUL",
    "execution_date": "2026-12-28",
    "split_from": 20,
+   "split_to": 1
+  },
+  {
+   "ticker": "AIDX",
+   "execution_date": "2026-12-29",
+   "split_from": 20,
+   "split_to": 1
+  },
+  {
+   "ticker": "AVAZ",
+   "execution_date": "2026-12-29",
+   "split_from": 10,
+   "split_to": 1
+  },
+  {
+   "ticker": "BOXL",
+   "execution_date": "2026-12-29",
+   "split_from": 12,
+   "split_to": 1
+  },
+  {
+   "ticker": "CRDX",
+   "execution_date": "2026-12-29",
+   "split_from": 10,
+   "split_to": 1
+  },
+  {
+   "ticker": "DUO",
+   "execution_date": "2026-12-29",
+   "split_from": 10,
+   "split_to": 1
+  },
+  {
+   "ticker": "EUMNF",
+   "execution_date": "2026-12-29",
+   "split_from": 2,
    "split_to": 1
   },
   {
@@ -13761,10 +13659,40 @@
    "split_to": 3
   },
   {
+   "ticker": "JEM",
+   "execution_date": "2026-12-29",
+   "split_from": 20,
+   "split_to": 1
+  },
+  {
+   "ticker": "KPGH",
+   "execution_date": "2026-12-29",
+   "split_from": 3,
+   "split_to": 1
+  },
+  {
+   "ticker": "KPGHF",
+   "execution_date": "2026-12-29",
+   "split_from": 3,
+   "split_to": 1
+  },
+  {
+   "ticker": "KTTA",
+   "execution_date": "2026-12-29",
+   "split_from": 20,
+   "split_to": 1
+  },
+  {
    "ticker": "MECGF",
    "execution_date": "2026-12-29",
    "split_from": 1,
    "split_to": 3
+  },
+  {
+   "ticker": "MIRA",
+   "execution_date": "2026-12-29",
+   "split_from": 60,
+   "split_to": 1
   },
   {
    "ticker": "MSLOF",
@@ -13777,6 +13705,12 @@
    "execution_date": "2026-12-29",
    "split_from": 1,
    "split_to": 3
+  },
+  {
+   "ticker": "SEGG",
+   "execution_date": "2026-12-29",
+   "split_from": 6,
+   "split_to": 1
   },
   {
    "ticker": "SES",
@@ -13797,9 +13731,63 @@
    "split_to": 3
   },
   {
+   "ticker": "SUIL",
+   "execution_date": "2026-12-29",
+   "split_from": 10,
+   "split_to": 1
+  },
+  {
+   "ticker": "XRPI",
+   "execution_date": "2026-12-29",
+   "split_from": 10,
+   "split_to": 1
+  },
+  {
+   "ticker": "LGHL",
+   "execution_date": "2026-12-30",
+   "split_from": 10,
+   "split_to": 1
+  },
+  {
+   "ticker": "ONCY",
+   "execution_date": "2026-12-30",
+   "split_from": 40,
+   "split_to": 1
+  },
+  {
+   "ticker": "SLBT",
+   "execution_date": "2026-12-30",
+   "split_from": 20,
+   "split_to": 1
+  },
+  {
+   "ticker": "OMSW",
+   "execution_date": "2026-12-31",
+   "split_from": 40,
+   "split_to": 1
+  },
+  {
+   "ticker": "WHLR",
+   "execution_date": "2026-12-31",
+   "split_from": 5,
+   "split_to": 1
+  },
+  {
+   "ticker": "MZTFF",
+   "execution_date": "2027-01-04",
+   "split_from": 1,
+   "split_to": 5
+  },
+  {
    "ticker": "RWT",
    "execution_date": "2027-01-04",
    "split_from": 5,
+   "split_to": 1
+  },
+  {
+   "ticker": "SRFM",
+   "execution_date": "2027-01-04",
+   "split_from": 6,
    "split_to": 1
   },
   {
@@ -13827,6 +13815,24 @@
    "split_to": 1
   },
   {
+   "ticker": "MSTW",
+   "execution_date": "2027-01-07",
+   "split_from": 25,
+   "split_to": 1
+  },
+  {
+   "ticker": "CHGG",
+   "execution_date": "2027-01-08",
+   "split_from": 10,
+   "split_to": 1
+  },
+  {
+   "ticker": "HKD",
+   "execution_date": "2027-01-12",
+   "split_from": 200,
+   "split_to": 1
+  },
+  {
    "ticker": "IBDSF",
    "execution_date": "2027-01-13",
    "split_from": 1,
@@ -13845,9 +13851,39 @@
    "split_to": 1
   },
   {
+   "ticker": "PPBT",
+   "execution_date": "2027-01-15",
+   "split_from": 5,
+   "split_to": 1
+  },
+  {
    "ticker": "IQ",
    "execution_date": "2027-01-20",
    "split_from": 20,
+   "split_to": 1
+  },
+  {
+   "ticker": "GSUN",
+   "execution_date": "2027-01-21",
+   "split_from": 15,
+   "split_to": 1
+  },
+  {
+   "ticker": "CONX",
+   "execution_date": "2027-01-28",
+   "split_from": 20,
+   "split_to": 1
+  },
+  {
+   "ticker": "LRLCY",
+   "execution_date": "2027-01-28",
+   "split_from": 1,
+   "split_to": 5
+  },
+  {
+   "ticker": "SKHL",
+   "execution_date": "2027-01-28",
+   "split_from": 10,
    "split_to": 1
   },
   {
@@ -13858,4556 +13894,6 @@
   }
  ],
  "dividends": [
-  {
-   "ticker": "ALFFF",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.0063
-  },
-  {
-   "ticker": "ALSSF",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.5342226389
-  },
-  {
-   "ticker": "CHHMF",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 7
-  },
-  {
-   "ticker": "ENGCF",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.5
-  },
-  {
-   "ticker": "FBGGF",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.5
-  },
-  {
-   "ticker": "HLFBF",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.52
-  },
-  {
-   "ticker": "SINCX",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.0282
-  },
-  {
-   "ticker": "STFSX",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.0338
-  },
-  {
-   "ticker": "STIAX",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.0338
-  },
-  {
-   "ticker": "STILX",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.036
-  },
-  {
-   "ticker": "STISX",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.036
-  },
-  {
-   "ticker": "UMSSF",
-   "ex_dividend_date": "2025-10-13",
-   "cash_amount": 0.01
-  },
-  {
-   "ticker": "AAPW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.380464
-  },
-  {
-   "ticker": "ACV",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.18
-  },
-  {
-   "ticker": "AFIPA",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 280
-  },
-  {
-   "ticker": "AIO",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.15
-  },
-  {
-   "ticker": "AMDW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.190116
-  },
-  {
-   "ticker": "AMZW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.511511
-  },
-  {
-   "ticker": "AVGW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.922462
-  },
-  {
-   "ticker": "BCCC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.2053
-  },
-  {
-   "ticker": "BPI",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.38929333
-  },
-  {
-   "ticker": "BRKW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.267886
-  },
-  {
-   "ticker": "BTCC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.69848475
-  },
-  {
-   "ticker": "CEV",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.05
-  },
-  {
-   "ticker": "CIF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.01476
-  },
-  {
-   "ticker": "CMREPRB",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.476563
-  },
-  {
-   "ticker": "CMREPRC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.53125
-  },
-  {
-   "ticker": "CMREPRD",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.546875
-  },
-  {
-   "ticker": "CMU",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0165
-  },
-  {
-   "ticker": "COCSF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.84
-  },
-  {
-   "ticker": "COII",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1172
-  },
-  {
-   "ticker": "COIW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.157686
-  },
-  {
-   "ticker": "CXE",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.018
-  },
-  {
-   "ticker": "CXH",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.034
-  },
-  {
-   "ticker": "DSM",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.023
-  },
-  {
-   "ticker": "DSXPRB",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.5547
-  },
-  {
-   "ticker": "EAD",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.05357
-  },
-  {
-   "ticker": "ECC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.14
-  },
-  {
-   "ticker": "ECCC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.135417
-  },
-  {
-   "ticker": "ECCF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.166667
-  },
-  {
-   "ticker": "ECCPRD",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.140625
-  },
-  {
-   "ticker": "EDF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.06
-  },
-  {
-   "ticker": "EIC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.13
-  },
-  {
-   "ticker": "EICA",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.104167
-  },
-  {
-   "ticker": "EICB",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.161459
-  },
-  {
-   "ticker": "EICC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.166667
-  },
-  {
-   "ticker": "EIIA",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.169271
-  },
-  {
-   "ticker": "EPIAF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.9
-  },
-  {
-   "ticker": "EPIPF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.9
-  },
-  {
-   "ticker": "EPOAY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.200995
-  },
-  {
-   "ticker": "EPOBY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.20092
-  },
-  {
-   "ticker": "ERC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.07223
-  },
-  {
-   "ticker": "ERH",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.08291
-  },
-  {
-   "ticker": "ESLT",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.75
-  },
-  {
-   "ticker": "ETCO",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.28787913
-  },
-  {
-   "ticker": "EVF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.039
-  },
-  {
-   "ticker": "EVN",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0513
-  },
-  {
-   "ticker": "EVV",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0737
-  },
-  {
-   "ticker": "FAUFX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.438
-  },
-  {
-   "ticker": "FBGBY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.105586
-  },
-  {
-   "ticker": "FCEF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.135
-  },
-  {
-   "ticker": "FCYIX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.756
-  },
-  {
-   "ticker": "FGOTMX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 13.3182
-  },
-  {
-   "ticker": "FGYKPX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 11.156
-  },
-  {
-   "ticker": "FHIBSX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 12.4124
-  },
-  {
-   "ticker": "FHRSVX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 13.2099
-  },
-  {
-   "ticker": "FIGIF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.986712
-  },
-  {
-   "ticker": "FIKIX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.461
-  },
-  {
-   "ticker": "FNYQOX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 12.2145
-  },
-  {
-   "ticker": "FOF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.087
-  },
-  {
-   "ticker": "FORTY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.518723
-  },
-  {
-   "ticker": "FPAS",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.15208
-  },
-  {
-   "ticker": "FPBPXX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 10.7978
-  },
-  {
-   "ticker": "FQOGJX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 11.2323
-  },
-  {
-   "ticker": "FQZESX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 10.2024
-  },
-  {
-   "ticker": "FRHOPX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 12.1018
-  },
-  {
-   "ticker": "FSHUF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1079
-  },
-  {
-   "ticker": "FUGAX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.448
-  },
-  {
-   "ticker": "FUGCX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.421
-  },
-  {
-   "ticker": "FUGIX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.456
-  },
-  {
-   "ticker": "FXPTOX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 11.7638
-  },
-  {
-   "ticker": "GIVPY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0769
-  },
-  {
-   "ticker": "GIVSY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.152863
-  },
-  {
-   "ticker": "GJO",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1
-  },
-  {
-   "ticker": "GJP",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1062
-  },
-  {
-   "ticker": "GJR",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0963
-  },
-  {
-   "ticker": "GJS",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1021
-  },
-  {
-   "ticker": "GMKKY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.077893
-  },
-  {
-   "ticker": "GOLY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.139042
-  },
-  {
-   "ticker": "GOOW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.682459
-  },
-  {
-   "ticker": "GOPIX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.39837
-  },
-  {
-   "ticker": "GROW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0075
-  },
-  {
-   "ticker": "HNDL",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.13055
-  },
-  {
-   "ticker": "HOOW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 2.183326
-  },
-  {
-   "ticker": "HPF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1235
-  },
-  {
-   "ticker": "HPI",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1235
-  },
-  {
-   "ticker": "HPS",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.11
-  },
-  {
-   "ticker": "HRL",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.29
-  },
-  {
-   "ticker": "HTD",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.158
-  },
-  {
-   "ticker": "JETIX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.50007
-  },
-  {
-   "ticker": "KKOAF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.23
-  },
-  {
-   "ticker": "KKOYF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.23
-  },
-  {
-   "ticker": "KKOYY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.133193
-  },
-  {
-   "ticker": "KOF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.999608
-  },
-  {
-   "ticker": "LDP",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.131
-  },
-  {
-   "ticker": "LEO",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.023
-  },
-  {
-   "ticker": "MCR",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.04527
-  },
-  {
-   "ticker": "METW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.403937
-  },
-  {
-   "ticker": "MFM",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.024
-  },
-  {
-   "ticker": "MGF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.01934
-  },
-  {
-   "ticker": "MIN",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.01952
-  },
-  {
-   "ticker": "MKC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.45
-  },
-  {
-   "ticker": "MKCV",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.45
-  },
-  {
-   "ticker": "MMT",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.03399
-  },
-  {
-   "ticker": "MSFW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.421109
-  },
-  {
-   "ticker": "MSII",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.085
-  },
-  {
-   "ticker": "MSTW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.836939
-  },
-  {
-   "ticker": "NCV",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.136
-  },
-  {
-   "ticker": "NCZ",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.12
-  },
-  {
-   "ticker": "NEWT",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.19
-  },
-  {
-   "ticker": "NEWTH",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.5390625
-  },
-  {
-   "ticker": "NFLW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.337283
-  },
-  {
-   "ticker": "NVDW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.764184
-  },
-  {
-   "ticker": "NVII",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.2645
-  },
-  {
-   "ticker": "NWAGX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 5.36301
-  },
-  {
-   "ticker": "NWAHX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 6.54144
-  },
-  {
-   "ticker": "NWAJX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 5.41888
-  },
-  {
-   "ticker": "NWAKX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 5.40203
-  },
-  {
-   "ticker": "NWXEX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.03028
-  },
-  {
-   "ticker": "NWXGX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.03378
-  },
-  {
-   "ticker": "NWXHX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.03275
-  },
-  {
-   "ticker": "OZK",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.45
-  },
-  {
-   "ticker": "PAXS",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1494
-  },
-  {
-   "ticker": "PCM",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.06424
-  },
-  {
-   "ticker": "PCN",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1125
-  },
-  {
-   "ticker": "PCQ",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.036
-  },
-  {
-   "ticker": "PDI",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.2205
-  },
-  {
-   "ticker": "PDO",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1279
-  },
-  {
-   "ticker": "PDT",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0825
-  },
-  {
-   "ticker": "PDX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1334
-  },
-  {
-   "ticker": "PFL",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0814
-  },
-  {
-   "ticker": "PFN",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0718
-  },
-  {
-   "ticker": "PGP",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.069
-  },
-  {
-   "ticker": "PHK",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.048
-  },
-  {
-   "ticker": "PLTW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.857651
-  },
-  {
-   "ticker": "PML",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0395
-  },
-  {
-   "ticker": "PNC",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.7
-  },
-  {
-   "ticker": "PNI",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0295
-  },
-  {
-   "ticker": "PSF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.126
-  },
-  {
-   "ticker": "PTA",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.134
-  },
-  {
-   "ticker": "PTY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.1188
-  },
-  {
-   "ticker": "RADLY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.016198
-  },
-  {
-   "ticker": "RCS",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.04
-  },
-  {
-   "ticker": "RFI",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.08
-  },
-  {
-   "ticker": "RLTY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.11
-  },
-  {
-   "ticker": "RNP",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.136
-  },
-  {
-   "ticker": "RQI",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.08
-  },
-  {
-   "ticker": "RRHMF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.09
-  },
-  {
-   "ticker": "SOJE",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.2625
-  },
-  {
-   "ticker": "TBLD",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.10417
-  },
-  {
-   "ticker": "TGVSF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 2.05
-  },
-  {
-   "ticker": "TSII",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.4857
-  },
-  {
-   "ticker": "TSLW",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.703064
-  },
-  {
-   "ticker": "VESTF",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.0203418898196275
-  },
-  {
-   "ticker": "VGI",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.08
-  },
-  {
-   "ticker": "VTMX",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.20254
-  },
-  {
-   "ticker": "WEEK",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.075664
-  },
-  {
-   "ticker": "WELPM",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 1.5
-  },
-  {
-   "ticker": "WPAY",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.856935
-  },
-  {
-   "ticker": "ZTR",
-   "ex_dividend_date": "2025-10-14",
-   "cash_amount": 0.05
-  },
-  {
-   "ticker": "AAMEFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.26
-  },
-  {
-   "ticker": "AAMEGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.8
-  },
-  {
-   "ticker": "AAMEHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.92
-  },
-  {
-   "ticker": "AAMEIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 2.1
-  },
-  {
-   "ticker": "AAMELX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.44
-  },
-  {
-   "ticker": "AAMUCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.46
-  },
-  {
-   "ticker": "ABBV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.64
-  },
-  {
-   "ticker": "ABRPRD",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3984375
-  },
-  {
-   "ticker": "ABRPRE",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.390625
-  },
-  {
-   "ticker": "ABRPRF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.390625
-  },
-  {
-   "ticker": "ABT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.59
-  },
-  {
-   "ticker": "ACA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.05
-  },
-  {
-   "ticker": "AFG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.88
-  },
-  {
-   "ticker": "ALG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3
-  },
-  {
-   "ticker": "ALTGPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.625
-  },
-  {
-   "ticker": "AMDU",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5757
-  },
-  {
-   "ticker": "AMZP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5
-  },
-  {
-   "ticker": "AOMN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5938
-  },
-  {
-   "ticker": "APOPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.8438
-  },
-  {
-   "ticker": "ARR",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.24
-  },
-  {
-   "ticker": "ARRPRC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.14583
-  },
-  {
-   "ticker": "ASET",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.016365
-  },
-  {
-   "ticker": "ATLCL",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3828125
-  },
-  {
-   "ticker": "AVK",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1172
-  },
-  {
-   "ticker": "AZUSF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.66
-  },
-  {
-   "ticker": "BACPRO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2734375
-  },
-  {
-   "ticker": "BACPRP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2578125
-  },
-  {
-   "ticker": "BBN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0986
-  },
-  {
-   "ticker": "BCAT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.26752
-  },
-  {
-   "ticker": "BCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0697
-  },
-  {
-   "ticker": "BDJ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0619
-  },
-  {
-   "ticker": "BDRXF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.390625
-  },
-  {
-   "ticker": "BELFA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.06
-  },
-  {
-   "ticker": "BELFB",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.07
-  },
-  {
-   "ticker": "BEPH",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2890625
-  },
-  {
-   "ticker": "BEPI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3046875
-  },
-  {
-   "ticker": "BEPJ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.45310000000000006
-  },
-  {
-   "ticker": "BEPPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.328125
-  },
-  {
-   "ticker": "BEVFF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.02292
-  },
-  {
-   "ticker": "BFK",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.05
-  },
-  {
-   "ticker": "BFS",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.59
-  },
-  {
-   "ticker": "BFZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.059
-  },
-  {
-   "ticker": "BGR",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0973
-  },
-  {
-   "ticker": "BGT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.12028
-  },
-  {
-   "ticker": "BGY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0426
-  },
-  {
-   "ticker": "BHK",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0746
-  },
-  {
-   "ticker": "BHV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0515
-  },
-  {
-   "ticker": "BIOAJX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0116
-  },
-  {
-   "ticker": "BIT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1237
-  },
-  {
-   "ticker": "BKE",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.35
-  },
-  {
-   "ticker": "BKN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.057
-  },
-  {
-   "ticker": "BKT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0882
-  },
-  {
-   "ticker": "BLE",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.054
-  },
-  {
-   "ticker": "BLW",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1132
-  },
-  {
-   "ticker": "BME",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2621
-  },
-  {
-   "ticker": "BMEZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.11
-  },
-  {
-   "ticker": "BMN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.09375
-  },
-  {
-   "ticker": "BNY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.051
-  },
-  {
-   "ticker": "BOE",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0827
-  },
-  {
-   "ticker": "BOMBF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.28675
-  },
-  {
-   "ticker": "BPOPM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.127604
-  },
-  {
-   "ticker": "BPOPO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.132813
-  },
-  {
-   "ticker": "BRENF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.34375
-  },
-  {
-   "ticker": "BST",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.25
-  },
-  {
-   "ticker": "BSTZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1625
-  },
-  {
-   "ticker": "BTA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0495
-  },
-  {
-   "ticker": "BTSGU",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.8438
-  },
-  {
-   "ticker": "BTT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0464
-  },
-  {
-   "ticker": "BTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0525
-  },
-  {
-   "ticker": "BTZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0839
-  },
-  {
-   "ticker": "BUI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.136
-  },
-  {
-   "ticker": "BWSN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5078125
-  },
-  {
-   "ticker": "BYM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0555
-  },
-  {
-   "ticker": "CAC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.42
-  },
-  {
-   "ticker": "CACETX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0188
-  },
-  {
-   "ticker": "CACEUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0149
-  },
-  {
-   "ticker": "CACEWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0108
-  },
-  {
-   "ticker": "CACTLX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0248
-  },
-  {
-   "ticker": "CACTMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0264
-  },
-  {
-   "ticker": "CACTNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0276
-  },
-  {
-   "ticker": "CACTOX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0251
-  },
-  {
-   "ticker": "CAPGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.07703
-  },
-  {
-   "ticker": "CAPHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.08351
-  },
-  {
-   "ticker": "CAPIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.085
-  },
-  {
-   "ticker": "CAPMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.07858
-  },
-  {
-   "ticker": "CATEZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0132
-  },
-  {
-   "ticker": "CBAF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.22
-  },
-  {
-   "ticker": "CBCDNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0269
-  },
-  {
-   "ticker": "CBCDOX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0161
-  },
-  {
-   "ticker": "CBCDPX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0254
-  },
-  {
-   "ticker": "CBCDQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0251
-  },
-  {
-   "ticker": "CBCDRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0195
-  },
-  {
-   "ticker": "CBCDSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0154
-  },
-  {
-   "ticker": "CBCDTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0233
-  },
-  {
-   "ticker": "CBCDUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0335
-  },
-  {
-   "ticker": "CBCHQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0134
-  },
-  {
-   "ticker": "CBCHRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0155
-  },
-  {
-   "ticker": "CBCHSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0137
-  },
-  {
-   "ticker": "CBCHTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0158
-  },
-  {
-   "ticker": "CBCIEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0128
-  },
-  {
-   "ticker": "CBCIFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0117
-  },
-  {
-   "ticker": "CBCVHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0284
-  },
-  {
-   "ticker": "CBCVIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0131
-  },
-  {
-   "ticker": "CBCVKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0218
-  },
-  {
-   "ticker": "CBHAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.023634
-  },
-  {
-   "ticker": "CBHCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.018466
-  },
-  {
-   "ticker": "CBHIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.026089
-  },
-  {
-   "ticker": "CBHMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.02504
-  },
-  {
-   "ticker": "CCCIAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0727
-  },
-  {
-   "ticker": "CCCIBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0671
-  },
-  {
-   "ticker": "CCCICX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0779
-  },
-  {
-   "ticker": "CCCIDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0201
-  },
-  {
-   "ticker": "CCD",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.195
-  },
-  {
-   "ticker": "CCEEEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0814
-  },
-  {
-   "ticker": "CCEEFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0872
-  },
-  {
-   "ticker": "CCEEGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0719
-  },
-  {
-   "ticker": "CCEEHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0832
-  },
-  {
-   "ticker": "CCFOCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0285
-  },
-  {
-   "ticker": "CCFODX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0306
-  },
-  {
-   "ticker": "CCFOEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0343
-  },
-  {
-   "ticker": "CCFOFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0388
-  },
-  {
-   "ticker": "CCFOGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.033
-  },
-  {
-   "ticker": "CDCPAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0369
-  },
-  {
-   "ticker": "CDCPBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0421
-  },
-  {
-   "ticker": "CDCPYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0445
-  },
-  {
-   "ticker": "CDCPZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0376
-  },
-  {
-   "ticker": "CDDIOX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.027
-  },
-  {
-   "ticker": "CDDIPX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0262
-  },
-  {
-   "ticker": "CDDIQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0244
-  },
-  {
-   "ticker": "CDDIRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0121
-  },
-  {
-   "ticker": "CDGPAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0293
-  },
-  {
-   "ticker": "CDGPBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0294
-  },
-  {
-   "ticker": "CDGPCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0235
-  },
-  {
-   "ticker": "CDGPSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0276
-  },
-  {
-   "ticker": "CDGPTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0308
-  },
-  {
-   "ticker": "CDGPUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0374
-  },
-  {
-   "ticker": "CDGPVX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0338
-  },
-  {
-   "ticker": "CDGPWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0307
-  },
-  {
-   "ticker": "CDGPYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0309
-  },
-  {
-   "ticker": "CDGPZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.034
-  },
-  {
-   "ticker": "CDOBHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2092
-  },
-  {
-   "ticker": "CDOWIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.02
-  },
-  {
-   "ticker": "CDOWJX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0205
-  },
-  {
-   "ticker": "CDOWKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0304
-  },
-  {
-   "ticker": "CDOWLX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0119
-  },
-  {
-   "ticker": "CECAAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0428
-  },
-  {
-   "ticker": "CECACX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0468
-  },
-  {
-   "ticker": "CECADX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0471
-  },
-  {
-   "ticker": "CECAVX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0514
-  },
-  {
-   "ticker": "CECAWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0499
-  },
-  {
-   "ticker": "CECAYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0461
-  },
-  {
-   "ticker": "CECAZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0407
-  },
-  {
-   "ticker": "CECIPX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0763
-  },
-  {
-   "ticker": "CECIQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0792
-  },
-  {
-   "ticker": "CECIRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0894
-  },
-  {
-   "ticker": "CECPBXY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0492
-  },
-  {
-   "ticker": "CECPDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0109
-  },
-  {
-   "ticker": "CECPEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0103
-  },
-  {
-   "ticker": "CEIPRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4836
-  },
-  {
-   "ticker": "CEIPSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5606
-  },
-  {
-   "ticker": "CEIPTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.6508
-  },
-  {
-   "ticker": "CENMJX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0564
-  },
-  {
-   "ticker": "CENMKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0446
-  },
-  {
-   "ticker": "CENMLX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0445
-  },
-  {
-   "ticker": "CENMMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0404
-  },
-  {
-   "ticker": "CENMNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.049
-  },
-  {
-   "ticker": "CENMOX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0447
-  },
-  {
-   "ticker": "CENMPX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0453
-  },
-  {
-   "ticker": "CENMQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0527
-  },
-  {
-   "ticker": "CENMRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0507
-  },
-  {
-   "ticker": "CENYQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0513
-  },
-  {
-   "ticker": "CENYRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0484
-  },
-  {
-   "ticker": "CENYSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0507
-  },
-  {
-   "ticker": "CENYTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0436
-  },
-  {
-   "ticker": "CESLUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0805
-  },
-  {
-   "ticker": "CESLVX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0854
-  },
-  {
-   "ticker": "CESLWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0988
-  },
-  {
-   "ticker": "CFICDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0686
-  },
-  {
-   "ticker": "CFICEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0696
-  },
-  {
-   "ticker": "CFICFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0708
-  },
-  {
-   "ticker": "CFICGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0773
-  },
-  {
-   "ticker": "CFICHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0244
-  },
-  {
-   "ticker": "CFINWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0184
-  },
-  {
-   "ticker": "CFINYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0163
-  },
-  {
-   "ticker": "CFINZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0193
-  },
-  {
-   "ticker": "CFRDEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0499
-  },
-  {
-   "ticker": "CFRDFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0473
-  },
-  {
-   "ticker": "CFRDGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0523
-  },
-  {
-   "ticker": "CFSIUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0884
-  },
-  {
-   "ticker": "CFSIVX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0823
-  },
-  {
-   "ticker": "CFSIWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0763
-  },
-  {
-   "ticker": "CFSIYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0945
-  },
-  {
-   "ticker": "CFWADX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0977
-  },
-  {
-   "ticker": "CFWAEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0951
-  },
-  {
-   "ticker": "CFWAFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0908
-  },
-  {
-   "ticker": "CFWAGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0974
-  },
-  {
-   "ticker": "CFWAHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0964
-  },
-  {
-   "ticker": "CGBACX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.88
-  },
-  {
-   "ticker": "CGBADX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.21
-  },
-  {
-   "ticker": "CGBAEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.11
-  },
-  {
-   "ticker": "CGBAFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.23
-  },
-  {
-   "ticker": "CGBAGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.4
-  },
-  {
-   "ticker": "CGBIAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0439
-  },
-  {
-   "ticker": "CGBIBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0487
-  },
-  {
-   "ticker": "CGBIUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0371
-  },
-  {
-   "ticker": "CGBIVX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0427
-  },
-  {
-   "ticker": "CGBIWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0402
-  },
-  {
-   "ticker": "CGBIYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0448
-  },
-  {
-   "ticker": "CGBIZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0424
-  },
-  {
-   "ticker": "CGBLAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0171
-  },
-  {
-   "ticker": "CGBLWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0351
-  },
-  {
-   "ticker": "CGBLYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0307
-  },
-  {
-   "ticker": "CGBLZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0329
-  },
-  {
-   "ticker": "CGDOBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0676
-  },
-  {
-   "ticker": "CGDOCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0712
-  },
-  {
-   "ticker": "CGDODX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0802
-  },
-  {
-   "ticker": "CGEIEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0113
-  },
-  {
-   "ticker": "CGEIFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0124
-  },
-  {
-   "ticker": "CGEMRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.019
-  },
-  {
-   "ticker": "CGEMSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0367
-  },
-  {
-   "ticker": "CGEMUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0272
-  },
-  {
-   "ticker": "CGIGAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.7
-  },
-  {
-   "ticker": "CGIGBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.9
-  },
-  {
-   "ticker": "CGIGCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.49
-  },
-  {
-   "ticker": "CGIGNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 2.73
-  },
-  {
-   "ticker": "CGIGPX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.29
-  },
-  {
-   "ticker": "CGIGQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.09
-  },
-  {
-   "ticker": "CGIGRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 2.94
-  },
-  {
-   "ticker": "CGIGSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 19.81
-  },
-  {
-   "ticker": "CGIGTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.79
-  },
-  {
-   "ticker": "CGIGUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 55.66
-  },
-  {
-   "ticker": "CGIGVX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.38
-  },
-  {
-   "ticker": "CGIGWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.65
-  },
-  {
-   "ticker": "CGIGYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.48
-  },
-  {
-   "ticker": "CGIGZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 4.73
-  },
-  {
-   "ticker": "CGO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.08
-  },
-  {
-   "ticker": "CGROBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0243
-  },
-  {
-   "ticker": "CGROCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.031
-  },
-  {
-   "ticker": "CGRODX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0328
-  },
-  {
-   "ticker": "CGROEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0265
-  },
-  {
-   "ticker": "CGROFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0284
-  },
-  {
-   "ticker": "CGROGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0275
-  },
-  {
-   "ticker": "CGROHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0287
-  },
-  {
-   "ticker": "CGROIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0241
-  },
-  {
-   "ticker": "CGRTEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0799
-  },
-  {
-   "ticker": "CGSQBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.85
-  },
-  {
-   "ticker": "CGSQCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.67
-  },
-  {
-   "ticker": "CGSQDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.34
-  },
-  {
-   "ticker": "CGSQEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 2.63
-  },
-  {
-   "ticker": "CGSQFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 2.75
-  },
-  {
-   "ticker": "CGSQGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.27
-  },
-  {
-   "ticker": "CGSQHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.33
-  },
-  {
-   "ticker": "CGSQIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.34
-  },
-  {
-   "ticker": "CGSQJX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.26
-  },
-  {
-   "ticker": "CGSQKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.68
-  },
-  {
-   "ticker": "CGSQLX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.25
-  },
-  {
-   "ticker": "CGSQMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.55
-  },
-  {
-   "ticker": "CGSQNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.68
-  },
-  {
-   "ticker": "CHCO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.87
-  },
-  {
-   "ticker": "CHCRKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.01
-  },
-  {
-   "ticker": "CHCRLX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0112
-  },
-  {
-   "ticker": "CHCRNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0108
-  },
-  {
-   "ticker": "CHI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.095
-  },
-  {
-   "ticker": "CHPY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4066
-  },
-  {
-   "ticker": "CHW",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.05
-  },
-  {
-   "ticker": "CHY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1
-  },
-  {
-   "ticker": "CII",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.141
-  },
-  {
-   "ticker": "CIK",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0225
-  },
-  {
-   "ticker": "CLM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1224
-  },
-  {
-   "ticker": "CMNTAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0219
-  },
-  {
-   "ticker": "CMNTDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0167
-  },
-  {
-   "ticker": "CMTV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.25
-  },
-  {
-   "ticker": "CNNRF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.02917
-  },
-  {
-   "ticker": "CODIPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.453125
-  },
-  {
-   "ticker": "CODIPRB",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4921875
-  },
-  {
-   "ticker": "CODIPRC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4921875
-  },
-  {
-   "ticker": "COPUOX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0302
-  },
-  {
-   "ticker": "COPUPX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0165
-  },
-  {
-   "ticker": "COPUQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0204
-  },
-  {
-   "ticker": "CPMMAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0216
-  },
-  {
-   "ticker": "CPOIF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2314
-  },
-  {
-   "ticker": "CPREJX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0466
-  },
-  {
-   "ticker": "CPREKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0454
-  },
-  {
-   "ticker": "CPRELX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0519
-  },
-  {
-   "ticker": "CPREMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0111
-  },
-  {
-   "ticker": "CPZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.14
-  },
-  {
-   "ticker": "CQHDBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0344
-  },
-  {
-   "ticker": "CQHDCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0349
-  },
-  {
-   "ticker": "CQHDDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.034
-  },
-  {
-   "ticker": "CQHDEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0341
-  },
-  {
-   "ticker": "CRBDHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0352
-  },
-  {
-   "ticker": "CRBDIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0406
-  },
-  {
-   "ticker": "CRBDJX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0371
-  },
-  {
-   "ticker": "CRBDKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0366
-  },
-  {
-   "ticker": "CRBDLX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0135
-  },
-  {
-   "ticker": "CRF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1168
-  },
-  {
-   "ticker": "CSMDUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0306
-  },
-  {
-   "ticker": "CSMDVX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0318
-  },
-  {
-   "ticker": "CSMDWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.039
-  },
-  {
-   "ticker": "CSMDYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0324
-  },
-  {
-   "ticker": "CSQ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1025
-  },
-  {
-   "ticker": "CSWC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1934
-  },
-  {
-   "ticker": "CTECJX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.013
-  },
-  {
-   "ticker": "CTIPFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0483
-  },
-  {
-   "ticker": "CTIPGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0453
-  },
-  {
-   "ticker": "CTIPHX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0452
-  },
-  {
-   "ticker": "CTIPIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0473
-  },
-  {
-   "ticker": "CUCAEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0111
-  },
-  {
-   "ticker": "CUFTQX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0229
-  },
-  {
-   "ticker": "CUFTRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0176
-  },
-  {
-   "ticker": "CUFTSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0253
-  },
-  {
-   "ticker": "CUFTTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0378
-  },
-  {
-   "ticker": "CULOAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0363
-  },
-  {
-   "ticker": "CULOBX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0324
-  },
-  {
-   "ticker": "CULOWX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0205
-  },
-  {
-   "ticker": "CULOYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0222
-  },
-  {
-   "ticker": "CULOZX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0168
-  },
-  {
-   "ticker": "CUSHDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0515
-  },
-  {
-   "ticker": "CUSHEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0454
-  },
-  {
-   "ticker": "CUSHFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0481
-  },
-  {
-   "ticker": "CUSHGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0572
-  },
-  {
-   "ticker": "CWPS",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.878
-  },
-  {
-   "ticker": "DBL",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.11
-  },
-  {
-   "ticker": "DHCNI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3515625
-  },
-  {
-   "ticker": "DHY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0155
-  },
-  {
-   "ticker": "DLY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1167
-  },
-  {
-   "ticker": "DSL",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.11
-  },
-  {
-   "ticker": "DSU",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.09873
-  },
-  {
-   "ticker": "DTF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0325
-  },
-  {
-   "ticker": "ECAT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2848
-  },
-  {
-   "ticker": "EFR",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.085
-  },
-  {
-   "ticker": "EFT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.086
-  },
-  {
-   "ticker": "EIM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0508
-  },
-  {
-   "ticker": "ELMA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2
-  },
-  {
-   "ticker": "EME",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.25
-  },
-  {
-   "ticker": "EMLAF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.22
-  },
-  {
-   "ticker": "EOI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1338
-  },
-  {
-   "ticker": "EOS",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1523
-  },
-  {
-   "ticker": "EOT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0683
-  },
-  {
-   "ticker": "ETB",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1058
-  },
-  {
-   "ticker": "ETG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1293
-  },
-  {
-   "ticker": "ETHI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1925
-  },
-  {
-   "ticker": "ETJ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0651
-  },
-  {
-   "ticker": "ETO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1733
-  },
-  {
-   "ticker": "ETV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0993
-  },
-  {
-   "ticker": "ETW",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0664
-  },
-  {
-   "ticker": "ETX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0782
-  },
-  {
-   "ticker": "ETY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0992
-  },
-  {
-   "ticker": "EVG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0748
-  },
-  {
-   "ticker": "EVOAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.011
-  },
-  {
-   "ticker": "EVOCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0067
-  },
-  {
-   "ticker": "EVOIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0125
-  },
-  {
-   "ticker": "EVT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1646
-  },
-  {
-   "ticker": "EXG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0657
-  },
-  {
-   "ticker": "FCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.075
-  },
-  {
-   "ticker": "FDFVLX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 11.3864
-  },
-  {
-   "ticker": "FINCTX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0087
-  },
-  {
-   "ticker": "FNZXUX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 9.7916
-  },
-  {
-   "ticker": "FOURPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.5
-  },
-  {
-   "ticker": "FRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.12384
-  },
-  {
-   "ticker": "FTCIGX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.6
-  },
-  {
-   "ticker": "FVBIXX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 10.1516
-  },
-  {
-   "ticker": "GAINI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4921875
-  },
-  {
-   "ticker": "GAINL",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5
-  },
-  {
-   "ticker": "GAINN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3125
-  },
-  {
-   "ticker": "GAINZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3046875
-  },
-  {
-   "ticker": "GBAB",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.12573
-  },
-  {
-   "ticker": "GFL",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0154
-  },
-  {
-   "ticker": "GGIFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.026055
-  },
-  {
-   "ticker": "GMREPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.46875
-  },
-  {
-   "ticker": "GOF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1821
-  },
-  {
-   "ticker": "GPTY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3144
-  },
-  {
-   "ticker": "GREEL",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.53125
-  },
-  {
-   "ticker": "GUG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.11875
-  },
-  {
-   "ticker": "HCXY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.390625
-  },
-  {
-   "ticker": "HFSAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.603
-  },
-  {
-   "ticker": "HICOX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.035857844
-  },
-  {
-   "ticker": "HIMY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4616
-  },
-  {
-   "ticker": "HOOI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3358
-  },
-  {
-   "ticker": "HYT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0779
-  },
-  {
-   "ticker": "IGMT0067",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 10.05
-  },
-  {
-   "ticker": "IGMT0087",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 2.09
-  },
-  {
-   "ticker": "IMIT0554",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 2.39
-  },
-  {
-   "ticker": "IMIT0560",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.44
-  },
-  {
-   "ticker": "IMIT0570",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.64
-  },
-  {
-   "ticker": "IMIT0572",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.85
-  },
-  {
-   "ticker": "IMSIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.02
-  },
-  {
-   "ticker": "IPFIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.026056
-  },
-  {
-   "ticker": "IPOOF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.09
-  },
-  {
-   "ticker": "JFR",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.085
-  },
-  {
-   "ticker": "JGH",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1035
-  },
-  {
-   "ticker": "JLS",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1535
-  },
-  {
-   "ticker": "JMM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.029
-  },
-  {
-   "ticker": "JOF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0887
-  },
-  {
-   "ticker": "JPC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0665
-  },
-  {
-   "ticker": "JQC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.054
-  },
-  {
-   "ticker": "JRI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1335
-  },
-  {
-   "ticker": "KISB",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4
-  },
-  {
-   "ticker": "KYN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.08
-  },
-  {
-   "ticker": "LFGY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5831
-  },
-  {
-   "ticker": "LMECX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.019801
-  },
-  {
-   "ticker": "LMLCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.041108
-  },
-  {
-   "ticker": "LMSMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.025732
-  },
-  {
-   "ticker": "LSMSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.031982
-  },
-  {
-   "ticker": "LTSAP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1667
-  },
-  {
-   "ticker": "MAA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.515
-  },
-  {
-   "ticker": "MCN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.06
-  },
-  {
-   "ticker": "METCI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.515625
-  },
-  {
-   "ticker": "METCZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.52344
-  },
-  {
-   "ticker": "MHD",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0595
-  },
-  {
-   "ticker": "MHN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0515
-  },
-  {
-   "ticker": "MIY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0545
-  },
-  {
-   "ticker": "MLXSF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.3
-  },
-  {
-   "ticker": "MMD",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.06
-  },
-  {
-   "ticker": "MPA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.066
-  },
-  {
-   "ticker": "MQT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.051
-  },
-  {
-   "ticker": "MQY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.058
-  },
-  {
-   "ticker": "MSEXP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.75
-  },
-  {
-   "ticker": "MSFY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.65
-  },
-  {
-   "ticker": "MST",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1212
-  },
-  {
-   "ticker": "MUA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0555
-  },
-  {
-   "ticker": "MUC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0535
-  },
-  {
-   "ticker": "MUCAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.025724
-  },
-  {
-   "ticker": "MUCCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.020513
-  },
-  {
-   "ticker": "MUCRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.02759
-  },
-  {
-   "ticker": "MUCYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.027455
-  },
-  {
-   "ticker": "MUE",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.051
-  },
-  {
-   "ticker": "MUJ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.054
-  },
-  {
-   "ticker": "MVF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.036
-  },
-  {
-   "ticker": "MVO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.205
-  },
-  {
-   "ticker": "MVT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.054
-  },
-  {
-   "ticker": "MYD",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0545
-  },
-  {
-   "ticker": "MYI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0555
-  },
-  {
-   "ticker": "MYN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0512
-  },
-  {
-   "ticker": "NAC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0735
-  },
-  {
-   "ticker": "NAD",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0705
-  },
-  {
-   "ticker": "NAN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.072
-  },
-  {
-   "ticker": "NAZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0655
-  },
-  {
-   "ticker": "NBB",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0965
-  },
-  {
-   "ticker": "NBXG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.12
-  },
-  {
-   "ticker": "NCA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.029
-  },
-  {
-   "ticker": "NDMO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.062
-  },
-  {
-   "ticker": "NEA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.068
-  },
-  {
-   "ticker": "NEWTZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.34375
-  },
-  {
-   "ticker": "NHS",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0905
-  },
-  {
-   "ticker": "NIM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.029
-  },
-  {
-   "ticker": "NKX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.076
-  },
-  {
-   "ticker": "NMAI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.126
-  },
-  {
-   "ticker": "NMCO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0685
-  },
-  {
-   "ticker": "NMI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.038
-  },
-  {
-   "ticker": "NML",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0584
-  },
-  {
-   "ticker": "NMS",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0665
-  },
-  {
-   "ticker": "NMT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.064
-  },
-  {
-   "ticker": "NMZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0655
-  },
-  {
-   "ticker": "NNY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0295
-  },
-  {
-   "ticker": "NOM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.061
-  },
-  {
-   "ticker": "NPB",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.025
-  },
-  {
-   "ticker": "NPCT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1075
-  },
-  {
-   "ticker": "NPFD",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1675
-  },
-  {
-   "ticker": "NPV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.065
-  },
-  {
-   "ticker": "NQP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.078
-  },
-  {
-   "ticker": "NREFPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.53125
-  },
-  {
-   "ticker": "NRK",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.069
-  },
-  {
-   "ticker": "NRO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0312
-  },
-  {
-   "ticker": "NUV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0325
-  },
-  {
-   "ticker": "NUW",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0485
-  },
-  {
-   "ticker": "NVG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.079
-  },
-  {
-   "ticker": "NWFL",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.31
-  },
-  {
-   "ticker": "NXC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.043
-  },
-  {
-   "ticker": "NXG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.54
-  },
-  {
-   "ticker": "NXJ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0785
-  },
-  {
-   "ticker": "NXN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.042
-  },
-  {
-   "ticker": "NXP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0535
-  },
-  {
-   "ticker": "NZF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0795
-  },
-  {
-   "ticker": "OCCI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.115
-  },
-  {
-   "ticker": "OCCIM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1640625
-  },
-  {
-   "ticker": "OCCIN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.109375
-  },
-  {
-   "ticker": "OCCIO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1276042
-  },
-  {
-   "ticker": "OFSSH",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.309375
-  },
-  {
-   "ticker": "OFSSO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.51041667
-  },
-  {
-   "ticker": "OPP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.095
-  },
-  {
-   "ticker": "OUTFF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.13
-  },
-  {
-   "ticker": "OUTKY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.075146
-  },
-  {
-   "ticker": "OXSQG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.34375
-  },
-  {
-   "ticker": "OXSQH",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.45208333
-  },
-  {
-   "ticker": "PCEXX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0033
-  },
-  {
-   "ticker": "PECO",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1083
-  },
-  {
-   "ticker": "PFLT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1025
-  },
-  {
-   "ticker": "PFXNZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.328125
-  },
-  {
-   "ticker": "PIFYF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.00125
-  },
-  {
-   "ticker": "PLT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2691
-  },
-  {
-   "ticker": "PNNT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.08
-  },
-  {
-   "ticker": "PRMRF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.05
-  },
-  {
-   "ticker": "PTAIF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 98
-  },
-  {
-   "ticker": "PTRUF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.01
-  },
-  {
-   "ticker": "QDTY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2457
-  },
-  {
-   "ticker": "QUAL0113",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.21
-  },
-  {
-   "ticker": "QUAL0117",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 3.55
-  },
-  {
-   "ticker": "RCC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.359375
-  },
-  {
-   "ticker": "RDTY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2641
-  },
-  {
-   "ticker": "RFM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.094
-  },
-  {
-   "ticker": "RFMZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0858
-  },
-  {
-   "ticker": "RILYG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3125
-  },
-  {
-   "ticker": "RILYK",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.34375
-  },
-  {
-   "ticker": "RILYN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.40625
-  },
-  {
-   "ticker": "RILYT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.375
-  },
-  {
-   "ticker": "RILYZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.328125
-  },
-  {
-   "ticker": "RIV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1277
-  },
-  {
-   "ticker": "RMI",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0945
-  },
-  {
-   "ticker": "RMM",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0905
-  },
-  {
-   "ticker": "RMMZ",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0951
-  },
-  {
-   "ticker": "RSF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1357
-  },
-  {
-   "ticker": "SAPEX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5292
-  },
-  {
-   "ticker": "SBR",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.36891
-  },
-  {
-   "ticker": "SDTY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1407
-  },
-  {
-   "ticker": "SFHYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.438
-  },
-  {
-   "ticker": "SGBAF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.25
-  },
-  {
-   "ticker": "SGUXX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.003302203
-  },
-  {
-   "ticker": "SLMNP",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 15
-  },
-  {
-   "ticker": "SLTY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.461
-  },
-  {
-   "ticker": "SMCC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.371
-  },
-  {
-   "ticker": "SNVXX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.003178932
-  },
-  {
-   "ticker": "SPMA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.16667
-  },
-  {
-   "ticker": "SPMC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.25
-  },
-  {
-   "ticker": "SPME",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1640625
-  },
-  {
-   "ticker": "SRV",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.45
-  },
-  {
-   "ticker": "STBF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.10171961
-  },
-  {
-   "ticker": "STRC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.85416667
-  },
-  {
-   "ticker": "STTCCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1175
-  },
-  {
-   "ticker": "SVARX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4999
-  },
-  {
-   "ticker": "SWGXX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.003096751
-  },
-  {
-   "ticker": "THTA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1512
-  },
-  {
-   "ticker": "TMSRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.4497
-  },
-  {
-   "ticker": "TMSSX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.5087
-  },
-  {
-   "ticker": "TRN",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.3
-  },
-  {
-   "ticker": "TYBT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1
-  },
-  {
-   "ticker": "UIHIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.008095
-  },
-  {
-   "ticker": "UIINX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.040591
-  },
-  {
-   "ticker": "UINCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.038007
-  },
-  {
-   "ticker": "ULTY",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.0908
-  },
-  {
-   "ticker": "URHIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.008534
-  },
-  {
-   "ticker": "URIFX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.04156
-  },
-  {
-   "ticker": "USAIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.040055
-  },
-  {
-   "ticker": "USHYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.007254
-  },
-  {
-   "ticker": "VCISF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 1.05
-  },
-  {
-   "ticker": "VCMIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.24
-  },
-  {
-   "ticker": "VCRDF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.05
-  },
-  {
-   "ticker": "VFFCX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.021598
-  },
-  {
-   "ticker": "VFFIX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.027583
-  },
-  {
-   "ticker": "VFFMX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.026974
-  },
-  {
-   "ticker": "VFFRX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.027641
-  },
-  {
-   "ticker": "VFFYX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.027204
-  },
-  {
-   "ticker": "VKCFNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.35
-  },
-  {
-   "ticker": "VKIRNX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.35
-  },
-  {
-   "ticker": "VKQMDX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.21
-  },
-  {
-   "ticker": "VKVTOX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.01
-  },
-  {
-   "ticker": "VSEC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1
-  },
-  {
-   "ticker": "WAADX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.024009
-  },
-  {
-   "ticker": "XFLT",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.07
-  },
-  {
-   "ticker": "XFLTPRA",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.40625
-  },
-  {
-   "ticker": "YBTC",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.388861
-  },
-  {
-   "ticker": "YETH",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.348896
-  },
-  {
-   "ticker": "YMAG",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.2009
-  },
-  {
-   "ticker": "YMAX",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.1743
-  },
-  {
-   "ticker": "YUPRF",
-   "ex_dividend_date": "2025-10-15",
-   "cash_amount": 0.166
-  },
-  {
-   "ticker": "ABNY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.22
-  },
-  {
-   "ticker": "AGASX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.062657
-  },
-  {
-   "ticker": "AIV",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 2.23
-  },
-  {
-   "ticker": "AIYY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0903
-  },
-  {
-   "ticker": "ALAAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0396
-  },
-  {
-   "ticker": "ALAYX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0419
-  },
-  {
-   "ticker": "ALLC0243",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 11.4456
-  },
-  {
-   "ticker": "AMDY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.9502
-  },
-  {
-   "ticker": "AMZY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.255
-  },
-  {
-   "ticker": "APLY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.176
-  },
-  {
-   "ticker": "AZNAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.07
-  },
-  {
-   "ticker": "AZNCX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.065053
-  },
-  {
-   "ticker": "AZNIX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.071872
-  },
-  {
-   "ticker": "AZZ",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2
-  },
-  {
-   "ticker": "BABO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.135
-  },
-  {
-   "ticker": "BRKC",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2859
-  },
-  {
-   "ticker": "CLIAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0327
-  },
-  {
-   "ticker": "CONY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.3462
-  },
-  {
-   "ticker": "CRCO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 2.4795
-  },
-  {
-   "ticker": "CRSH",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0879
-  },
-  {
-   "ticker": "CVNY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.3324
-  },
-  {
-   "ticker": "DAL",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.1875
-  },
-  {
-   "ticker": "DIPS",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0588
-  },
-  {
-   "ticker": "DISO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.1736
-  },
-  {
-   "ticker": "DIVY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.039
-  },
-  {
-   "ticker": "DRAY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.5354
-  },
-  {
-   "ticker": "DVLD0243",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 8.4578
-  },
-  {
-   "ticker": "DXHYX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.09024148
-  },
-  {
-   "ticker": "FAKDX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 9.631315
-  },
-  {
-   "ticker": "FBY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0954
-  },
-  {
-   "ticker": "FGFCJX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 10.6115
-  },
-  {
-   "ticker": "FIAT",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.1118
-  },
-  {
-   "ticker": "FIAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.121
-  },
-  {
-   "ticker": "FIKDX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 9.638738
-  },
-  {
-   "ticker": "FILBBX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 9.9575
-  },
-  {
-   "ticker": "FIUSEX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 10.4153
-  },
-  {
-   "ticker": "FJOAKX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 10.7643
-  },
-  {
-   "ticker": "FJXRNX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 11.4556
-  },
-  {
-   "ticker": "FMMCEX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 16.6263
-  },
-  {
-   "ticker": "FMX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.991945
-  },
-  {
-   "ticker": "FMXUF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 2.5271
-  },
-  {
-   "ticker": "FMXUF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.14565
-  },
-  {
-   "ticker": "FNFKKX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 14.9717
-  },
-  {
-   "ticker": "FNORDX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 94.01
-  },
-  {
-   "ticker": "FNPBNX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 12.9157
-  },
-  {
-   "ticker": "FSIUX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0372
-  },
-  {
-   "ticker": "FSTUX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0317
-  },
-  {
-   "ticker": "FUL",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.235
-  },
-  {
-   "ticker": "FWOBLX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 10.6948
-  },
-  {
-   "ticker": "FWXSOX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 10.6517
-  },
-  {
-   "ticker": "FXED",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.04
-  },
-  {
-   "ticker": "GDXY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.1134
-  },
-  {
-   "ticker": "GHC",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.8
-  },
-  {
-   "ticker": "GHY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.105
-  },
-  {
-   "ticker": "GLDY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2232
-  },
-  {
-   "ticker": "GMEY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 2.2391
-  },
-  {
-   "ticker": "GOOY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.1635
-  },
-  {
-   "ticker": "GYLD",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0557
-  },
-  {
-   "ticker": "HIYY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 2.0632
-  },
-  {
-   "ticker": "HOOY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 5.9472
-  },
-  {
-   "ticker": "HRZN",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.11
-  },
-  {
-   "ticker": "IAUTX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0315
-  },
-  {
-   "ticker": "IAUYX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0377
-  },
-  {
-   "ticker": "IFUTX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0389
-  },
-  {
-   "ticker": "IIASX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0427
-  },
-  {
-   "ticker": "IIM",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0771
-  },
-  {
-   "ticker": "ILAAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0426
-  },
-  {
-   "ticker": "IPNFX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0425
-  },
-  {
-   "ticker": "IQI",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0631
-  },
-  {
-   "ticker": "IRTCX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0253
-  },
-  {
-   "ticker": "ISD",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.105
-  },
-  {
-   "ticker": "IUTCX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0137
-  },
-  {
-   "ticker": "IWMY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2466
-  },
-  {
-   "ticker": "JPMO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0571
-  },
-  {
-   "ticker": "KREVF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.01479
-  },
-  {
-   "ticker": "KREVF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.00151
-  },
-  {
-   "ticker": "LDHOF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.13
-  },
-  {
-   "ticker": "LDHUF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.13
-  },
-  {
-   "ticker": "LRGC0243",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 11.6813
-  },
-  {
-   "ticker": "MARO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.304
-  },
-  {
-   "ticker": "MIDC0243",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 11.3167
-  },
-  {
-   "ticker": "MLXSY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.15119
-  },
-  {
-   "ticker": "MRNY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0221
-  },
-  {
-   "ticker": "MSFO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2715
-  },
-  {
-   "ticker": "MSTY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.6074
-  },
-  {
-   "ticker": "NFLY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.3876
-  },
-  {
-   "ticker": "NVDY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.1094
-  },
-  {
-   "ticker": "OARK",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2137
-  },
-  {
-   "ticker": "OIA",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0291
-  },
-  {
-   "ticker": "ORINF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.82
-  },
-  {
-   "ticker": "ORINY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.474903
-  },
-  {
-   "ticker": "PALAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.027547
-  },
-  {
-   "ticker": "PALLX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.056814
-  },
-  {
-   "ticker": "PIAFX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0405
-  },
-  {
-   "ticker": "PICFX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0352
-  },
-  {
-   "ticker": "PICK0243",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 12.0364
-  },
-  {
-   "ticker": "PIFFX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0426
-  },
-  {
-   "ticker": "PIRFX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0386
-  },
-  {
-   "ticker": "PIYFX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.042
-  },
-  {
-   "ticker": "PJEAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.06327
-  },
-  {
-   "ticker": "PJECX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.03574
-  },
-  {
-   "ticker": "PJEQX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.07818
-  },
-  {
-   "ticker": "PJEZX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0729
-  },
-  {
-   "ticker": "PLTY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.7407
-  },
-  {
-   "ticker": "PTAIY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.117412
-  },
-  {
-   "ticker": "PTAOX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0791006
-  },
-  {
-   "ticker": "PTASF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 59
-  },
-  {
-   "ticker": "PTCOX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.06646598
-  },
-  {
-   "ticker": "PTCRX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.04163751
-  },
-  {
-   "ticker": "PTIAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.08315302
-  },
-  {
-   "ticker": "PTIMX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0761612
-  },
-  {
-   "ticker": "PTRMX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.07136968
-  },
-  {
-   "ticker": "PYPY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2825
-  },
-  {
-   "ticker": "QDTE",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.20423
-  },
-  {
-   "ticker": "QQQG0243",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 11.1142
-  },
-  {
-   "ticker": "QQQY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2118
-  },
-  {
-   "ticker": "RBLY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.0524
-  },
-  {
-   "ticker": "RDTE",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.226984
-  },
-  {
-   "ticker": "RDYY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.4261
-  },
-  {
-   "ticker": "REGCO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.3672
-  },
-  {
-   "ticker": "REGCP",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.390625
-  },
-  {
-   "ticker": "RLIAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0373
-  },
-  {
-   "ticker": "SBPRC",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.5
-  },
-  {
-   "ticker": "SBPRD",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.5
-  },
-  {
-   "ticker": "SCAUX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.059
-  },
-  {
-   "ticker": "SCAYX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0617
-  },
-  {
-   "ticker": "SCCUX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0505
-  },
-  {
-   "ticker": "SCIUX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0621
-  },
-  {
-   "ticker": "SCNUX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0592
-  },
-  {
-   "ticker": "SCRUX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0562
-  },
-  {
-   "ticker": "SDHY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.108
-  },
-  {
-   "ticker": "SHCDX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.039899
-  },
-  {
-   "ticker": "SHMDX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.036633
-  },
-  {
-   "ticker": "SLESX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0627
-  },
-  {
-   "ticker": "SMCY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.809
-  },
-  {
-   "ticker": "SMLC0243",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 10.6345
-  },
-  {
-   "ticker": "SNOY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.3875
-  },
-  {
-   "ticker": "SOR",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2083
-  },
-  {
-   "ticker": "TRABX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0405
-  },
-  {
-   "ticker": "TRATX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.039
-  },
-  {
-   "ticker": "TRAVX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0391
-  },
-  {
-   "ticker": "TRLAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0405
-  },
-  {
-   "ticker": "TSLY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.1938
-  },
-  {
-   "ticker": "TSMY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2289
-  },
-  {
-   "ticker": "UELMO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.925
-  },
-  {
-   "ticker": "UEPCN",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.1875
-  },
-  {
-   "ticker": "UEPCO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.375
-  },
-  {
-   "ticker": "UEPCP",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.075
-  },
-  {
-   "ticker": "UEPEM",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1
-  },
-  {
-   "ticker": "UEPEN",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.875
-  },
-  {
-   "ticker": "UEPEO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.125
-  },
-  {
-   "ticker": "UEPEP",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.14
-  },
-  {
-   "ticker": "USOY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0846
-  },
-  {
-   "ticker": "VBF",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.07
-  },
-  {
-   "ticker": "VCV",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0646
-  },
-  {
-   "ticker": "VGM",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0646
-  },
-  {
-   "ticker": "VKI",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0559
-  },
-  {
-   "ticker": "VKQ",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0628
-  },
-  {
-   "ticker": "VLT",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.094
-  },
-  {
-   "ticker": "VMALX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0548
-  },
-  {
-   "ticker": "VMO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0625
-  },
-  {
-   "ticker": "VPV",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0667
-  },
-  {
-   "ticker": "VSHAX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.038126
-  },
-  {
-   "ticker": "VSHCX",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.035109
-  },
-  {
-   "ticker": "VTN",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0685
-  },
-  {
-   "ticker": "VVR",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.038
-  },
-  {
-   "ticker": "WDTE",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2319
-  },
-  {
-   "ticker": "WNTR",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 1.4679
-  },
-  {
-   "ticker": "WSO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 3
-  },
-  {
-   "ticker": "WSOB",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 3
-  },
-  {
-   "ticker": "XDTE",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.212182
-  },
-  {
-   "ticker": "XOMO",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.0903
-  },
-  {
-   "ticker": "XYZY",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2181
-  },
-  {
-   "ticker": "YBIT",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.2446
-  },
-  {
-   "ticker": "YQQQ",
-   "ex_dividend_date": "2025-10-16",
-   "cash_amount": 0.126
-  },
   {
    "ticker": "ABEIX",
    "ex_dividend_date": "2025-10-17",
@@ -113857,6 +109343,4556 @@
    "ticker": "MPOLX",
    "ex_dividend_date": "2025-11-28",
    "cash_amount": 0.02629758
+  },
+  {
+   "ticker": "MPPAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027279829
+  },
+  {
+   "ticker": "MPRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026677896
+  },
+  {
+   "ticker": "MPSAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022539052
+  },
+  {
+   "ticker": "MPSDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027085806
+  },
+  {
+   "ticker": "MPSTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026058951
+  },
+  {
+   "ticker": "MPVOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027055481
+  },
+  {
+   "ticker": "MPWVX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025555216
+  },
+  {
+   "ticker": "MQLBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.01875999
+  },
+  {
+   "ticker": "MQLCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.01827
+  },
+  {
+   "ticker": "MQLFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02246001
+  },
+  {
+   "ticker": "MQLGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.01820001
+  },
+  {
+   "ticker": "MQLHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02199999
+  },
+  {
+   "ticker": "MQLIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02312001
+  },
+  {
+   "ticker": "MQLJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02328
+  },
+  {
+   "ticker": "MQLKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02352
+  },
+  {
+   "ticker": "MRBBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02643
+  },
+  {
+   "ticker": "MRBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02562
+  },
+  {
+   "ticker": "MRBFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03246999
+  },
+  {
+   "ticker": "MRBGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02562
+  },
+  {
+   "ticker": "MRBHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03165999
+  },
+  {
+   "ticker": "MRBIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03369
+  },
+  {
+   "ticker": "MRBJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03369
+  },
+  {
+   "ticker": "MRBKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03444
+  },
+  {
+   "ticker": "MRCBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034323016
+  },
+  {
+   "ticker": "MRNY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0232
+  },
+  {
+   "ticker": "MRRRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02963001
+  },
+  {
+   "ticker": "MSAXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002970171
+  },
+  {
+   "ticker": "MSBYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028765213
+  },
+  {
+   "ticker": "MSDIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0366
+  },
+  {
+   "ticker": "MSDNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025069652
+  },
+  {
+   "ticker": "MSFFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03526
+  },
+  {
+   "ticker": "MSFHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04671
+  },
+  {
+   "ticker": "MSFJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05055
+  },
+  {
+   "ticker": "MSFKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05169
+  },
+  {
+   "ticker": "MSFO",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0787
+  },
+  {
+   "ticker": "MSFRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04671
+  },
+  {
+   "ticker": "MSHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02642271
+  },
+  {
+   "ticker": "MSHQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036620393
+  },
+  {
+   "ticker": "MSICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0281
+  },
+  {
+   "ticker": "MSIXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002970066
+  },
+  {
+   "ticker": "MSNCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029486635
+  },
+  {
+   "ticker": "MSNJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029651305
+  },
+  {
+   "ticker": "MSNYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029294096
+  },
+  {
+   "ticker": "MSPEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05584327
+  },
+  {
+   "ticker": "MSPFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05690885
+  },
+  {
+   "ticker": "MSPJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0507863
+  },
+  {
+   "ticker": "MSPPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05377127
+  },
+  {
+   "ticker": "MSPUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05502
+  },
+  {
+   "ticker": "MSPYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028947224
+  },
+  {
+   "ticker": "MSRXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002917417
+  },
+  {
+   "ticker": "MSTBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028204
+  },
+  {
+   "ticker": "MSTDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029701196
+  },
+  {
+   "ticker": "MSTGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032825
+  },
+  {
+   "ticker": "MSTK",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.28
+  },
+  {
+   "ticker": "MSTLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027959115
+  },
+  {
+   "ticker": "MSTMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04202
+  },
+  {
+   "ticker": "MSTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024445
+  },
+  {
+   "ticker": "MSTRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028359
+  },
+  {
+   "ticker": "MSTY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1352
+  },
+  {
+   "ticker": "MSTZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030283151
+  },
+  {
+   "ticker": "MSUMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039131852
+  },
+  {
+   "ticker": "MSVAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028553384
+  },
+  {
+   "ticker": "MSYDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0333
+  },
+  {
+   "ticker": "MSYEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0374
+  },
+  {
+   "ticker": "MTALX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0252459
+  },
+  {
+   "ticker": "MTINX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0137
+  },
+  {
+   "ticker": "MTISX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.014
+  },
+  {
+   "ticker": "MTLBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.014782223
+  },
+  {
+   "ticker": "MTLCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.014772069
+  },
+  {
+   "ticker": "MTLFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.020388936
+  },
+  {
+   "ticker": "MTLIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021361984
+  },
+  {
+   "ticker": "MTLRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021791665
+  },
+  {
+   "ticker": "MTMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0342
+  },
+  {
+   "ticker": "MTMCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0266
+  },
+  {
+   "ticker": "MTMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0372
+  },
+  {
+   "ticker": "MTMNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0323
+  },
+  {
+   "ticker": "MTMSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033
+  },
+  {
+   "ticker": "MTODX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0241
+  },
+  {
+   "ticker": "MTOIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0227
+  },
+  {
+   "ticker": "MTR",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029620472
+  },
+  {
+   "ticker": "MTRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0181
+  },
+  {
+   "ticker": "MTRBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03439
+  },
+  {
+   "ticker": "MTRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03476
+  },
+  {
+   "ticker": "MTRDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0372
+  },
+  {
+   "ticker": "MTRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05057
+  },
+  {
+   "ticker": "MTRRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04285
+  },
+  {
+   "ticker": "MTSCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027656987
+  },
+  {
+   "ticker": "MTYY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.19829
+  },
+  {
+   "ticker": "MUNEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.06219453
+  },
+  {
+   "ticker": "MUNUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05363013
+  },
+  {
+   "ticker": "MVACX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022271838
+  },
+  {
+   "ticker": "MWVIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025118572
+  },
+  {
+   "ticker": "MYFRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038999996
+  },
+  {
+   "ticker": "MYHCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0214
+  },
+  {
+   "ticker": "MYMXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002908651
+  },
+  {
+   "ticker": "MZHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03657232
+  },
+  {
+   "ticker": "MZHSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03657232
+  },
+  {
+   "ticker": "MZLSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.09115237
+  },
+  {
+   "ticker": "NAAEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016
+  },
+  {
+   "ticker": "NAAFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0195
+  },
+  {
+   "ticker": "NAAGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0195
+  },
+  {
+   "ticker": "NACCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0225
+  },
+  {
+   "ticker": "NACMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021579997
+  },
+  {
+   "ticker": "NAFOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.017
+  },
+  {
+   "ticker": "NAJPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0255
+  },
+  {
+   "ticker": "NAKFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0245
+  },
+  {
+   "ticker": "NAMFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037646479
+  },
+  {
+   "ticker": "NARAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.015493935
+  },
+  {
+   "ticker": "NASDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 1.552512
+  },
+  {
+   "ticker": "NAWSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0235
+  },
+  {
+   "ticker": "NBH",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05417
+  },
+  {
+   "ticker": "NBHC",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.31
+  },
+  {
+   "ticker": "NBMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0275
+  },
+  {
+   "ticker": "NBPAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0305
+  },
+  {
+   "ticker": "NCAAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031
+  },
+  {
+   "ticker": "NCCTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0032
+  },
+  {
+   "ticker": "NCFCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0965
+  },
+  {
+   "ticker": "NCGXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003256566
+  },
+  {
+   "ticker": "NCHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0285
+  },
+  {
+   "ticker": "NCHRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03
+  },
+  {
+   "ticker": "NCICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.056944413
+  },
+  {
+   "ticker": "NCIRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032569753
+  },
+  {
+   "ticker": "NCKAF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.07
+  },
+  {
+   "ticker": "NCMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023581272
+  },
+  {
+   "ticker": "NCMDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023583406
+  },
+  {
+   "ticker": "NCMFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032734064
+  },
+  {
+   "ticker": "NCOAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1075
+  },
+  {
+   "ticker": "NCOIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1115
+  },
+  {
+   "ticker": "NCRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031419329
+  },
+  {
+   "ticker": "NCRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025885527
+  },
+  {
+   "ticker": "NCRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031359675
+  },
+  {
+   "ticker": "NCRLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034365473
+  },
+  {
+   "ticker": "NCSPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0325
+  },
+  {
+   "ticker": "NCSRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.114
+  },
+  {
+   "ticker": "NDXKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 1.552512
+  },
+  {
+   "ticker": "NEARX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00428
+  },
+  {
+   "ticker": "NEEPN",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.353125
+  },
+  {
+   "ticker": "NEEPRS",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.912400007
+  },
+  {
+   "ticker": "NEEPU",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.40619999999999995
+  },
+  {
+   "ticker": "NEFHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0183
+  },
+  {
+   "ticker": "NEHCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016
+  },
+  {
+   "ticker": "NEHYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0191
+  },
+  {
+   "ticker": "NEITX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026321932
+  },
+  {
+   "ticker": "NEMUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024435983
+  },
+  {
+   "ticker": "NEWTG",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.53125
+  },
+  {
+   "ticker": "NFFCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.092
+  },
+  {
+   "ticker": "NFIAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.049794858
+  },
+  {
+   "ticker": "NFICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.044015447
+  },
+  {
+   "ticker": "NFIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05262363
+  },
+  {
+   "ticker": "NFLY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0954
+  },
+  {
+   "ticker": "NFRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.103
+  },
+  {
+   "ticker": "NFRFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1085
+  },
+  {
+   "ticker": "NFRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.107
+  },
+  {
+   "ticker": "NFUJF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 100
+  },
+  {
+   "ticker": "NHCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0555
+  },
+  {
+   "ticker": "NHIAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039058115
+  },
+  {
+   "ticker": "NHICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034369466
+  },
+  {
+   "ticker": "NHIEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.045610997
+  },
+  {
+   "ticker": "NHILX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041584433
+  },
+  {
+   "ticker": "NHINX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040489558
+  },
+  {
+   "ticker": "NHIRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037514953
+  },
+  {
+   "ticker": "NHMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.065
+  },
+  {
+   "ticker": "NHMFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.068
+  },
+  {
+   "ticker": "NHMRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0675
+  },
+  {
+   "ticker": "NIAKF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 38
+  },
+  {
+   "ticker": "NIBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0185
+  },
+  {
+   "ticker": "NIMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036408084
+  },
+  {
+   "ticker": "NIMCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026304186
+  },
+  {
+   "ticker": "NISPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.060582899
+  },
+  {
+   "ticker": "NITXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0032
+  },
+  {
+   "ticker": "NJCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0205
+  },
+  {
+   "ticker": "NKSEF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 55
+  },
+  {
+   "ticker": "NMAAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026
+  },
+  {
+   "ticker": "NMARX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0285
+  },
+  {
+   "ticker": "NMBAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024
+  },
+  {
+   "ticker": "NMDAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029
+  },
+  {
+   "ticker": "NMHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028464765
+  },
+  {
+   "ticker": "NMHCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022699472
+  },
+  {
+   "ticker": "NMHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031359182
+  },
+  {
+   "ticker": "NMIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04133394
+  },
+  {
+   "ticker": "NMMDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0305
+  },
+  {
+   "ticker": "NMMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0305
+  },
+  {
+   "ticker": "NMNAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024749203
+  },
+  {
+   "ticker": "NMNCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.017920697
+  },
+  {
+   "ticker": "NMNJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0295
+  },
+  {
+   "ticker": "NMNLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028139113
+  },
+  {
+   "ticker": "NMTRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038963163
+  },
+  {
+   "ticker": "NMUIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026793181
+  },
+  {
+   "ticker": "NMVAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033
+  },
+  {
+   "ticker": "NMYHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.063842094
+  },
+  {
+   "ticker": "NNCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.018
+  },
+  {
+   "ticker": "NNJAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0275
+  },
+  {
+   "ticker": "NNSDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042515331
+  },
+  {
+   "ticker": "NNYAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032
+  },
+  {
+   "ticker": "NOGXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003
+  },
+  {
+   "ticker": "NOSXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003
+  },
+  {
+   "ticker": "NPIFF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1
+  },
+  {
+   "ticker": "NPONF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 1830
+  },
+  {
+   "ticker": "NPONF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 90
+  },
+  {
+   "ticker": "NPSAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.075
+  },
+  {
+   "ticker": "NPSCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.065
+  },
+  {
+   "ticker": "NPSFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0795
+  },
+  {
+   "ticker": "NPSRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0785
+  },
+  {
+   "ticker": "NPYXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0032
+  },
+  {
+   "ticker": "NQQQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 1.552512
+  },
+  {
+   "ticker": "NQWFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0855
+  },
+  {
+   "ticker": "NRCRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035122327
+  },
+  {
+   "ticker": "NRHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042279622
+  },
+  {
+   "ticker": "NRIAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0915
+  },
+  {
+   "ticker": "NRICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0775
+  },
+  {
+   "ticker": "NRIFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0985
+  },
+  {
+   "ticker": "NRIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.096
+  },
+  {
+   "ticker": "NRRUF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.091146
+  },
+  {
+   "ticker": "NRSIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.046857316
+  },
+  {
+   "ticker": "NSAOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036
+  },
+  {
+   "ticker": "NSCOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0295
+  },
+  {
+   "ticker": "NSIOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038
+  },
+  {
+   "ticker": "NSMDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02398612
+  },
+  {
+   "ticker": "NSMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023982328
+  },
+  {
+   "ticker": "NSMMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021892794
+  },
+  {
+   "ticker": "NSTAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042988267
+  },
+  {
+   "ticker": "NSTCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036698412
+  },
+  {
+   "ticker": "NSTDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037468322
+  },
+  {
+   "ticker": "NSTIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030982276
+  },
+  {
+   "ticker": "NSTLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.046063727
+  },
+  {
+   "ticker": "NSTMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037467594
+  },
+  {
+   "ticker": "NSTRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035499995
+  },
+  {
+   "ticker": "NSTTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.043011051
+  },
+  {
+   "ticker": "NTCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024
+  },
+  {
+   "ticker": "NTNYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0335
+  },
+  {
+   "ticker": "NTPXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0031
+  },
+  {
+   "ticker": "NTYXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0032
+  },
+  {
+   "ticker": "NUGY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.46079
+  },
+  {
+   "ticker": "NUS",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.06
+  },
+  {
+   "ticker": "NUSMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02179384
+  },
+  {
+   "ticker": "NUVBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0255
+  },
+  {
+   "ticker": "NVCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0315
+  },
+  {
+   "ticker": "NVDY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1632
+  },
+  {
+   "ticker": "NVHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038
+  },
+  {
+   "ticker": "NVHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0395
+  },
+  {
+   "ticker": "NVYY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.39023
+  },
+  {
+   "ticker": "NWHUF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03
+  },
+  {
+   "ticker": "NWL",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.07
+  },
+  {
+   "ticker": "NWQAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.08
+  },
+  {
+   "ticker": "NWQCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0675
+  },
+  {
+   "ticker": "NWQIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.084
+  },
+  {
+   "ticker": "NXAGF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 45
+  },
+  {
+   "ticker": "NXOHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0325
+  },
+  {
+   "ticker": "NYAAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02543509
+  },
+  {
+   "ticker": "NYACX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.01896988
+  },
+  {
+   "ticker": "NYAEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02489778
+  },
+  {
+   "ticker": "NYAFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02694787
+  },
+  {
+   "ticker": "O",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.2695
+  },
+  {
+   "ticker": "OARK",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0733
+  },
+  {
+   "ticker": "OCACX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0225
+  },
+  {
+   "ticker": "OCAYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0292
+  },
+  {
+   "ticker": "OCGCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02501
+  },
+  {
+   "ticker": "OCTAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.15284
+  },
+  {
+   "ticker": "OCTIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.15986
+  },
+  {
+   "ticker": "OEMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0356
+  },
+  {
+   "ticker": "OEMCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0321
+  },
+  {
+   "ticker": "OEMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0367
+  },
+  {
+   "ticker": "OEMNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0344
+  },
+  {
+   "ticker": "OEMYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0367
+  },
+  {
+   "ticker": "OIBAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0176
+  },
+  {
+   "ticker": "OIBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0147
+  },
+  {
+   "ticker": "OIBIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0187
+  },
+  {
+   "ticker": "OIBNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0166
+  },
+  {
+   "ticker": "OIBYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0186
+  },
+  {
+   "ticker": "OICAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03061
+  },
+  {
+   "ticker": "OKMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030728348
+  },
+  {
+   "ticker": "OKMUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028528473
+  },
+  {
+   "ticker": "OLCAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0084
+  },
+  {
+   "ticker": "OLCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0065
+  },
+  {
+   "ticker": "OLCYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0091
+  },
+  {
+   "ticker": "OLN",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.2
+  },
+  {
+   "ticker": "OMBXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00285266
+  },
+  {
+   "ticker": "OMFCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0179
+  },
+  {
+   "ticker": "OMFYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0236
+  },
+  {
+   "ticker": "ONCFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03335
+  },
+  {
+   "ticker": "ONJAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0266
+  },
+  {
+   "ticker": "ONJCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0219
+  },
+  {
+   "ticker": "ONJYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0285
+  },
+  {
+   "ticker": "ONYCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0313
+  },
+  {
+   "ticker": "ONYYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0398
+  },
+  {
+   "ticker": "OOSAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0408
+  },
+  {
+   "ticker": "OOSCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0368
+  },
+  {
+   "ticker": "OOSIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0426
+  },
+  {
+   "ticker": "OOSNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0395
+  },
+  {
+   "ticker": "OOSYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0421
+  },
+  {
+   "ticker": "OPACX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0303
+  },
+  {
+   "ticker": "OPAMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0374
+  },
+  {
+   "ticker": "OPATX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0358
+  },
+  {
+   "ticker": "OPAYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0379
+  },
+  {
+   "ticker": "OPBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0161
+  },
+  {
+   "ticker": "OPBIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0211
+  },
+  {
+   "ticker": "OPBNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0185
+  },
+  {
+   "ticker": "OPBYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0208
+  },
+  {
+   "ticker": "OPCAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0276
+  },
+  {
+   "ticker": "OPCMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0303
+  },
+  {
+   "ticker": "OPIGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0197
+  },
+  {
+   "ticker": "OPNYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0377
+  },
+  {
+   "ticker": "OPSIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0152
+  },
+  {
+   "ticker": "OPTAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0223
+  },
+  {
+   "ticker": "OPYMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0398
+  },
+  {
+   "ticker": "ORC",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.12
+  },
+  {
+   "ticker": "ORNAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0297
+  },
+  {
+   "ticker": "ORNCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0261
+  },
+  {
+   "ticker": "ORNYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0311
+  },
+  {
+   "ticker": "ORSTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.009
+  },
+  {
+   "ticker": "ORSYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0097
+  },
+  {
+   "ticker": "OSGCF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 32
+  },
+  {
+   "ticker": "OSGCF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 28
+  },
+  {
+   "ticker": "OSICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0131
+  },
+  {
+   "ticker": "OSIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0161
+  },
+  {
+   "ticker": "OSINX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0145
+  },
+  {
+   "ticker": "OSIYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0159
+  },
+  {
+   "ticker": "OWVAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02237475
+  },
+  {
+   "ticker": "OXINF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.054
+  },
+  {
+   "ticker": "PACKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.049
+  },
+  {
+   "ticker": "PACPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0528
+  },
+  {
+   "ticker": "PACQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0546
+  },
+  {
+   "ticker": "PADAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03835312
+  },
+  {
+   "ticker": "PADCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032621403
+  },
+  {
+   "ticker": "PADLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0375
+  },
+  {
+   "ticker": "PADQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040652409
+  },
+  {
+   "ticker": "PADZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040105427
+  },
+  {
+   "ticker": "PAEMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039620255
+  },
+  {
+   "ticker": "PAETX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0365
+  },
+  {
+   "ticker": "PAFRF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0163789
+  },
+  {
+   "ticker": "PAFRY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.435154
+  },
+  {
+   "ticker": "PAGNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029317988
+  },
+  {
+   "ticker": "PAHMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0329
+  },
+  {
+   "ticker": "PAHNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0352
+  },
+  {
+   "ticker": "PAHOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0366
+  },
+  {
+   "ticker": "PAIAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029142078
+  },
+  {
+   "ticker": "PAIDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031809044
+  },
+  {
+   "ticker": "PAIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03565358
+  },
+  {
+   "ticker": "PAIPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031029829
+  },
+  {
+   "ticker": "PAIQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029894266
+  },
+  {
+   "ticker": "PAKYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0305
+  },
+  {
+   "ticker": "PAMLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040864423
+  },
+  {
+   "ticker": "PAMSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032034615
+  },
+  {
+   "ticker": "PAMTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029123359
+  },
+  {
+   "ticker": "PAMYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040115711
+  },
+  {
+   "ticker": "PANDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030663677
+  },
+  {
+   "ticker": "PANNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031148167
+  },
+  {
+   "ticker": "PAPI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.148388
+  },
+  {
+   "ticker": "PARQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023718539
+  },
+  {
+   "ticker": "PARRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030499318
+  },
+  {
+   "ticker": "PARTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02946432
+  },
+  {
+   "ticker": "PARYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031372101
+  },
+  {
+   "ticker": "PAXBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026862378
+  },
+  {
+   "ticker": "PAXHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030701523
+  },
+  {
+   "ticker": "PAYIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.19
+  },
+  {
+   "ticker": "PAYR",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.4346
+  },
+  {
+   "ticker": "PAZRF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02333
+  },
+  {
+   "ticker": "PBCAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02393683
+  },
+  {
+   "ticker": "PBDAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030433487
+  },
+  {
+   "ticker": "PBDCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025010902
+  },
+  {
+   "ticker": "PBDPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032556828
+  },
+  {
+   "ticker": "PBFCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022419213
+  },
+  {
+   "ticker": "PBFKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031200008
+  },
+  {
+   "ticker": "PBFRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026399995
+  },
+  {
+   "ticker": "PBHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02587122
+  },
+  {
+   "ticker": "PBHXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003084637
+  },
+  {
+   "ticker": "PBMFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.174500005
+  },
+  {
+   "ticker": "PBMXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002765645
+  },
+  {
+   "ticker": "PBSMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033643276
+  },
+  {
+   "ticker": "PBT",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019233
+  },
+  {
+   "ticker": "PBYMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.176499986
+  },
+  {
+   "ticker": "PCCFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.08702
+  },
+  {
+   "ticker": "PCCMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016141681
+  },
+  {
+   "ticker": "PCDAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.018772878
+  },
+  {
+   "ticker": "PCDIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021769809
+  },
+  {
+   "ticker": "PCDPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021026886
+  },
+  {
+   "ticker": "PCEBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021338735
+  },
+  {
+   "ticker": "PCECX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016090553
+  },
+  {
+   "ticker": "PCEIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024148457
+  },
+  {
+   "ticker": "PCEPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023442669
+  },
+  {
+   "ticker": "PCEWX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023092753
+  },
+  {
+   "ticker": "PCFCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016504666
+  },
+  {
+   "ticker": "PCFI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1522
+  },
+  {
+   "ticker": "PCGAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.09315
+  },
+  {
+   "ticker": "PCGNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023812238
+  },
+  {
+   "ticker": "PCGQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.09527
+  },
+  {
+   "ticker": "PCHI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1502
+  },
+  {
+   "ticker": "PCICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016145504
+  },
+  {
+   "ticker": "PCIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029970011
+  },
+  {
+   "ticker": "PCIMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024323506
+  },
+  {
+   "ticker": "PCIPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02359926
+  },
+  {
+   "ticker": "PCIQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026410767
+  },
+  {
+   "ticker": "PCIZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026329838
+  },
+  {
+   "ticker": "PCLRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.09107
+  },
+  {
+   "ticker": "PCMBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021929189
+  },
+  {
+   "ticker": "PCMFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027690643
+  },
+  {
+   "ticker": "PCMZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028670352
+  },
+  {
+   "ticker": "PCNNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032208331
+  },
+  {
+   "ticker": "PCOFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0776
+  },
+  {
+   "ticker": "PCSXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002785331
+  },
+  {
+   "ticker": "PCTGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021645395
+  },
+  {
+   "ticker": "PCTIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030727063
+  },
+  {
+   "ticker": "PCTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029905011
+  },
+  {
+   "ticker": "PCTRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.012083144
+  },
+  {
+   "ticker": "PCTTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027850102
+  },
+  {
+   "ticker": "PCYBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023099998
+  },
+  {
+   "ticker": "PDAAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04011544
+  },
+  {
+   "ticker": "PDBAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041505202
+  },
+  {
+   "ticker": "PDBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033956523
+  },
+  {
+   "ticker": "PDBRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040030429
+  },
+  {
+   "ticker": "PDBSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042546452
+  },
+  {
+   "ticker": "PDBZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.043999738
+  },
+  {
+   "ticker": "PDCZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.09527
+  },
+  {
+   "ticker": "PDDXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003056178
+  },
+  {
+   "ticker": "PDER",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 1.8
+  },
+  {
+   "ticker": "PDFAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026216954
+  },
+  {
+   "ticker": "PDHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035760053
+  },
+  {
+   "ticker": "PDHCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031155363
+  },
+  {
+   "ticker": "PDHQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038196382
+  },
+  {
+   "ticker": "PDHVX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037623491
+  },
+  {
+   "ticker": "PDICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03314453
+  },
+  {
+   "ticker": "PDIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042045073
+  },
+  {
+   "ticker": "PDMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032244572
+  },
+  {
+   "ticker": "PDNIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040885528
+  },
+  {
+   "ticker": "PDSAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024033547
+  },
+  {
+   "ticker": "PDSCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016747796
+  },
+  {
+   "ticker": "PDSQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026456643
+  },
+  {
+   "ticker": "PDSZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026210542
+  },
+  {
+   "ticker": "PDVAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03895397
+  },
+  {
+   "ticker": "PDVPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041279093
+  },
+  {
+   "ticker": "PEBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034395138
+  },
+  {
+   "ticker": "PEBIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042192545
+  },
+  {
+   "ticker": "PEBNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041163909
+  },
+  {
+   "ticker": "PEDIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0340678
+  },
+  {
+   "ticker": "PEDPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033053757
+  },
+  {
+   "ticker": "PEGAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03332888
+  },
+  {
+   "ticker": "PEGBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027781878
+  },
+  {
+   "ticker": "PEGIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036236027
+  },
+  {
+   "ticker": "PEGPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03549864
+  },
+  {
+   "ticker": "PEGQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035132399
+  },
+  {
+   "ticker": "PELAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031753868
+  },
+  {
+   "ticker": "PELBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033690347
+  },
+  {
+   "ticker": "PELCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02819586
+  },
+  {
+   "ticker": "PELNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032951553
+  },
+  {
+   "ticker": "PELPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033208429
+  },
+  {
+   "ticker": "PEMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.049361546
+  },
+  {
+   "ticker": "PEMPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041498127
+  },
+  {
+   "ticker": "PESAF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.705
+  },
+  {
+   "ticker": "PEYUF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.11
+  },
+  {
+   "ticker": "PFAIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0524
+  },
+  {
+   "ticker": "PFALX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0524
+  },
+  {
+   "ticker": "PFASX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.051
+  },
+  {
+   "ticker": "PFBPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027536992
+  },
+  {
+   "ticker": "PFCXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003057404
+  },
+  {
+   "ticker": "PFFLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.051
+  },
+  {
+   "ticker": "PFGAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037892564
+  },
+  {
+   "ticker": "PFGCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029732327
+  },
+  {
+   "ticker": "PFIAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035229993
+  },
+  {
+   "ticker": "PFICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037406255
+  },
+  {
+   "ticker": "PFIIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038000005
+  },
+  {
+   "ticker": "PFIS",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.6175
+  },
+  {
+   "ticker": "PFIUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042433859
+  },
+  {
+   "ticker": "PFLEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0552
+  },
+  {
+   "ticker": "PFLLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040409455
+  },
+  {
+   "ticker": "PFLRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041904948
+  },
+  {
+   "ticker": "PFMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029563142
+  },
+  {
+   "ticker": "PFNCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033160009
+  },
+  {
+   "ticker": "PFNIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036960001
+  },
+  {
+   "ticker": "PFNUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041248563
+  },
+  {
+   "ticker": "PFOAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025186623
+  },
+  {
+   "ticker": "PFOCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019320684
+  },
+  {
+   "ticker": "PFONX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027117844
+  },
+  {
+   "ticker": "PFORX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028318933
+  },
+  {
+   "ticker": "PFRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026364991
+  },
+  {
+   "ticker": "PFRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.014881077
+  },
+  {
+   "ticker": "PFRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.050378097
+  },
+  {
+   "ticker": "PFRRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023254839
+  },
+  {
+   "ticker": "PFRYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.043406357
+  },
+  {
+   "ticker": "PFRZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.043785122
+  },
+  {
+   "ticker": "PFSIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034689816
+  },
+  {
+   "ticker": "PFSRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038048157
+  },
+  {
+   "ticker": "PFTCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029551119
+  },
+  {
+   "ticker": "PFTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037310001
+  },
+  {
+   "ticker": "PFUAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019409588
+  },
+  {
+   "ticker": "PFUIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021882425
+  },
+  {
+   "ticker": "PFUNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.020927603
+  },
+  {
+   "ticker": "PFUPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021215574
+  },
+  {
+   "ticker": "PFUUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.020237676
+  },
+  {
+   "ticker": "PFXF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0868
+  },
+  {
+   "ticker": "PGAJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.14215
+  },
+  {
+   "ticker": "PGBIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038310688
+  },
+  {
+   "ticker": "PGCAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031492716
+  },
+  {
+   "ticker": "PGDXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002964614
+  },
+  {
+   "ticker": "PGEXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002964656
+  },
+  {
+   "ticker": "PGFXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00301579
+  },
+  {
+   "ticker": "PGGXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003070242
+  },
+  {
+   "ticker": "PGHCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016671447
+  },
+  {
+   "ticker": "PGIQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024886385
+  },
+  {
+   "ticker": "PGIWX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.16165
+  },
+  {
+   "ticker": "PGIZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1471
+  },
+  {
+   "ticker": "PGKXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003074957
+  },
+  {
+   "ticker": "PGLXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003070242
+  },
+  {
+   "ticker": "PGNPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037553366
+  },
+  {
+   "ticker": "PGOVX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041752775
+  },
+  {
+   "ticker": "PGOXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00301612
+  },
+  {
+   "ticker": "PGPXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002939285
+  },
+  {
+   "ticker": "PGRXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002964599
+  },
+  {
+   "ticker": "PGSAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028639868
+  },
+  {
+   "ticker": "PGTOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.014705659
+  },
+  {
+   "ticker": "PGTQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.017114117
+  },
+  {
+   "ticker": "PGTSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.015824972
+  },
+  {
+   "ticker": "PGVAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022290019
+  },
+  {
+   "ticker": "PGVXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0029
+  },
+  {
+   "ticker": "PGVZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024842091
+  },
+  {
+   "ticker": "PGWXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0029
+  },
+  {
+   "ticker": "PGYXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003016013
+  },
+  {
+   "ticker": "PHCHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019157531
+  },
+  {
+   "ticker": "PHCIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019939654
+  },
+  {
+   "ticker": "PHDAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037338138
+  },
+  {
+   "ticker": "PHDCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032648404
+  },
+  {
+   "ticker": "PHEAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026485404
+  },
+  {
+   "ticker": "PHECX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02100114
+  },
+  {
+   "ticker": "PHEQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028667229
+  },
+  {
+   "ticker": "PHEZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028287164
+  },
+  {
+   "ticker": "PHFNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.044505764
+  },
+  {
+   "ticker": "PHGFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00958
+  },
+  {
+   "ticker": "PHICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024786373
+  },
+  {
+   "ticker": "PHIQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033789574
+  },
+  {
+   "ticker": "PHIYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03952426
+  },
+  {
+   "ticker": "PHIZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033187165
+  },
+  {
+   "ticker": "PHLPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038896793
+  },
+  {
+   "ticker": "PHMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030926711
+  },
+  {
+   "ticker": "PHNNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038593593
+  },
+  {
+   "ticker": "PHSAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.044017473
+  },
+  {
+   "ticker": "PHSCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038631065
+  },
+  {
+   "ticker": "PHSIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.046509806
+  },
+  {
+   "ticker": "PHSPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.045776106
+  },
+  {
+   "ticker": "PHYAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037965126
+  },
+  {
+   "ticker": "PHYEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025212572
+  },
+  {
+   "ticker": "PHYFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035489245
+  },
+  {
+   "ticker": "PHYGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026195033
+  },
+  {
+   "ticker": "PHYQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027299553
+  },
+  {
+   "ticker": "PHYRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035780825
+  },
+  {
+   "ticker": "PHYTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035009157
+  },
+  {
+   "ticker": "PHYZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026889216
+  },
+  {
+   "ticker": "PICNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025143911
+  },
+  {
+   "ticker": "PICYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0301
+  },
+  {
+   "ticker": "PIFCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026678775
+  },
+  {
+   "ticker": "PIFEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032302753
+  },
+  {
+   "ticker": "PIFGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034531722
+  },
+  {
+   "ticker": "PIFXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003
+  },
+  {
+   "ticker": "PIFZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035907516
+  },
+  {
+   "ticker": "PIGIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033270143
+  },
+  {
+   "ticker": "PIINX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.052710001
+  },
+  {
+   "ticker": "PIMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1855
+  },
+  {
+   "ticker": "PIMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.055000009
+  },
+  {
+   "ticker": "PIMSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016397704
+  },
+  {
+   "ticker": "PIMXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003
+  },
+  {
+   "ticker": "PINXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003010502
+  },
+  {
+   "ticker": "PIOBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028
+  },
+  {
+   "ticker": "PIOIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024511139
+  },
+  {
+   "ticker": "PIOJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023585521
+  },
+  {
+   "ticker": "PIOOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021331222
+  },
+  {
+   "ticker": "PIOQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023423969
+  },
+  {
+   "ticker": "PIPNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.053629997
+  },
+  {
+   "ticker": "PISHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.056
+  },
+  {
+   "ticker": "PITEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019705766
+  },
+  {
+   "ticker": "PLBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.046454465
+  },
+  {
+   "ticker": "PLCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024762606
+  },
+  {
+   "ticker": "PLCPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038502904
+  },
+  {
+   "ticker": "PLDAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028985673
+  },
+  {
+   "ticker": "PLDCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031770005
+  },
+  {
+   "ticker": "PLDIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026650312
+  },
+  {
+   "ticker": "PLDPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030057467
+  },
+  {
+   "ticker": "PLDRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026539928
+  },
+  {
+   "ticker": "PLDTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028011505
+  },
+  {
+   "ticker": "PLFDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05444896
+  },
+  {
+   "ticker": "PLFGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0276
+  },
+  {
+   "ticker": "PLFLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.052321959
+  },
+  {
+   "ticker": "PLFRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.054938206
+  },
+  {
+   "ticker": "PLMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.046417125
+  },
+  {
+   "ticker": "PLMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.048738884
+  },
+  {
+   "ticker": "PLMPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.048153187
+  },
+  {
+   "ticker": "PLRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023353527
+  },
+  {
+   "ticker": "PLRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019114462
+  },
+  {
+   "ticker": "PLRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025609934
+  },
+  {
+   "ticker": "PLRPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025044354
+  },
+  {
+   "ticker": "PLTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040685194
+  },
+  {
+   "ticker": "PLTY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.5916
+  },
+  {
+   "ticker": "PLUAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03154228
+  },
+  {
+   "ticker": "PLUDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033247533
+  },
+  {
+   "ticker": "PLUIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03323313
+  },
+  {
+   "ticker": "PLUPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025933915
+  },
+  {
+   "ticker": "PLYY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.37334
+  },
+  {
+   "ticker": "PMAAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0314
+  },
+  {
+   "ticker": "PMACX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.053600008
+  },
+  {
+   "ticker": "PMAIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.062000008
+  },
+  {
+   "ticker": "PMALX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0314
+  },
+  {
+   "ticker": "PMARX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.127800009
+  },
+  {
+   "ticker": "PMBIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025406099
+  },
+  {
+   "ticker": "PMDRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031763108
+  },
+  {
+   "ticker": "PMFAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0293
+  },
+  {
+   "ticker": "PMFKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.066900008
+  },
+  {
+   "ticker": "PMFLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0353
+  },
+  {
+   "ticker": "PMFYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.063900004
+  },
+  {
+   "ticker": "PMJXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002811635
+  },
+  {
+   "ticker": "PMLAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027316698
+  },
+  {
+   "ticker": "PMLCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023695096
+  },
+  {
+   "ticker": "PMMTF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.01
+  },
+  {
+   "ticker": "PMNIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029062876
+  },
+  {
+   "ticker": "PMNNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022296546
+  },
+  {
+   "ticker": "PMNPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028261446
+  },
+  {
+   "ticker": "PMNTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026255612
+  },
+  {
+   "ticker": "PMOAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031333224
+  },
+  {
+   "ticker": "PMOPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031033179
+  },
+  {
+   "ticker": "PMREF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.07167
+  },
+  {
+   "ticker": "PMREX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024719974
+  },
+  {
+   "ticker": "PMRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025707999
+  },
+  {
+   "ticker": "PMRJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023164881
+  },
+  {
+   "ticker": "PMSTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.013000135
+  },
+  {
+   "ticker": "PMTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024738077
+  },
+  {
+   "ticker": "PMTXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002789684
+  },
+  {
+   "ticker": "PMUNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028480453
+  },
+  {
+   "ticker": "PMUPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028839769
+  },
+  {
+   "ticker": "PMYRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.131599997
+  },
+  {
+   "ticker": "PMZAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037520001
+  },
+  {
+   "ticker": "PMZCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032200001
+  },
+  {
+   "ticker": "PMZIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040320001
+  },
+  {
+   "ticker": "PMZNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039480001
+  },
+  {
+   "ticker": "PMZPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039760001
+  },
+  {
+   "ticker": "PMZXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00288067
+  },
+  {
+   "ticker": "PNIXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003239714
+  },
+  {
+   "ticker": "PNMCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026412987
+  },
+  {
+   "ticker": "PNMQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04108994
+  },
+  {
+   "ticker": "PNPXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003015149
+  },
+  {
+   "ticker": "PNYAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028609424
+  },
+  {
+   "ticker": "PNYCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019153579
+  },
+  {
+   "ticker": "PNYIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031325892
+  },
+  {
+   "ticker": "PNYNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030086997
+  },
+  {
+   "ticker": "PNYPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03050228
+  },
+  {
+   "ticker": "POMFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033383975
+  },
+  {
+   "ticker": "POMGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0343
+  },
+  {
+   "ticker": "PONAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.051339989
+  },
+  {
+   "ticker": "PONCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.044490013
+  },
+  {
+   "ticker": "PONPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.054090009
+  },
+  {
+   "ticker": "PONRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.049060005
+  },
+  {
+   "ticker": "POWI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.21
+  },
+  {
+   "ticker": "PPAHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03267657
+  },
+  {
+   "ticker": "PPEIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035692096
+  },
+  {
+   "ticker": "PPGNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031513722
+  },
+  {
+   "ticker": "PPLL",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.34
+  },
+  {
+   "ticker": "PPNAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037372605
+  },
+  {
+   "ticker": "PPRQF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.064167
+  },
+  {
+   "ticker": "PQCNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030333842
+  },
+  {
+   "ticker": "PQTSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033481341
+  },
+  {
+   "ticker": "PRAIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.050250279
+  },
+  {
+   "ticker": "PRAPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023215305
+  },
+  {
+   "ticker": "PRARX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027540945
+  },
+  {
+   "ticker": "PRCMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022535582
+  },
+  {
+   "ticker": "PRDO",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.15
+  },
+  {
+   "ticker": "PREWX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0563
+  },
+  {
+   "ticker": "PRFAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022307878
+  },
+  {
+   "ticker": "PRGO",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.29
+  },
+  {
+   "ticker": "PRHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031368866
+  },
+  {
+   "ticker": "PRHCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022915886
+  },
+  {
+   "ticker": "PRICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.014425292
+  },
+  {
+   "ticker": "PRLPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031709131
+  },
+  {
+   "ticker": "PRMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0513
+  },
+  {
+   "ticker": "PRMCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0402
+  },
+  {
+   "ticker": "PRMKX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0458
+  },
+  {
+   "ticker": "PRMYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0549
+  },
+  {
+   "ticker": "PRNMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037475446
+  },
+  {
+   "ticker": "PRNPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031311046
+  },
+  {
+   "ticker": "PRRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.116500013
+  },
+  {
+   "ticker": "PRREX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031402583
+  },
+  {
+   "ticker": "PRRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032503672
+  },
+  {
+   "ticker": "PRRRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027293215
+  },
+  {
+   "ticker": "PRT",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028839
+  },
+  {
+   "ticker": "PRTCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025272457
+  },
+  {
+   "ticker": "PRTNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029295013
+  },
+  {
+   "ticker": "PRTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.049345344
+  },
+  {
+   "ticker": "PRVFF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0375
+  },
+  {
+   "ticker": "PRYXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.002807799
+  },
+  {
+   "ticker": "PSAIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031849477
+  },
+  {
+   "ticker": "PSDAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.019351793
+  },
+  {
+   "ticker": "PSDCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.017421713
+  },
+  {
+   "ticker": "PSDIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021922693
+  },
+  {
+   "ticker": "PSDLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030149805
+  },
+  {
+   "ticker": "PSDNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032101093
+  },
+  {
+   "ticker": "PSDPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021281054
+  },
+  {
+   "ticker": "PSDQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034251902
+  },
+  {
+   "ticker": "PSDRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030198938
+  },
+  {
+   "ticker": "PSDTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033278071
+  },
+  {
+   "ticker": "PSDUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02095888
+  },
+  {
+   "ticker": "PSDYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034057152
+  },
+  {
+   "ticker": "PSFAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031785142
+  },
+  {
+   "ticker": "PSFIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.044493888
+  },
+  {
+   "ticker": "PSFRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042926294
+  },
+  {
+   "ticker": "PSFXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003179935
+  },
+  {
+   "ticker": "PSHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031785151
+  },
+  {
+   "ticker": "PSHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036189609
+  },
+  {
+   "ticker": "PSHYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.042999992
+  },
+  {
+   "ticker": "PSIOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031275981
+  },
+  {
+   "ticker": "PSIQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034168774
+  },
+  {
+   "ticker": "PSJIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034225023
+  },
+  {
+   "ticker": "PSNYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030136016
+  },
+  {
+   "ticker": "PSRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.047300008
+  },
+  {
+   "ticker": "PSRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040800007
+  },
+  {
+   "ticker": "PSRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.047491568
+  },
+  {
+   "ticker": "PSRPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04681028
+  },
+  {
+   "ticker": "PSRWX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040151682
+  },
+  {
+   "ticker": "PSRZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.045422743
+  },
+  {
+   "ticker": "PSTCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.014827444
+  },
+  {
+   "ticker": "PSTQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036738453
+  },
+  {
+   "ticker": "PTBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.013333997
+  },
+  {
+   "ticker": "PTCIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039230853
+  },
+  {
+   "ticker": "PTEAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.018280962
+  },
+  {
+   "ticker": "PTEBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031965018
+  },
+  {
+   "ticker": "PTFSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0238
+  },
+  {
+   "ticker": "PTGAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.021405347
+  },
+  {
+   "ticker": "PTGCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016862936
+  },
+  {
+   "ticker": "PTHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023987214
+  },
+  {
+   "ticker": "PTLAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028690602
+  },
+  {
+   "ticker": "PTLCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026174805
+  },
+  {
+   "ticker": "PTLDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030772654
+  },
+  {
+   "ticker": "PTLNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029692174
+  },
+  {
+   "ticker": "PTRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028276814
+  },
+  {
+   "ticker": "PTRQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.045062576
+  },
+  {
+   "ticker": "PTRRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.025966996
+  },
+  {
+   "ticker": "PTRSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022919534
+  },
+  {
+   "ticker": "PTSAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023822522
+  },
+  {
+   "ticker": "PTSHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033643149
+  },
+  {
+   "ticker": "PTSNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032538581
+  },
+  {
+   "ticker": "PTSPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.032902069
+  },
+  {
+   "ticker": "PTSRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0299288
+  },
+  {
+   "ticker": "PTTAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027666306
+  },
+  {
+   "ticker": "PTTCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.022558712
+  },
+  {
+   "ticker": "PTTNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028967327
+  },
+  {
+   "ticker": "PTTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029303349
+  },
+  {
+   "ticker": "PTTRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029986711
+  },
+  {
+   "ticker": "PTUIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029596879
+  },
+  {
+   "ticker": "PTUZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027011967
+  },
+  {
+   "ticker": "PTVLF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.12
+  },
+  {
+   "ticker": "PTXFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028
+  },
+  {
+   "ticker": "PUBAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039244901
+  },
+  {
+   "ticker": "PUBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.033288601
+  },
+  {
+   "ticker": "PUBRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.037276534
+  },
+  {
+   "ticker": "PUCAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.034040221
+  },
+  {
+   "ticker": "PUCCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028344243
+  },
+  {
+   "ticker": "PUCPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.041641815
+  },
+  {
+   "ticker": "PUCQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036495727
+  },
+  {
+   "ticker": "PUCZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036264329
+  },
+  {
+   "ticker": "PULTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035843351
+  },
+  {
+   "ticker": "PURXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.003057094
+  },
+  {
+   "ticker": "PUTIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.039059569
+  },
+  {
+   "ticker": "PUTPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038223049
+  },
+  {
+   "ticker": "PVL",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029
+  },
+  {
+   "ticker": "PX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0375
+  },
+  {
+   "ticker": "PXBIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028695256
+  },
+  {
+   "ticker": "PXCZX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016210396
+  },
+  {
+   "ticker": "PXHAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030719785
+  },
+  {
+   "ticker": "PXHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.031838206
+  },
+  {
+   "ticker": "PYCLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02433957
+  },
+  {
+   "ticker": "PYCRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.027845428
+  },
+  {
+   "ticker": "PYGNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.024361949
+  },
+  {
+   "ticker": "PYICX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03499998
+  },
+  {
+   "ticker": "PYLBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03409612
+  },
+  {
+   "ticker": "PYLDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035090163
+  },
+  {
+   "ticker": "PYLMX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036035089
+  },
+  {
+   "ticker": "PYLSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03643544
+  },
+  {
+   "ticker": "PYLWX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028571426
+  },
+  {
+   "ticker": "PYMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.028983052
+  },
+  {
+   "ticker": "PYMCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02412999
+  },
+  {
+   "ticker": "PYMNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.029961001
+  },
+  {
+   "ticker": "PYMPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.030282126
+  },
+  {
+   "ticker": "PYPTF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.099
+  },
+  {
+   "ticker": "PYPY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0714
+  },
+  {
+   "ticker": "PYSBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03468672
+  },
+  {
+   "ticker": "PYUSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02918146
+  },
+  {
+   "ticker": "PZRIF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0775
+  },
+  {
+   "ticker": "PZTRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.016585171
+  },
+  {
+   "ticker": "Q",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.06
+  },
+  {
+   "ticker": "QBY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.63278
+  },
+  {
+   "ticker": "QDPL",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.2112
+  },
+  {
+   "ticker": "QSIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.1718
+  },
+  {
+   "ticker": "RAAEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02654262
+  },
+  {
+   "ticker": "RAAGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03114011
+  },
+  {
+   "ticker": "RAAXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00298602
+  },
+  {
+   "ticker": "RABXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00213994
+  },
+  {
+   "ticker": "RACXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00250637
+  },
+  {
+   "ticker": "RADXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00274782
+  },
+  {
+   "ticker": "RAEXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00299295
+  },
+  {
+   "ticker": "RAFXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00303442
+  },
+  {
+   "ticker": "RAGXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00291632
+  },
+  {
+   "ticker": "RAMAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02321818
+  },
+  {
+   "ticker": "RAMBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0236577
+  },
+  {
+   "ticker": "RAMCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02725447
+  },
+  {
+   "ticker": "RAMEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02957131
+  },
+  {
+   "ticker": "RAMFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03185511
+  },
+  {
+   "ticker": "RBEBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03406666
+  },
+  {
+   "ticker": "RBEXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00238332
+  },
+  {
+   "ticker": "RBFAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03132323
+  },
+  {
+   "ticker": "RBFBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03129614
+  },
+  {
+   "ticker": "RBFCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03550305
+  },
+  {
+   "ticker": "RBFEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03836777
+  },
+  {
+   "ticker": "RBFFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0410437
+  },
+  {
+   "ticker": "RBFGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04159765
+  },
+  {
+   "ticker": "RBFHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04025231
+  },
+  {
+   "ticker": "RBLY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.3941
+  },
+  {
+   "ticker": "RBOAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03258578
+  },
+  {
+   "ticker": "RBOBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03276288
+  },
+  {
+   "ticker": "RBOCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03722131
+  },
+  {
+   "ticker": "RBOEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0402542
+  },
+  {
+   "ticker": "RBOFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04338777
+  },
+  {
+   "ticker": "RBOGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0438861
+  },
+  {
+   "ticker": "RBOHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04233767
+  },
+  {
+   "ticker": "RCBAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0262774
+  },
+  {
+   "ticker": "RCBBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02641418
+  },
+  {
+   "ticker": "RCBCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02978235
+  },
+  {
+   "ticker": "RCBDX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03208149
+  },
+  {
+   "ticker": "RCBEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03386535
+  },
+  {
+   "ticker": "RCBFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03480389
+  },
+  {
+   "ticker": "RCBGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02845884
+  },
+  {
+   "ticker": "RCBHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03350817
+  },
+  {
+   "ticker": "RCPPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0522
+  },
+  {
+   "ticker": "RCRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.038000006
+  },
+  {
+   "ticker": "RCRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03249919
+  },
+  {
+   "ticker": "RCRFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0279
+  },
+  {
+   "ticker": "RCRIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0295
+  },
+  {
+   "ticker": "RCRYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.040300016
+  },
+  {
+   "ticker": "RDCLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.026123105
+  },
+  {
+   "ticker": "RDYY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.58
+  },
+  {
+   "ticker": "REBBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03587209
+  },
+  {
+   "ticker": "REFFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0582
+  },
+  {
+   "ticker": "REFLX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0582
+  },
+  {
+   "ticker": "REFRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0524
+  },
+  {
+   "ticker": "REFVX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0524
+  },
+  {
+   "ticker": "REGAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03495404
+  },
+  {
+   "ticker": "REGBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03479507
+  },
+  {
+   "ticker": "REGCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03754919
+  },
+  {
+   "ticker": "REGEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03938972
+  },
+  {
+   "ticker": "REGFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04124487
+  },
+  {
+   "ticker": "REGGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0417282
+  },
+  {
+   "ticker": "REGHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03788554
+  },
+  {
+   "ticker": "REGJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04158579
+  },
+  {
+   "ticker": "RFBAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.013060709
+  },
+  {
+   "ticker": "RFRAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.180000004
+  },
+  {
+   "ticker": "RFRCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.159473889
+  },
+  {
+   "ticker": "RFRFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.18882239
+  },
+  {
+   "ticker": "RGEVX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03518893
+  },
+  {
+   "ticker": "RGVAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03198134
+  },
+  {
+   "ticker": "RGVBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03203477
+  },
+  {
+   "ticker": "RGVCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03653452
+  },
+  {
+   "ticker": "RGVEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03948899
+  },
+  {
+   "ticker": "RGVFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04255234
+  },
+  {
+   "ticker": "RGVGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04301778
+  },
+  {
+   "ticker": "RGVJX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0415129
+  },
+  {
+   "ticker": "RGYXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0031
+  },
+  {
+   "ticker": "RGYY",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.66223
+  },
+  {
+   "ticker": "RIOCF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0965
+  },
+  {
+   "ticker": "RIOCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.036489123
+  },
+  {
+   "ticker": "RITAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04367648
+  },
+  {
+   "ticker": "RITBX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04373602
+  },
+  {
+   "ticker": "RITCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04733126
+  },
+  {
+   "ticker": "RITEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04962121
+  },
+  {
+   "ticker": "RITFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05210799
+  },
+  {
+   "ticker": "RITGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0525576
+  },
+  {
+   "ticker": "RITHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05131893
+  },
+  {
+   "ticker": "RJMI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.047915
+  },
+  {
+   "ticker": "RJVI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.074809
+  },
+  {
+   "ticker": "RKMIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.083948834
+  },
+  {
+   "ticker": "RLI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.16
+  },
+  {
+   "ticker": "RLI",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 2
+  },
+  {
+   "ticker": "RMAAX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02461545
+  },
+  {
+   "ticker": "RMABX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02469629
+  },
+  {
+   "ticker": "RMACX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0281545
+  },
+  {
+   "ticker": "RMAEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0305114
+  },
+  {
+   "ticker": "RMAFX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0326081
+  },
+  {
+   "ticker": "RMAGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0330738
+  },
+  {
+   "ticker": "RMAHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03204246
+  },
+  {
+   "ticker": "RMBEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.02747677
+  },
+  {
+   "ticker": "RMBQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023226445
+  },
+  {
+   "ticker": "RMBVX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.023226445
+  },
+  {
+   "ticker": "RMDNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04146841
+  },
+  {
+   "ticker": "RMDOX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04235124
+  },
+  {
+   "ticker": "RMDPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04315036
+  },
+  {
+   "ticker": "RMDQX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04501849
+  },
+  {
+   "ticker": "RMDRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04728247
+  },
+  {
+   "ticker": "RMDSX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0486058
+  },
+  {
+   "ticker": "RMDTX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04915465
+  },
+  {
+   "ticker": "RMDUX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04957993
+  },
+  {
+   "ticker": "RMGXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0028
+  },
+  {
+   "ticker": "RMMGX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03223654
+  },
+  {
+   "ticker": "RMSIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.013977686
+  },
+  {
+   "ticker": "RMSPX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.05717
+  },
+  {
+   "ticker": "RMSVX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.013116918
+  },
+  {
+   "ticker": "RMTCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.03860686
+  },
+  {
+   "ticker": "RMUCX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0476
+  },
+  {
+   "ticker": "RMUNX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0558
+  },
+  {
+   "ticker": "RMUYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0587
+  },
+  {
+   "ticker": "RNRPRF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.3594
+  },
+  {
+   "ticker": "RNRPRG",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.2625
+  },
+  {
+   "ticker": "RPGXX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.00276703
+  },
+  {
+   "ticker": "RPHIX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0285
+  },
+  {
+   "ticker": "RPHYX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.0266
+  },
+  {
+   "ticker": "RPKIF",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.11
+  },
+  {
+   "ticker": "RSHRX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.059558549
+  },
+  {
+   "ticker": "RTCEX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.035446373
+  },
+  {
+   "ticker": "RTEHX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.04611054
+  },
+  {
+   "ticker": "RYABX",
+   "ex_dividend_date": "2025-11-28",
+   "cash_amount": 0.273377
   }
  ]
 }
