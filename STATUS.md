@@ -52,6 +52,8 @@ Continuation file. Read this first when resuming. Spec: `SPEC.md`. Rules: `CLAUD
 - If this still fails for several days, the next option to propose (needs Paolo's approval, verify terms first) is an external free cron (e.g. Cloudflare Workers cron trigger calling `workflow_dispatch` with a PAT stored as a Worker secret). Not implemented.
 
 ## Blockers / needs Paolo
+- **2026-12-29: renew the GitHub credential** (push fails, `Invalid username or token`). Two commits are waiting locally.
+- **Before 21 Feb 2027:** write lesson weeks 17+ (the hand-written packs run out then).
 - Empty public GitHub repo URL (no `gh` CLI installed; push via plain git after Paolo authenticates).
 - Enable Pages: repo Settings → Pages → Source: GitHub Actions.
 
@@ -1031,3 +1033,40 @@ Top decile less the rest: **-0.26%** over 17,578 overlapping observations. Obser
 - Fundamentals come from twelve quarters of data sets, so decisions early in the window see fewer filings than decisions late in it.
 - About 10 non-overlapping blocks exist. That cannot establish an edge, and no claim of one is made.
 <!-- backtest -->
+
+## 2026-12-29 — Red runs (EOG's Thanksgiving card) and lessons resumed with weeks 9–16
+
+**What happened.** Three runs on 29 Dec showed failed (stocks 08:51Z, edition 08:51Z and 12:12Z). In
+each, only `deploy / report` failed. Data **was** published (live edition 2026-12-29, prepared 12:13Z),
+because data runs publish even when tests fail (30 Nov fix). The failure was the notification.
+
+**Why.** EOG's card, published 05:05 on Thanksgiving, said "buy Wed Nov 26". The record entered at the
+next real open, Fri Nov 27. `cardFollow` only explained holiday shifts on the *sell* side, so EOG was
+classed `differs`, which the live-data invariant in `tests/picks.test.ts` forbids.
+
+**Fix (commit 2ad404f).** A card date is classed `moved` whenever every difference is *later* and an NYSE
+holiday (by rule, `scripts/lib/holidays.mjs`) lies in the gap. This covers buy days, sell days, or both,
+not one named case at a time. A date that moves without a closed day to explain it stays `differs`
+(ATEX's early entry, still tested). A 3×3×2 combination sweep tests every buy/sell/holiday pattern.
+The note on a moved card was rewritten to say which day was closed and what the real day is.
+
+**Lessons.** The eight packs ran out on 13 Dec; 14–27 Dec cycled weeks 1–2 as Review. Weeks 9–16 were
+written (reading a company; personal investing; how the internet works; probabilities; psychology of
+money; turning points II; cooking II; the Fed and rates), each 7 lessons plus a 20-question quiz.
+- `LESSON_RESUME` (`src/lib/lessons.ts`): from Mon 28 Dec the sequence jumps 6 weeks, so 28 Dec is
+  week 9 day 1. These are new lessons, so there is no "Catching up" label. `LessonReplay.packLimit`
+  caps the 9 Nov catch-up shift at 8 packs, so 14–27 Dec still show what they showed (archive honesty).
+- Today's card offers "Catch up: Monday's lesson" (or "N earlier lessons") when earlier days this week
+  are unread. The week view has a "Mark as read" button per day up to today.
+- In the last written week the card says new lessons stop after Sunday and Review weeks follow.
+- New lessons run through **Sun 21 Feb 2027**. Packs are hand-written: an AI API would break the zero-cost
+  rule, so more weeks need another writing session before then. Tests: `tests/lessons-resume.test.ts`,
+  e2e "on Tuesday 29 December…".
+
+**Also.** The water polo e2e tests assumed the committed feed read all 13 schools. Harvard's page has failed
+validation since 28 Dec ("page does not name men's water polo… lists no completed games"), so 3 tests
+broke locally. They now pin a fully-read feed. (Deploys run Vitest only, so this never reached a run.)
+Harvard's page itself still needs a look.
+
+**Blocked.** Pushing fails with `Invalid username or token`: the GitHub credential in the macOS keychain has
+expired. Paolo must renew it; commits 2ad404f and the lessons commit are local until then.

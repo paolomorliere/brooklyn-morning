@@ -150,6 +150,9 @@
 }
 .lesson-progress span.done { background: var(--sage); }
 .lesson-progress span.today { background: var(--terracotta); }
+/* On the dark lesson card, so the ghost button takes the card's light ink. */
+.lesson .lesson-catchup { margin-top: var(--s-4); width: 100%; color: var(--ivory); border-color: rgba(255, 255, 255, 0.3); }
+.lesson-lastweek { margin-top: var(--s-4); opacity: 0.85; }
 .lesson-body {
   margin-top: var(--s-5);
   font-size: var(--fs-16);

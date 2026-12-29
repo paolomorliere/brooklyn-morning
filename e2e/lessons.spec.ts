@@ -209,3 +209,24 @@ test('an archived Sunday links to that week’s quiz and its seven lessons', asy
   await expect(page).toHaveURL(/#\/quiz\/2026-09-28/);
   await expect(page.locator('.screen').getByText('1 / 20')).toBeVisible();
 });
+
+test('on Tuesday 29 December, Monday’s new lesson can be caught up from today’s card and marked read', async ({ page }) => {
+  await openMorning(page, '2026-12-29T15:00:00Z');
+  const card = page.locator('section.lesson').first();
+  await expect(card.locator('.eyebrow').first()).toContainText('Day 2 of 7');
+  await expect(card).not.toContainText('Review');
+
+  const catchUp = card.getByRole('button', { name: "Catch up: Monday's lesson" });
+  await expect(catchUp).toBeVisible();
+  await catchUp.click();
+  await expect(page).toHaveURL(/#\/week\/2026-12-28/);
+  await expect(page.locator('.screen')).toContainText('The income statement: from revenue to profit');
+
+  const mark = page.getByRole('button', { name: 'Mark as read' }).first();
+  await mark.click();
+  await expect(page.getByRole('button', { name: 'Read ✓' }).first()).toBeVisible();
+
+  await page.goto('/?fixtures=1&seed=none#/home');
+  await lessonsReady(page);
+  await expect(page.locator('section.lesson').first().getByRole('button', { name: /Catch up/ })).toHaveCount(0);
+});

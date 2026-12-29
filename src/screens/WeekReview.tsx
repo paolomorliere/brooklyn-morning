@@ -4,14 +4,15 @@ import { navigate, useRouteParam } from '@/ui/router';
 import { LessonBody } from '@/ui/LessonBody';
 import { lessonActions, lessonStore } from '@/state/lessons';
 import { formatDateLong } from '@/lib/format';
-import { dateFromYMD, shiftYMD } from '@/lib/lessons';
+import { dateFromYMD, nyDate, shiftYMD } from '@/lib/lessons';
 
 /**
  * One Mon–Sun week's seven lessons, in order, reachable as `#/week/<Monday>`.
  *
- * This is the "review before you answer" path from the quiz, and the way an archived Sunday
- * edition offers the rest of its week. Reading here never touches today's lesson or the read
- * markers — it renders stored pack content and nothing else.
+ * This is the "review before you answer" path from the quiz, the way an archived Sunday edition
+ * offers the rest of its week, and (since 2026-12-29) where "Catch up" on today's card leads. Reading
+ * here never changes today's lesson or marks anything read by itself; a day that has already come can
+ * be marked read with its own button.
  */
 export function WeekReview() {
   const param = useRouteParam();
@@ -29,6 +30,8 @@ export function WeekReview() {
   );
   const pack = ls.packs.find((p) => p.week === days[0]?.packWeek);
   const result = ls.progress?.quizResults?.find((r) => r.weekStart === weekStart);
+  const readIds = ls.progress?.readLessonIds ?? [];
+  const todayYMD = nyDate(new Date());
 
   return (
     <main class="screen">
@@ -65,6 +68,17 @@ export function WeekReview() {
                 <h2>{d.lesson.title}</h2>
                 <div class="lesson-theme">{d.lesson.readMinutes} min</div>
                 <LessonBody lesson={d.lesson} />
+                {/* Catching up: a day that has come (never a future one) can be marked read here, by hand. */}
+                {shiftYMD(weekStart, i) <= todayYMD && (
+                  <button
+                    class="btn btn--ghost"
+                    style="margin-top:14px"
+                    disabled={readIds.includes(d.lesson.id)}
+                    onClick={() => void lessonActions.markRead(d.lesson!.id)}
+                  >
+                    {readIds.includes(d.lesson.id) ? 'Read ✓' : 'Mark as read'}
+                  </button>
+                )}
               </section>
             ) : (
               <section class="lesson lesson--quiet" key={i} style="margin-top:12px">

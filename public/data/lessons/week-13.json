@@ -1,0 +1,350 @@
+{
+ "schemaVersion": 1,
+ "week": 13,
+ "theme": "The psychology of money decisions",
+ "lessons": [
+  {
+   "id": "week-13-d1",
+   "week": 13,
+   "day": 1,
+   "theme": "The psychology of money decisions",
+   "title": "Loss aversion: why losing hurts twice as much",
+   "explanation": [
+    "Psychologists Daniel Kahneman and Amos Tversky showed that people do not weigh gains and losses equally. Losing $100 feels considerably worse than winning $100 feels good; in their experiments, losses weighed roughly twice as much. Most people refuse a coin flip that wins $120 or loses $100, even though it is a good bet.",
+    "In investing, loss aversion shows up as holding losing stocks too long, hoping to \"get back to even\", while selling winners too early to lock in the pleasant feeling of a gain. Researchers call this the disposition effect, and it tends to cost investors money: the losers they keep often keep losing.",
+    "It also explains why people check their portfolio and feel worse than the numbers justify. Looking daily means seeing many small losses, each painful; looking yearly smooths them into one, usually positive, number. Checking less often is a legitimate way to make better decisions, not just to feel better."
+   ],
+   "example": [
+    "You bought a stock at $50; it is now $35. You would never buy it today at $35 based on what you know, yet you hold it because selling would \"make the loss real\". The loss is already real. The only question that matters is whether this is the best place for the money now."
+   ],
+   "exercise": {
+    "prompt": "Would you accept a coin flip: heads you win $150, tails you lose $100? What does the expected value say, and why do many people still refuse?",
+    "answer": "The expected value is +$25, so it is a good bet. Many refuse because losses feel about twice as strong as equal gains, so the $100 loss looms larger than the $150 win."
+   },
+   "readMinutes": 2
+  },
+  {
+   "id": "week-13-d2",
+   "week": 13,
+   "day": 2,
+   "theme": "The psychology of money decisions",
+   "title": "Anchoring: the first number wins",
+   "explanation": [
+    "An anchor is a number that sticks and pulls later judgements towards it, even when it is irrelevant. In a famous 1974 experiment by Tversky and Kahneman, people watched a wheel of fortune land on 10 or on 65, then estimated the percentage of African countries in the United Nations. Those who saw 65 gave much higher estimates than those who saw 10.",
+    "Anchors are everywhere in money decisions. A \"was $200, now $120\" tag makes $120 feel cheap. The first offer in a salary or price negotiation frames everything after it. Investors anchor on the price they paid for a stock or on its all-time high, neither of which says anything about what it is worth today.",
+    "Defences: before you see a number, form your own estimate; ask \"if I had never seen that figure, what would I think?\"; and in negotiations, consider making the first offer yourself, with a reasoned justification, so the anchor is yours."
+   ],
+   "example": [
+    "A house is listed at $1.2 million. Buyers who visit argue about whether $1.1 million or $1.15 million is fair. Hardly anyone asks whether the house is worth $900,000, because the list price has already set the range of the conversation."
+   ],
+   "exercise": {
+    "prompt": "A stock fell from an all-time high of $120 to $60, and a friend says it is \"cheap at half price\". What is wrong with the reasoning?",
+    "answer": "It anchors on the old high. The $120 says nothing about current value; the business may have changed. Cheap or not depends on its prospects at $60."
+   },
+   "readMinutes": 2
+  },
+  {
+   "id": "week-13-d3",
+   "week": 13,
+   "day": 3,
+   "theme": "The psychology of money decisions",
+   "title": "Sunk costs: money already spent should not steer you",
+   "explanation": [
+    "A sunk cost is money, time or effort that is already spent and cannot be recovered. Rationally, it should not affect what you do next, because it is gone whichever way you choose. Only future costs and benefits differ between your options.",
+    "In practice, people find it very hard to walk away from what they have invested: finishing a bad film because they paid for the ticket, pouring money into repairing a car that should be replaced, continuing a project because so much has already gone into it. The British-French Concorde airliner, kept going for years despite clear losses, gave the bias a nickname: the Concorde fallacy.",
+    "The test is to imagine starting fresh: \"If I had not already spent anything, would I choose this now, at the remaining cost?\" If the answer is no, the money already spent is not a reason to continue. Organisations struggle with this even more than individuals, because stopping means someone admitting a mistake."
+   ],
+   "example": [
+    "A department has spent $400,000 on a custom reporting system that still does not work. Finishing it would cost another $200,000; buying a working off-the-shelf tool would cost $80,000. The $400,000 is gone either way. Comparing only what is left, $200,000 against $80,000, makes the choice obvious, even if it is painful."
+   ],
+   "exercise": {
+    "prompt": "You paid $80 for a concert ticket. On the night you feel ill and would rather stay home. Should the $80 influence your decision?",
+    "answer": "No. The $80 is spent whether you go or not. The only question is whether going tonight would be better than staying home."
+   },
+   "readMinutes": 2
+  },
+  {
+   "id": "week-13-d4",
+   "week": 13,
+   "day": 4,
+   "theme": "The psychology of money decisions",
+   "title": "Confirmation bias: seeing what we already believe",
+   "explanation": [
+    "Confirmation bias is the tendency to look for, notice and remember information that supports what we already think, and to dismiss what contradicts it. It is not stupidity; it is how attention works. Once you hold a view, evidence for it feels obviously relevant and evidence against it feels like noise.",
+    "Investors who own a stock read the bullish articles and skim past the warnings. Managers who championed a programme see its successes and explain away its failures. Search engines and social feeds make it worse, because they learn what you click and show you more of it.",
+    "The best defence is to deliberately seek the opposite case. Before a decision, write down what evidence would change your mind, then go looking for it. This app's stock card includes a counterargument and the facts that would prove the pick wrong for exactly this reason: the case against should be as easy to see as the case for."
+   ],
+   "example": [
+    "Convinced that a new tutoring programme works, an administrator shares the three students whose grades rose sharply. The forty whose grades did not change, and the comparison with students who never attended, never come up. Each story is true; the picture is not."
+   ],
+   "exercise": {
+    "prompt": "Name one practical step that counters confirmation bias before an important decision.",
+    "answer": "Write down in advance what evidence would change your mind and actively look for it, or ask someone to argue the opposite case."
+   },
+   "readMinutes": 2
+  },
+  {
+   "id": "week-13-d5",
+   "week": 13,
+   "day": 5,
+   "theme": "The psychology of money decisions",
+   "title": "Availability and recency: vivid beats frequent",
+   "explanation": [
+    "We judge how likely something is by how easily examples come to mind. That shortcut, the availability heuristic, works reasonably well until something vivid, recent or heavily covered distorts it. Plane crashes, shark attacks and dramatic crimes feel more common than they are because they are memorable and widely reported.",
+    "Recency bias is its close cousin: giving too much weight to what just happened. After a strong year, investors expect more of the same and pile in; after a crash, they expect further falls and stay out, often just before a recovery. Markets themselves are not immune, which is part of why booms and busts overshoot.",
+    "The defence is to ask for the base rate: how often does this happen, over a long period, across many cases? A chart covering 50 years instead of 5, or a statistic instead of a story, usually restores proportion."
+   ],
+   "example": [
+    "After weeks of news coverage of a single plane accident, some travellers choose to drive a long distance instead of flying. Per mile travelled, driving is far more dangerous than commercial flying, so the vivid story led them to the riskier option."
+   ],
+   "exercise": {
+    "prompt": "After two years of strong stock market returns, a friend wants to put all their savings in because \"it only goes up\". Which bias is this, and what question would help?",
+    "answer": "Recency bias. Ask what has happened over long periods, including the years when markets fell 20–50%, and whether they could hold through such a fall."
+   },
+   "readMinutes": 2
+  },
+  {
+   "id": "week-13-d6",
+   "week": 13,
+   "day": 6,
+   "theme": "The psychology of money decisions",
+   "title": "Overconfidence and hindsight: \"I knew it all along\"",
+   "explanation": [
+    "Most people rate themselves above average at driving, judging character and, of course, picking investments. Overconfidence leads to trading too often, concentrating money in a few ideas, and underestimating how long projects will take. Studies of individual brokerage accounts have found that the most active traders tend to earn the lowest returns, largely because of costs and poor timing.",
+    "Hindsight bias makes it worse. After an event, it feels as if we saw it coming: the crash was \"obvious\", the election result \"predictable\". Because our memory quietly rewrites what we believed before, we learn the wrong lesson, that the world is more predictable than it is, and become more confident next time.",
+    "A simple fix is to write predictions down before the outcome is known, with a probability, and check them later. It is humbling, and that is the point. Keeping a decision journal (\"what I decided, why, what I expected\") separates good decisions with bad luck from bad decisions with good luck."
+   ],
+   "example": [
+    "In early 2020, hardly anyone forecast that a virus would close the world's economies within weeks. By mid-2020, many commentators described the market crash as something they had seen coming. Their earlier written forecasts usually told a different story."
+   ],
+   "exercise": {
+    "prompt": "Why can a good decision lead to a bad outcome, and why does that matter for learning?",
+    "answer": "Because outcomes involve luck. Judging decisions only by outcomes teaches the wrong lessons; a decision should be judged on what was known and reasoned at the time."
+   },
+   "readMinutes": 2
+  },
+  {
+   "id": "week-13-d7",
+   "week": 13,
+   "day": 7,
+   "theme": "The psychology of money decisions",
+   "title": "Framing, defaults and nudges",
+   "explanation": [
+    "The same choice described differently gets different answers. Told that a surgery has a 90% survival rate, people are far more willing than when told it has a 10% mortality rate, though the facts are identical. \"95% fat-free\" sells better than \"5% fat\". This is framing, and it works on experts as well as everyone else.",
+    "Defaults are the most powerful frame: whatever happens if you do nothing. When companies switched to enrolling new employees in their 401(k) automatically, with the option to leave, participation jumped. One well-known study by Brigitte Madrian and Dennis Shea found it rose from 37% to 86% of new hires. Countries where organ donation is the default have far higher consent rates than those where you must opt in.",
+    "Richard Thaler and Cass Sunstein called this kind of design a \"nudge\": shaping choices without removing any. You can nudge yourself: automate savings so the default is to save, delete shopping apps so the default is not to buy, put the fruit in front of the biscuits. Designing the default is often easier than relying on willpower."
+   ],
+   "example": [
+    "Two companies offer the same retirement plan. One asks new employees to fill in a form to join; the other enrols everyone automatically and lets them leave with a form. Years later the second company's staff have far more saved, though nobody was forced and the plan is identical."
+   ],
+   "exercise": {
+    "prompt": "Name one default you could change in your own life to make a good habit automatic.",
+    "answer": "Any reasonable answer, for example: an automatic transfer to savings on payday, automatic 401(k) contribution increases, or keeping a water bottle on your desk instead of buying drinks."
+   },
+   "readMinutes": 2
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Kahneman and Tversky's experiments, losses weighed roughly…",
+   "choices": [
+    "Twice as much as equal gains",
+    "Half as much as equal gains",
+    "The same as equal gains",
+    "Ten times as much"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "The disposition effect is…",
+   "choices": [
+    "Holding losers too long and selling winners too early",
+    "Selling losers fast and holding winners",
+    "Checking prices daily",
+    "Buying only index funds"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why can checking your portfolio less often lead to better decisions?",
+   "choices": [
+    "It does not",
+    "Brokers charge less",
+    "You see fewer small, painful losses and react less",
+    "Prices change less"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "An anchor is…",
+   "choices": [
+    "A safe investment",
+    "A number that pulls later judgements towards it, even when irrelevant",
+    "A stop-loss order",
+    "A long-term goal"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "In the 1974 wheel-of-fortune experiment, people who saw 65 estimated…",
+   "choices": [
+    "Lower numbers than those who saw 10",
+    "The same numbers",
+    "Nothing",
+    "Higher numbers than those who saw 10"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "A stock fell from $120 to $60 and a friend calls it \"cheap at half price\". The flaw is…",
+   "choices": [
+    "The price is too low",
+    "Anchoring on the old high, which says nothing about current value",
+    "Nothing, it is cheap",
+    "It should be called expensive"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "A sunk cost is…",
+   "choices": [
+    "A cost you can recover",
+    "A tax",
+    "A future expense",
+    "Money or effort already spent that cannot be recovered"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Rationally, sunk costs should…",
+   "choices": [
+    "Be ignored only by companies",
+    "Be doubled",
+    "Not affect your next decision, since they are gone either way",
+    "Decide what you do next"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "$400,000 spent; finishing costs $200,000 more; a working alternative costs $80,000. The rational comparison is…",
+   "choices": [
+    "There is no comparison",
+    "$200,000 vs $80,000",
+    "$600,000 vs $80,000",
+    "$400,000 vs $80,000"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Confirmation bias is…",
+   "choices": [
+    "Checking facts twice",
+    "A type of audit",
+    "Confirming appointments",
+    "Seeking and remembering information that supports what we already believe"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "A practical defence against confirmation bias is to…",
+   "choices": [
+    "Read only trusted sources",
+    "Decide faster",
+    "Write down in advance what would change your mind and look for it",
+    "Avoid all news"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Why does this app's stock card include a counterargument?",
+   "choices": [
+    "For legal reasons only",
+    "To fill space",
+    "To confuse readers",
+    "So the case against is as easy to see as the case for"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "The availability heuristic means judging likelihood by…",
+   "choices": [
+    "How easily examples come to mind",
+    "Random guesses",
+    "Asking experts",
+    "Official statistics"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "After a vivid plane accident, someone drives a long distance instead of flying. Per mile, they chose…",
+   "choices": [
+    "The safer option",
+    "It cannot be compared",
+    "The more dangerous option",
+    "An equally safe option"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Wanting to invest everything after two strong years because \"it only goes up\" is…",
+   "choices": [
+    "Anchoring",
+    "Framing",
+    "Loss aversion",
+    "Recency bias"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Studies of individual brokerage accounts found that the most active traders tended to…",
+   "choices": [
+    "Earn the highest returns",
+    "Earn the lowest returns, largely through costs and timing",
+    "Match the market",
+    "Never lose money"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hindsight bias is…",
+   "choices": [
+    "Looking at old charts",
+    "Planning ahead",
+    "Avoiding risk",
+    "Feeling after the fact that an event was predictable all along"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "A decision journal helps by…",
+   "choices": [
+    "Reducing taxes",
+    "Separating good decisions with bad luck from bad decisions with good luck",
+    "Replacing a financial adviser",
+    "Predicting the market"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "In Madrian and Shea's study, automatic 401(k) enrolment raised new-hire participation from 37% to…",
+   "choices": [
+    "100%",
+    "40%",
+    "86%",
+    "50%"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "A \"nudge\" is…",
+   "choices": [
+    "A sales tactic that hides prices",
+    "A fine",
+    "A legal requirement",
+    "Designing choices so a good option is easier, without removing any option"
+   ],
+   "answer": 3
+  }
+ ],
+ "version": "1e71905a0386"
+}

@@ -64,6 +64,18 @@ export interface LessonReplay {
   offsetDays: number;
   /** Why it exists, in the code rather than only in a commit message. */
   why?: string;
+  /**
+   * False when the shift resumes the sequence with material never shown before (a pause), rather than
+   * replaying lessons that already had their own dates. Only a catch-up gets the "Catching up: this is
+   * the lesson from …" line; on new material that line would name a date the lesson never had.
+   */
+  catchUp?: boolean;
+  /**
+   * How many packs existed while this shift was the one in force. Dates under it only ever see that
+   * many, so publishing new weeks later cannot rewrite what those dates showed (the Review weeks of
+   * 14–27 December 2026 stay Review weeks of packs 1 and 2, not weeks 9 and 10).
+   */
+  packLimit?: number;
 }
 
 /**
@@ -82,11 +94,39 @@ export const LESSON_REPLAY: LessonReplay | null = {
   from: '2026-11-09',
   offsetDays: 28,
   why: 'Four weeks of lessons were missed; working through the existing material in its original order.',
+  packLimit: 8,
 };
 
-/** The start date the lesson lookup should use for `ymd`: shifted only once the replay has begun. */
-export function effectiveStartMonday(startMonday: string, ymd: string, replay: LessonReplay | null = LESSON_REPLAY): string {
-  return replay && ymd >= replay.from ? shiftYMD(startMonday, replay.offsetDays) : startMonday;
+/**
+ * The packs ran out on 13 December 2026: weeks 1–8 had all been shown, so 14–27 December cycled back
+ * through weeks 1 and 2 as "Review". New packs (weeks 9–16) were written on 29 December, and Paolo
+ * asked for them to start on Monday 28 December, so that he could catch up on the Monday he had already
+ * passed. From 28 December the sequence is shifted a further two weeks, to 42 days, so that 28 December
+ * is week 9, day 1. Every date before it keeps exactly what it showed, Review weeks included.
+ */
+export const LESSON_RESUME: LessonReplay = {
+  from: '2026-12-28',
+  offsetDays: 42,
+  catchUp: false,
+  why: 'Packs ran out on 13 Dec; 14–27 Dec were Review weeks. New weeks 9–16 resume the sequence on 28 Dec.',
+};
+
+/** Every shift, oldest first. The latest one whose `from` has passed applies. */
+export const LESSON_SHIFTS: LessonReplay[] = LESSON_REPLAY ? [LESSON_REPLAY, LESSON_RESUME] : [LESSON_RESUME];
+
+type Shifts = LessonReplay | LessonReplay[] | null;
+/** The shift in force on `ymd`, if any. */
+export function shiftFor(ymd: string, replay: Shifts = LESSON_SHIFTS): LessonReplay | null {
+  const list = replay == null ? [] : Array.isArray(replay) ? replay : [replay];
+  let found: LessonReplay | null = null;
+  for (const r of list) if (ymd >= r.from && (!found || r.from >= found.from)) found = r;
+  return found;
+}
+
+/** The start date the lesson lookup should use for `ymd`: shifted only once a shift has begun. */
+export function effectiveStartMonday(startMonday: string, ymd: string, replay: Shifts = LESSON_SHIFTS): string {
+  const r = shiftFor(ymd, replay);
+  return r ? shiftYMD(startMonday, r.offsetDays) : startMonday;
 }
 
 /**
@@ -147,6 +187,8 @@ export interface TodayLesson {
    * a week number that goes backwards with no explanation is the kind of thing that looks like a bug.
    */
   replayOf?: string;
+  /** True in the last week that has a pack of its own; after it the sequence would cycle as Review. */
+  lastNewWeek?: boolean;
 }
 
 /**
@@ -157,7 +199,7 @@ export function lessonForDate(
   startMonday: string,
   packs: LessonPack[],
   date: Date | string,
-  replay: LessonReplay | null = LESSON_REPLAY,
+  replay: Shifts = LESSON_SHIFTS,
 ): TodayLesson {
   const ymd = typeof date === 'string' ? date : nyDate(date);
   // The replay moves the *start* of the sequence forward, not the date being asked about. Shifting the
@@ -165,8 +207,9 @@ export function lessonForDate(
   // filed under: a replayed Sunday would then overwrite the original attempt it is replaying. Moving
   // the start keeps `weekStart` on the real calendar, so the two attempts are separate records and the
   // October one survives.
+  const shift = shiftFor(ymd, replay);
   const start = effectiveStartMonday(startMonday, ymd, replay);
-  const replayOf = start === startMonday ? undefined : shiftYMD(ymd, -(replay as LessonReplay).offsetDays);
+  const replayOf = shift && shift.catchUp !== false ? shiftYMD(ymd, -shift.offsetDays) : undefined;
   const rawDays = daysBetween(start, date);
   if (rawDays < 0) {
     return { lesson: null, weekNumber: 0, dayIndex: rawDays + 7, isReview: false, packWeek: null, startsOn: start, weekStart: start, packVersion: null, replayOf };
@@ -174,11 +217,13 @@ export function lessonForDate(
   const weekIdx = Math.floor(rawDays / 7);
   const dayIndex = rawDays % 7;
   const weekStart = shiftYMD(start, weekIdx * 7);
-  const sorted = [...packs].sort((a, b) => a.week - b.week);
+  const sorted = [...packs].sort((a, b) => a.week - b.week).slice(0, shift?.packLimit ?? Infinity);
   if (sorted.length === 0) {
     return { lesson: null, weekNumber: weekIdx + 1, dayIndex, isReview: false, packWeek: null, weekStart, packVersion: null, replayOf };
   }
   const isReview = weekIdx >= sorted.length;
+  // The final week of new material: the card says so, so running out is never a surprise again.
+  const lastNewWeek = weekIdx === sorted.length - 1;
   const pack = sorted[weekIdx % sorted.length];
   const lesson = pack.lessons.find((l) => l.day === dayIndex + 1) ?? null;
   const quiz = dayIndex === 6 ? pack.quiz ?? null : null;
@@ -193,6 +238,7 @@ export function lessonForDate(
     quiz,
     quizMissing: dayIndex === 6 && !quiz?.length,
     replayOf,
+    lastNewWeek,
   };
 }
 

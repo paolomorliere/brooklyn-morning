@@ -190,6 +190,7 @@ export function Home() {
             dayIndex={today.dayIndex}
             isReview={today.isReview}
             replayOf={today.replayOf}
+            lastNewWeek={today.lastNewWeek}
             weekNumber={today.weekNumber}
             readIds={ls.progress?.readLessonIds ?? []}
             saved={savedLessonTitles.has(today.lesson.title)}
@@ -383,11 +384,17 @@ interface LessonProps {
   staleWeek: boolean;
   /** A replay is in force: the date this lesson originally belonged to. */
   replayOf?: string;
+  lastNewWeek?: boolean;
 }
 
-function LessonCard({ lesson, dayIndex, isReview, weekNumber, weekStart, readIds, saved, onMarkRead, onSave, quiz, quizMissing, staleWeek, replayOf }: LessonProps) {
+const DAY_NAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+
+function LessonCard({ lesson, dayIndex, isReview, weekNumber, weekStart, readIds, saved, onMarkRead, onSave, quiz, quizMissing, staleWeek, replayOf, lastNewWeek }: LessonProps) {
   const isRead = readIds.includes(lesson.id);
   const weekIds = Array.from({ length: 7 }, (_, i) => lesson.id.replace(/-d\d$/, `-d${i + 1}`));
+  // Earlier days of this week not marked read: offered as one tap to the week, where they can be read
+  // and marked. Added 2026-12-29, when new lessons began on a Monday Paolo had already passed.
+  const missed = isReview ? [] : weekIds.slice(0, dayIndex).map((id, i) => ({ id, day: i })).filter((d) => !readIds.includes(d.id));
   return (
     <section class="lesson" aria-labelledby="lesson-title">
       <div class="eyebrow">{isReview ? 'Review week' : "Today's lesson"} · Day {lesson.day} of 7</div>
@@ -406,7 +413,17 @@ function LessonCard({ lesson, dayIndex, isReview, weekNumber, weekStart, readIds
       <div class="lesson-progress" aria-label={`Day ${dayIndex + 1} of 7`}>
         {weekIds.map((id, i) => <span key={id} class={i === dayIndex ? 'today' : readIds.includes(id) ? 'done' : ''} />)}
       </div>
+      {missed.length > 0 && (
+        <button class="btn btn--ghost lesson-catchup" onClick={() => navigate('week', weekStart)}>
+          {missed.length === 1 ? `Catch up: ${DAY_NAMES[missed[0].day]}'s lesson` : `Catch up: ${missed.length} earlier lessons this week`}
+        </button>
+      )}
       <LessonBody lesson={lesson} />
+      {lastNewWeek && !isReview && (
+        <p class="lesson-theme lesson-lastweek">
+          This is the last week of new lessons written so far. After Sunday the card goes back to earlier weeks, marked Review, until more are written.
+        </p>
+      )}
       <div class="lesson-footer">
         <button class="btn" onClick={onMarkRead} disabled={isRead} style={isRead ? 'opacity:.7' : ''}>{isRead ? 'Read ✓' : 'Mark as read'}</button>
         <button class="btn btn--ghost" onClick={onSave} aria-pressed={saved}>

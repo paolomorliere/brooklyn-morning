@@ -5,6 +5,16 @@ const open = async (page: Page) => {
   await expect(page.locator(RESULT_ROW).first()).toBeVisible({ timeout: 15_000 });
 };
 
+/**
+ * The committed feed is real data, so on any given day a school may be unreadable (Harvard's page failed
+ * validation from 28 December 2026). Tests about how coverage is reported start from a feed where all
+ * thirteen were read, so they test the screen, not that morning's data.
+ */
+type Feed = { sources: { ok: boolean; error?: string | null }[]; [k: string]: unknown };
+const allRead = (feed: Feed): Feed => ({ ...feed, sources: feed.sources.map((s) => ({ ...s, ok: true, error: null })) });
+const serveAllRead = (page: Page) =>
+  page.route('**/data/waterpolo.json*', async (route) => route.fulfill({ json: allRead(await (await route.fetch()).json()) }));
+
 
 /**
  * Final games that involve one of the thirteen schools this screen follows.
@@ -50,7 +60,7 @@ async function mockRuns(page: Page, run: () => { status: string; conclusion: str
 async function serveRebuiltFeed(page: Page) {
   await page.route('**/data/waterpolo.json*', async (route) => {
     const res = await route.fetch();
-    const feed = await res.json();
+    const feed = allRead(await res.json());
     feed.builtAt = new Date().toISOString();
     await route.fulfill({ json: feed });
   });
@@ -162,7 +172,7 @@ test('a day with no results says so instead of looking broken', async ({ page })
 
 test('partial coverage is stated, not hidden', async ({ page }) => {
   await page.route('**/data/waterpolo.json*', async (route) => {
-    const feed = await (await route.fetch()).json();
+    const feed = allRead(await (await route.fetch()).json()) as Feed & { sources: Record<string, unknown>[] };
     feed.sources[0] = { ...feed.sources[0], ok: false, error: 'HTTP 503', display: 'Air Force' };
     feed.sources[1] = { ...feed.sources[1], ok: false, error: 'timeout', display: 'Brown' };
     await route.fulfill({ json: feed });
@@ -250,6 +260,7 @@ test('long team names wrap in full and scores stay aligned', async ({ page }) =>
 });
 
 test('the feed keeps working offline from the saved copy', async ({ page, context }) => {
+  await serveAllRead(page);
   await open(page);
   const before = await page.locator(RESULT_ROW).count();
   await context.setOffline(true);

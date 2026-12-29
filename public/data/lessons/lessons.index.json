@@ -56,6 +56,62 @@
    "file": "week-08.json",
    "version": "f6b3206de3e2",
    "quizQuestions": 20
+  },
+  {
+   "week": 9,
+   "theme": "The stock market, level three: reading a company",
+   "file": "week-09.json",
+   "version": "34ff0b64a114",
+   "quizQuestions": 20
+  },
+  {
+   "week": 10,
+   "theme": "Personal investing foundations",
+   "file": "week-10.json",
+   "version": "85aa851467e0",
+   "quizQuestions": 20
+  },
+  {
+   "week": 11,
+   "theme": "How the internet actually works (no code)",
+   "file": "week-11.json",
+   "version": "1d6067a5e4d2",
+   "quizQuestions": 20
+  },
+  {
+   "week": 12,
+   "theme": "Thinking in probabilities",
+   "file": "week-12.json",
+   "version": "778d34913ec0",
+   "quizQuestions": 20
+  },
+  {
+   "week": 13,
+   "theme": "The psychology of money decisions",
+   "file": "week-13.json",
+   "version": "1e71905a0386",
+   "quizQuestions": 20
+  },
+  {
+   "week": 14,
+   "theme": "Turning points in history, part two",
+   "file": "week-14.json",
+   "version": "fea2a5e56adb",
+   "quizQuestions": 20
+  },
+  {
+   "week": 15,
+   "theme": "Cooking, one level up",
+   "file": "week-15.json",
+   "version": "341b916420b4",
+   "quizQuestions": 20
+  },
+  {
+   "week": 16,
+   "theme": "The Fed, rates and the market",
+   "file": "week-16.json",
+   "version": "8010ee56e684",
+   "quizQuestions": 20
   }
  ]
 }

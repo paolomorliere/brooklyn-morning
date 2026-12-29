@@ -43,8 +43,9 @@ describe('lesson progression', () => {
     expect(lessonForDate('2026-09-14', [], ny(2026, 9, 14)).lesson).toBeNull();
     expect(daysBetween('2026-10-26', ny(2026, 11, 2))).toBe(7); // crosses US DST end on Nov 1
   });
-  it('ships 56 valid lessons across 8 weeks', () => {
-    expect(index.weeks).toHaveLength(8);
+  it('ships valid, consecutive weeks of seven lessons (16 weeks since 2026-12-29)', () => {
+    expect(index.weeks.length).toBeGreaterThanOrEqual(16);
+    expect(index.weeks.map((w) => w.week)).toEqual(index.weeks.map((_, i) => i + 1));
     const ids = new Set<string>();
     for (const w of index.weeks) {
       const pack = JSON.parse(readFileSync(`public/data/lessons/${w.file}`, 'utf8')) as LessonPack;
@@ -55,7 +56,7 @@ describe('lesson progression', () => {
         expect(l.explanation.join(' ').length).toBeGreaterThan(400);
       }
     }
-    expect(ids.size).toBe(56);
+    expect(ids.size).toBe(index.weeks.length * 7);
   });
   it('rejects malformed packs', () => {
     expect(validatePack({ ...w1, lessons: w1.lessons.slice(0, 6) })[0]).toMatch(/expected 7/);

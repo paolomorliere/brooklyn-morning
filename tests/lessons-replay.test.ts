@@ -97,7 +97,8 @@ describe('the four-week lesson replay', () => {
 
   it('never catches up, and never resets at the start of a month', () => {
     // A month later the gap is still exactly 28 days, across the 1 December boundary.
-    for (const ymd of ['2026-11-30', '2026-12-01', '2026-12-07', '2027-01-04']) {
+    // Until the new packs resumed the sequence on 28 December (see lessons-resume.test.ts).
+    for (const ymd of ['2026-11-30', '2026-12-01', '2026-12-07', '2026-12-27']) {
       expect(on(ymd).replayOf).toBe(shiftYMD(ymd, -28));
     }
   });
