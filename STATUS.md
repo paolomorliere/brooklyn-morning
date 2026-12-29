@@ -52,7 +52,6 @@ Continuation file. Read this first when resuming. Spec: `SPEC.md`. Rules: `CLAUD
 - If this still fails for several days, the next option to propose (needs Paolo's approval, verify terms first) is an external free cron (e.g. Cloudflare Workers cron trigger calling `workflow_dispatch` with a PAT stored as a Worker secret). Not implemented.
 
 ## Blockers / needs Paolo
-- **2026-12-29: renew the GitHub credential** (push fails, `Invalid username or token`). Two commits are waiting locally.
 - **Before 21 Feb 2027:** write lesson weeks 17+ (the hand-written packs run out then).
 - Empty public GitHub repo URL (no `gh` CLI installed; push via plain git after Paolo authenticates).
 - Enable Pages: repo Settings → Pages → Source: GitHub Actions.
@@ -1068,5 +1067,11 @@ validation since 28 Dec ("page does not name men's water polo… lists no comple
 broke locally. They now pin a fully-read feed. (Deploys run Vitest only, so this never reached a run.)
 Harvard's page itself still needs a look.
 
-**Blocked.** Pushing fails with `Invalid username or token`: the GitHub credential in the macOS keychain has
-expired. Paolo must renew it; commits 2ad404f and the lessons commit are local until then.
+**Push access.** The old keychain credential had expired (`Invalid username or token`). Paolo asked me to do it
+for him, so I downloaded the official GitHub CLI (v2.108.0, checksum verified) into the session scratchpad and
+he approved a device sign-in on github.com. The token sits in the macOS keychain under the CLI. Git was
+**not** reconfigured: pushes use `git -c credential.helper='!<gh> auth git-credential' push`. If the scratchpad
+is gone, re-download gh (no new sign-in is needed while the keychain token is valid). Push deploy
+52631810070 passed. All 60 `E2E_DEPLOYED=1` checks pass (run with `--workers=1`; parallel runs against Pages
+time out). The live card on iPhone and iPad shows week 9 day 2 with "Catch up: Monday's lesson".
+`e2e/deployed.spec.ts` now spells out the 28 Dec resume (start = epoch + 42 days, no catch-up label).

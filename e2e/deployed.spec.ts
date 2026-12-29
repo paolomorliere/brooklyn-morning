@@ -88,20 +88,23 @@ test('a device opening the app for the first time sees today\'s lesson, the same
     const packs = await Promise.all(
       idx.weeks.map((w: { file: string }) => fetch(`${site}data/lessons/${w.file}`, { cache: 'no-store' }).then((r) => r.json())),
     );
-    // The published anchor, the fixed 28-day replay, and New York dates. Kept deliberately explicit:
-    // if the app's own arithmetic drifts, this should disagree with it rather than drift along.
+    // The published anchor, the fixed 28-day replay (9 Nov, labelled catch-up, first 8 packs only), the
+    // resume on 28 Dec (6 more weeks, new packs, no label), and New York dates. Kept deliberately
+    // explicit: if the app's own arithmetic drifts, this should disagree with it rather than drift along.
     const EPOCH = '2026-09-21';
     const ny = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
     const dayMs = 86_400_000;
     const shift = (d: string, n: number) => new Date(Date.parse(`${d}T12:00:00Z`) + n * dayMs).toISOString().slice(0, 10);
-    const start = ny >= '2026-11-09' ? shift(EPOCH, 28) : EPOCH;
+    const resumed = ny >= '2026-12-28';
+    const replaying = !resumed && ny >= '2026-11-09';
+    const start = resumed ? shift(EPOCH, 42) : replaying ? shift(EPOCH, 28) : EPOCH;
     const days = Math.round((Date.parse(`${ny}T12:00:00Z`) - Date.parse(`${start}T12:00:00Z`)) / dayMs);
     const weekIdx = Math.floor(days / 7);
     const dayIdx = days % 7;
-    const sorted = [...packs].sort((a, b) => a.week - b.week);
+    const sorted = [...packs].sort((a, b) => a.week - b.week).slice(0, replaying ? 8 : undefined);
     const pack = sorted[weekIdx % sorted.length];
     const lesson = pack.lessons.find((l: { day: number }) => l.day === dayIdx + 1);
-    return { ny, title: lesson.title, theme: pack.theme, week: weekIdx + 1, day: dayIdx + 1, replayOf: ny >= '2026-11-09' ? shift(ny, -28) : null };
+    return { ny, title: lesson.title, theme: pack.theme, week: weekIdx + 1, day: dayIdx + 1, replayOf: replaying ? shift(ny, -28) : null };
   }, SITE);
 
   // A brand-new profile: no IndexedDB, no localStorage, nothing seeded.
@@ -115,6 +118,7 @@ test('a device opening the app for the first time sees today\'s lesson, the same
   // The body is the original lesson, not a summary of it.
   await expect(card).toContainText('Explanation');
   if (expected.replayOf) await expect(card).toContainText('Catching up: this is the lesson from');
+  else await expect(card).not.toContainText('Catching up: this is the lesson from');
 
   // The anchor it settled on is the shared one, not this device's install week.
   const stored = await page.evaluate(
