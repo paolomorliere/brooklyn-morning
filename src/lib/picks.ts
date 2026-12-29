@@ -1,3 +1,4 @@
+import { closedWeekdaysBetween } from '../../scripts/lib/holidays.mjs';
 import type { StockRecap, StockRecapRow } from '@/types';
 
 /**
@@ -98,7 +99,7 @@ export const STAKE = 1000;
 export type CardFollow =
   | { kind: 'exact' }
   | { kind: 'late'; publishedAt: string }
-  | { kind: 'moved'; soldOn: string }
+  | { kind: 'moved'; boughtOn?: string; soldOn?: string }
   | { kind: 'differs' }
   | { kind: 'no-dates' };
 
@@ -122,27 +123,39 @@ function nyClock(iso: string): { date: string; minutes: number } | null {
   return { date: `${parts.year}-${parts.month}-${parts.day}`, minutes: Number(parts.hour) * 60 + Number(parts.minute) };
 }
 
+const dayBefore = (date: string) => new Date(Date.parse(`${date}T00:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
+
 export function cardFollow(row: StockRecapRow): CardFollow {
   if (!row.cardBuy || !row.cardSell) return { kind: 'no-dates' };
   const complete = row.status === 'complete';
-  // The hold's real last day: measured for a finished pick, otherwise the published plan.
-  const realSell = complete ? row.valueDate : row.sellDay;
-  // Cards printed before 2026-11-30 projected future sessions as plain weekdays, so a market holiday
-  // inside the hold (Thanksgiving 26 Nov, Christmas 25 Dec 2026) put the real 21st session one or more
-  // days after the printed sell day. Said on screen, with the real day, for finished and open picks.
-  const movedLater = !!realSell && realSell > row.cardSell;
-  // Not traded yet: nothing has been measured, so only the sell day can already be known to differ.
-  if (row.status === 'not-entered' && !row.entryDate) return movedLater ? { kind: 'moved', soldOn: realSell! } : { kind: 'exact' };
-  const boughtAsSaid = row.entryDate === row.cardBuy;
-  if (boughtAsSaid && movedLater) return { kind: 'moved', soldOn: realSell! };
-  const soldAsSaid = !complete || row.valueDate === row.cardSell;
-  if (boughtAsSaid && soldAsSaid) return { kind: 'exact' };
+  // The hold's real days: the entry as measured, and the last day as measured for a finished pick or
+  // as published in the plan (`sellDay`) for one still open.
+  const realBuy = row.entryDate ?? null;
+  const realSell = (complete ? row.valueDate : row.sellDay) ?? null;
+  const buyDiffers = !!realBuy && realBuy !== row.cardBuy;
+  const sellDiffers = !!realSell && realSell !== row.cardSell;
+  if (!buyDiffers && !sellDiffers) return { kind: 'exact' };
   if (row.publishedAt) {
     const at = nyClock(row.publishedAt);
     // Published on or after the card's own buy day, once 09:30 New York had passed: that open was gone.
     if (at && (at.date > row.cardBuy || (at.date === row.cardBuy && at.minutes >= 9 * 60 + 30))) {
       return { kind: 'late', publishedAt: row.publishedAt };
     }
+  }
+  // Published before its buy-day open, so the only thing that can make a real day *later* than the
+  // printed one is a weekday the card counted and the market did not trade: cards printed before
+  // 2026-11-30 projected sessions as plain weekdays. Thanksgiving moved ASH's sell day (2026-11-30)
+  // and EOG's buy day (published at 05:05 on Thanksgiving morning, 2026-12-29). Stated as a rule, not
+  // a case per position, because each case found one at a time broke a morning run.
+  // A real day *earlier* than the card's has no such explanation and stays an alarm.
+  // Checked, not assumed: an NYSE holiday has to sit where the card miscounted. For the buy, on or
+  // after the card's buy day and before the real one; for the sell, inside the days the card counted.
+  // An unscheduled closure (a day of mourning) is not in the rules and would still alarm, rarely and
+  // legitimately.
+  const buyExplained = !buyDiffers || (realBuy! > row.cardBuy && closedWeekdaysBetween(row.cardBuy, dayBefore(realBuy!)).length > 0);
+  const sellExplained = !sellDiffers || (realSell! > row.cardSell && closedWeekdaysBetween(row.cardBuy, row.cardSell).length > 0);
+  if (buyExplained && sellExplained) {
+    return { kind: 'moved', ...(buyDiffers ? { boughtOn: realBuy! } : {}), ...(sellDiffers ? { soldOn: realSell! } : {}) };
   }
   return { kind: 'differs' };
 }

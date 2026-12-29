@@ -62,6 +62,23 @@ describe('the track record states the real sell day', () => {
   it('for a pick not bought yet whose card missed Christmas', () => {
     expect(cardFollow({ ...base, status: 'not-entered', entryDate: null, cardSell: '2026-12-28', sellDay: '2026-12-29' })).toEqual({ kind: 'moved', soldOn: '2026-12-29' });
   });
+  it("for a card published on Thanksgiving morning, whose buy day was a closed day (EOG, 26 Nov)", () => {
+    const eog = { date: '2026-11-26', ticker: 'EOG', publishedAt: '2026-11-26T10:05:27.722Z', cardBuy: '2026-11-26', cardSell: '2026-12-24', sellDay: '2026-12-28', status: 'complete', entryDate: '2026-11-27', valueDate: '2026-12-28' } as StockRecapRow;
+    expect(cardFollow(eog)).toEqual({ kind: 'moved', boughtOn: '2026-11-27', soldOn: '2026-12-28' });
+  });
+  it('every combination: later real days are always explained, earlier ones always alarm', () => {
+    // Published before its buy-day open; real buy and sell each early, as printed, or late.
+    const days = { early: ['2026-11-25', '2026-12-23'], same: ['2026-11-26', '2026-12-24'], late: ['2026-11-27', '2026-12-28'] } as const;
+    const shifts = ['early', 'same', 'late'] as const;
+    for (const b of shifts)
+      for (const s of shifts)
+        for (const status of ['complete', 'open'] as const) {
+          const row = { date: '2026-11-26', ticker: 'X', publishedAt: '2026-11-26T10:00:00.000Z', cardBuy: '2026-11-26', cardSell: '2026-12-24', status, entryDate: days[b][0], valueDate: status === 'complete' ? days[s][1] : '2026-12-01', sellDay: days[s][1] } as StockRecapRow;
+          const kind = cardFollow(row).kind;
+          const expected = b === 'early' || s === 'early' ? 'differs' : b === 'same' && s === 'same' ? 'exact' : 'moved';
+          expect(`${b}/${s}/${status}: ${kind}`).toBe(`${b}/${s}/${status}: ${expected}`);
+        }
+  });
   it('and stays quiet when the card had it right', () => {
     expect(cardFollow({ ...base, status: 'open', sellDay: '2026-11-30' })).toEqual({ kind: 'exact' });
     expect(cardFollow({ ...base, status: 'open' })).toEqual({ kind: 'exact' });

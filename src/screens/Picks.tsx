@@ -331,21 +331,21 @@ function CardLine({ row, follow, open }: { row: StockRecapRow; follow: CardFollo
     );
   }
   if (follow.kind === 'moved') {
+    const done = row.status === 'complete';
     return (
       <>
         {said}
         <div class="tr-note">
-          {row.status === 'complete' ? (
-            <>
-              The market was closed on a weekday during the hold, and the card's date didn't allow for it. The hold is 21 trading days, and the 21st was{' '}
-              {dayW(follow.soldOn)}, so that's the close it's measured to.
-            </>
-          ) : (
-            <>
-              The market is closed on a weekday during this hold, and the card's date didn't allow for it. The real sell day, the 21st trading day, is{' '}
-              <strong>{dayW(follow.soldOn)}</strong>: sell at that close.
-            </>
-          )}
+          {done ? 'The card counted a weekday when the market was closed.' : 'The card counts a weekday when the market is closed.'}
+          {follow.boughtOn && <> The market was shut on the card's buy day, so it was bought at the next open, {dayW(follow.boughtOn)}.</>}
+          {follow.soldOn &&
+            (done ? (
+              <> The hold is 21 trading days, and the 21st was {dayW(follow.soldOn)}, so that's the close it's measured to.</>
+            ) : (
+              <>
+                {' '}The real sell day, the 21st trading day, is <strong>{dayW(follow.soldOn)}</strong>: sell at that close.
+              </>
+            ))}
         </div>
       </>
     );
