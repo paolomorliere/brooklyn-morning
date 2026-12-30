@@ -986,6 +986,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-29",
    "cardSell": "2027-01-28"
+  },
+  {
+   "date": "2026-12-30",
+   "publishedAt": "2026-12-30T08:43:30.839Z",
+   "ticker": "GRDN",
+   "name": "Guardian Pharmacy Services, Inc.",
+   "cik": "1802255",
+   "sic": "5912",
+   "division": "Retail Trade",
+   "decisionSession": "2026-12-29",
+   "plannedEntry": "2026-12-30",
+   "referenceClose": 51.2,
+   "rankScore": 100,
+   "composite": 1.0802864619487127,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-30",
+   "cardSell": "2027-01-29"
   }
  ]
 }
