@@ -1003,6 +1003,23 @@
    "strategyHash": "46527bc8ea38a026",
    "cardBuy": "2026-12-30",
    "cardSell": "2027-01-29"
+  },
+  {
+   "date": "2026-12-31",
+   "publishedAt": "2026-12-31T08:40:00.598Z",
+   "ticker": "AEO",
+   "name": "American Eagle Outfitters, Inc.",
+   "cik": "919012",
+   "sic": "5651",
+   "division": "Retail Trade",
+   "decisionSession": "2026-12-30",
+   "plannedEntry": "2026-12-31",
+   "referenceClose": 18.91,
+   "rankScore": 98,
+   "composite": 0.8661979057113607,
+   "strategyHash": "46527bc8ea38a026",
+   "cardBuy": "2026-12-31",
+   "cardSell": "2027-02-01"
   }
  ]
 }
